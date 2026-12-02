@@ -2,7 +2,7 @@ import type { Browser, Locator, Page, Request } from '@playwright/test';
 import { isExecution, isProposal, isVerification, proposalPage, executionPage, verificationPage, type Proposal, type Verification } from '../src/remediation-api';
 import { isPreparedOperation, samePrepared } from '../src/remediation-operations';
 import { test, expect, integratedOrigin as origin, scenarioExpected, type IntegratedFixture, type ScenarioName } from './integrated-fixture';
-import { runWithHistoryCleanup } from './history-page';
+import { openRetainedScan, runWithHistoryCleanup } from './history-page';
 import { CapacityOwner } from './integrated-capacity';
 
 async function login(page: Page, identity: string) {
@@ -20,17 +20,7 @@ async function read(page: Page, route: string): Promise<unknown> {
   expect(response.status()).toBe(200); return response.json();
 }
 async function finding(page: Page, scan: string, assessment: string) {
-  // Settle the actual initial history before native interaction, as the retained pagination
-  // helper does. Also observe both exact selection reads; a missing report must not masquerade
-  // as a missing assessment button until the entire testcase budget expires.
-  await expect(page.getByText('Loading scan history…', { exact: true })).toHaveCount(0);
-  await page.getByLabel('Open scan by UUID').fill(scan);
-  await expect(page.getByLabel('Open scan by UUID')).toHaveValue(scan);
-  const detail = page.waitForResponse(response => response.url() === origin + `/dashboard/api/scans/${scan}` && response.request().method() === 'GET');
-  const posture = page.waitForResponse(response => response.url() === origin + `/dashboard/api/scans/${scan}/technical-posture` && response.request().method() === 'GET');
-  await page.getByRole('button', { name: 'Open scan', exact: true }).click();
-  await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBe(scan);
-  expect((await detail).status()).toBe(200); expect((await posture).status()).toBe(200);
+  await openRetainedScan(page, scan, origin);
   await expect(page.getByRole('button', { name: `Open assessment ${assessment}`, exact: true })).toBeVisible();
   await page.getByRole('button', { name: `Open assessment ${assessment}`, exact: true }).click();
   await page.getByRole('button', { name: 'Remediation history for this finding', exact: true }).click();
