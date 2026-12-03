@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 142054)
-Total output lines: 7201
-
 # Sprint 8 — Human-Approved Remediation
 
 ## Authority and baseline
@@ -3035,7 +3032,1121 @@ independently concatenated all 23 raw chunks and verified every expected count: 
 files, all 597 PostgreSQL cases/26 files, 119 process-file cases and 117 guards, zero non-pass
 markers, one 2705.23s footer and 19 existing SQLite warnings, plus exit-zero cleanup/terminal
 receipts. Only the three recorded prose files differed after full validation; all other 503 hashes
-and every test body matched. Before/aft…22054 tokens truncated…print operation occurred.
+and every test body matched. Before/after checks preserved all 506 hashes, index entries, 75 refs,
+three worktrees and three parent skills. No tracked/index/ref/publication/live-operation writes.
+Fresh targeted/quality/whitespace checks precede a normal receipt-only correction commit and
+reused exact-head review. Both candidate CI audits, guarded ordinary merge and exact-main remain
+required; Sprint 8 is not complete and 8C--8E/9+ work remains unstarted.
+
+### 8B documentary closeout acceptance and 8C analysis entry — 2026-10-13
+
+The preceding documentary candidate is accepted through
+[PR #67](https://github.com/jnc247s/cloud-security-automation/pull/67), ordinarily merged at
+`771d630c9385c1155f981bd47e18d43e87fb2290`. This supersedes its pending gates, not original
+predictions, failed receipts, evidence limits or unfixed dashboard behavior. Sprint 8 stays
+IN PROGRESS; 8C--8E remain required and PLANNED, and this plan stays active.
+
+The existing authorized reviewer returned exact corrected-head REVIEW_PASS for
+`098111b701827f10b062a06a6a57042a59408a59`, tree `87080be23d635b926191965874b3a3d45fbd50e2`,
+parent failed-review `bcf2a475`: no actionable findings; the LOW attribution finding is closed.
+Independent follow-up executed 100 contracts in 2.68s, Ruff/429-file formatting and whitespace.
+It carried its previous full backend primary audit and unchanged-source frontend/browser log
+audit; neither full suite was independently rerun. Root's receipt-only correction passed 100
+contracts in 2.89s and quality/whitespace, with no application/test-body change after full validation.
+
+Fresh provider primary logs were audited in full for every expected file and browser identity:
+
+| Event | First-attempt run | Job | Actual checkout | Backend seconds |
+| --- | --- | --- | --- | --- |
+| Feature push | [38415227815](https://github.com/jnc247s/cloud-security-automation/actions/runs/38415227815) | 115357775212 | `098111b701827f10b062a06a6a57042a59408a59` | 2741.96 |
+| PR | [38415312678](https://github.com/jnc247s/cloud-security-automation/actions/runs/38415312678) | 115358080137 | `2008cf97ff4bf388b4f14c4565f1c48aabe6a7ca` | 2794.91 |
+| Exact merged main | [38423060289](https://github.com/jnc247s/cloud-security-automation/actions/runs/38423060289) | 115385169957 | `771d630c9385c1155f981bd47e18d43e87fb2290` | 2820.45 |
+
+Each passed all 3,567 backend cases/152 files, including all 597 PostgreSQL cases/26 files,
+119 process-file cases and 117 guards, no non-pass/skip markers and one full footer with only
+19 existing SQLite warnings. Each passed 139 frontend cases/eight files, all 76 unique consecutive
+browser results (38 Chromium/38 Firefox, one worker/zero retries), and all 18 quality/image/
+cleanup steps. Exact collection is not substituted for execution; aggregate green is not
+substituted for per-file/per-case primary evidence. Complete provider logs/audits are retained
+in the private task evidence directory.
+
+Both the PR synthetic checkout and ordinary merge retain reviewed tree `87080be2` and exactly
+parents `[d338040260de3954065a46041118504134bc320c, 098111b701827f10b062a06a6a57042a59408a59]`.
+The ordinary merge completed at 15:33:13 UTC with explicit expected-head guard, unchanged base
+and clean PR state, no admin/force/protection bypass or branch deletion. Complete exact-main
+audit passed at 16:25:43 UTC. No old CI was rerun or failed evidence waived.
+
+Clean local main then normally fast-forwarded to the accepted merge; scoped
+`codex/sprint-8c-preflight` was created. All 76 local branches (75 preserved plus this one),
+three worktrees and three parent skills remain. Runtime `7a36ddde`, migration
+`20261008_0009`, catalogs/profiles, API/authorization, read-only scanner credentials,
+worker/quarantine semantics and finding/technical lifecycles are unchanged. Physical isolation,
+live providers, key/workload compatibility, production and historical/dashboard limitations
+remain unvalidated/unfixed as recorded. No live AWS/IdP/IAM/secrets, operator database,
+deployment, production or Sprint 9+ operation occurred.
+
+The [8C analysis-only preflight](../../sprint-8c-preflight.md) proposes a complete bounded linked
+verification slice followed by fault/recovery/compatibility acceptance. Its R1 initiation/
+eligibility, R2 exact-scope/verdict and R3 receipt/retry choices require explicit user decisions.
+No approved 8C execution predictions, code, migration, new route, reviewer or publication begins
+from these proposals. The standing workflow resumes implementation only within an approved
+design; 8D/8E remain required afterward.
+
+The first analysis-document readiness run passed 100 and failed one existing historical-CI
+reference assertion in 8.58s after the baseline header moved to PR #67. Restoring the explicit
+PR #66 CI 38346013358 citation preserves its separate implementation receipt and the unchanged
+assertion. No quality/full gate ran past that failed boundary; fresh checks are required at
+this correction checkpoint. Initial whitespace checking also found one extra EOF blank line,
+removed before the targeted run. No code, migration or test assertion was changed or waived.
+
+Corrected analysis-document checks passed all 101 contracts in 2.73s, including the new Markdown
+link case, Ruff lint, 430-file formatting and whitespace. The existing native launcher warning
+remained visible; no pytest warnings/skips. All 498 protected tracked hashes, unchanged index,
+76 local refs, three worktrees and three parent skill hashes match the frozen preflight baseline.
+Remote main still matches `771d630c`. These are preflight-document checks, not an 8C runtime or
+fresh complete regression acceptance claim. No application/test body, schema, API, credential,
+worker, CI, policy or frontend source changed. R1--R3 remain unapproved; implementation and all
+new-slice full/integration/security/review/delivery gates remain future required work.
+
+### Approved 8C predictions
+
+On 2026-10-13 the user replied **Approve and continue** to the recommended R1--R3 package.
+This supersedes the preceding pending-decision checkpoint, not its original analysis or receipts.
+8C/8C1 are IN PROGRESS; 8C2 and 8D/8E remain PLANNED. Standing routine implementation,
+validation, existing independent review and guarded delivery approval applies within this design.
+No live operation or later-sprint authority is added.
+
+- R1: manual current EXECUTE requests by any EXECUTE principal, normal ACKNOWLEDGED only;
+  separately default-off explicit account/Region verification scope. Preserve three-human write
+  authority and read-only scanner credentials. Later original expiry/revocation/staleness is not
+  a reason to deny observation of an acknowledged write; quarantine is never cleared.
+- R2: a new full-original-scope scan under the complete retained profile, artifacts, catalog and
+  control. Verify STS account and provider Region before collection, then independently check
+  bundle identity before persistence. A separate versioned receipt is VERIFIED only for complete,
+  strictly later exact-target EC2-004 PASS with complete unchanged present/expected-absent KMS
+  context. Equally valid FAIL is NOT_VERIFIED; other states/context drift are INCONCLUSIVE.
+  Unchanged normal finding reconciliation may legitimately differ from this historical verdict.
+- R3: immutable audited requests/new-scan links and sealed terminal receipts; three explicit
+  accepted attempts per execution, one active. Actor/operation UUID replay returns the original
+  attempt without submission or renewed authority; changed input conflicts. No automatic
+  post-terminal attempt. RUNNING startup recovery reuses the same scan ID and read-only contract.
+
+8C1 implements the complete vertical path before delivery. Add generic
+`POST /api/v1/remediation-executions/{execution_id}/verifications` (EXECUTE, reason-only body,
+UUID Idempotency-Key), and READ list/detail at `/api/v1/remediation-verifications` with optional
+execution filter. New responses carry immutable request, linked scan ID, and optional terminal
+receipt; old scan/remediation/worker bodies and enums remain unchanged. Use a new contract version
+`1.0.0` and additive migration `20261013_0010`; never rewrite 0001--0009 or old journal/audit bytes.
+
+A separate singleton verification coordination guard serializes admission and terminal writes.
+Lock order is verification guard -> Scan -> Resource -> Finding; execution/proposal/history reads
+take no write locks. Never acquire execution/authority locks after scan/history locks. Commit
+intent/link/RUNNING identity and full attributed start/request audit before executor submission.
+Scan terminal result or failure and receipt/audit commit together. No SQL transaction crosses
+provider construction, STS, collection or submission. READ rejects pending caller changes before
+SQL, suppresses autoflush, preserves transaction ownership and never seals a receipt on demand.
+
+Required 8C1 gates: focused strict contract and postcondition tests; authorized signed API;
+disposable PostgreSQL admission/replay/bounds/atomicity/recovery; populated 0009 upgrade and
+immutable/cross-reference/pre-DDL whole-path downgrade guards; retained-policy/scanner/worker
+regressions; Ruff lint/format; complete pytest with all PostgreSQL cases; Compose/image/startup/
+OpenAPI; relevant unchanged browser regression; existing exact-head independent review; both
+candidate CI, ordinary expected-head guarded merge and full exact-main CI. No partial admission
+is released before identity and atomic terminalization safeguards are complete.
+
+8C2 then deepens integrated race/fault/restart, deployment-policy and historical-scope compatibility
+acceptance against the implemented path before 8C is COMPLETE. Browser/BFF mutations and the
+reported general scan-start/picker/back-navigation behavior remain 8D, not silently included here.
+
+### 8C1 local implementation checkpoint — 2026-10-13, not accepted
+
+Implemented the approved single-action linked-verification candidate on preserved scoped branch
+`codex/sprint-8c-preflight`, HEAD still accepted `771d630c`. New closed contracts/ORM and additive
+0010 protect request/scan links, terminal receipts and paired audit. The generic bearer APIs are
+independently default-off/scoped. The existing scanner checks expected identity before collection;
+normal persistence independently checks intent and atomically seals result/failure receipts.
+Legacy interfaces/constructor/executor methods, worker/quarantine behavior, controls/profiles,
+scanner credentials and finding/technical lifecycles remain unchanged. No partial release.
+
+The immutable SCAN_STARTED audit marker distinguishes linked scans without altering old Scan
+columns/DTOs; unlinked scans retain old-schema behavior. A missing/tampered trusted binding
+fails closed before AWS; if it cannot support a trusted terminal receipt, RUNNING/active history
+remains for separately reviewed maintenance. READ never repairs it. New public audit types are
+additive; strict clients enumerating all audit types must account for verification events.
+The separate guard serializes short admission/terminal transactions, not external reads. Whole-
+path migration checks acquire verification -> admission -> scan/resource/finding/history -> audit
+locks before DDL, including existing writers; no lower-lock inversion is introduced.
+
+First focused gate failed one admission test after five passes (8.97s): request referenced an
+audit UUID before its default had been generated. Explicit audit-phase flushes corrected the
+implementation; insertion guards and assertions were unchanged. Corrected gate passed all 25
+cases in 45.95s, including SQLite upgrade/downgrade/autogeneration schema drift checks.
+The first signed-API selection encountered one native temporary-directory setup error (7.90s).
+An owned workspace-TEMP rerun yielded no retained terminal test result and was interrupted;
+it is not a passing or diagnosed application failure. An escalated diagnostic then exposed the
+offline scanner fixture forcing development auth while inheriting production/dashboard settings:
+one failure in 2.11s, followed by another dashboard-setting conflict in 2.08s. The fixture now
+copies the API's validated settings; signed production authentication and negative assertions
+remain active. No result was relabeled or assertion/security boundary weakened.
+
+Corrected signed API, new migration, old scanner/migration/worker and status tests passed all 92
+cases in 53.45s with only 19 existing SQLite datetime-adapter warnings. Expanded verification
+tests passed 30 cases in 32.59s. Owner-document/contracts plus signed API/verification/migration
+selection passed all 147 in 51.21s. Ruff lint/442-file formatting and whitespace passed. Later
+independent-result-account and PostgreSQL history-guard cases still require their first execution.
+No PostgreSQL/full/image/browser acceptance, independent review or delivery is claimed yet.
+The planned disposable database/full acceptance gate is next; preserve both unrelated stopped
+containers, all branches/worktrees and parent skills. 8C2/8D/8E remain required and PLANNED.
+No live AWS/IdP/IAM/secrets, operator database, deployment, production or Sprint 9+ action occurred.
+
+### 8C1 first PostgreSQL gate and local tool correction — 2026-10-13
+
+The first validator passed all 76 focused cases in 157.29s, including all 29 new PostgreSQL cases.
+It then stopped before frontend checks/full regression because the local pnpm default had become
+11.25.0 while the unchanged frontend contract requires 11.19.0. Validator exit was 1 and its exact
+disposable PostgreSQL container was removed; this is not full acceptance. Existing containers,
+global tools, application dependencies and pin assertions were not changed or weakened.
+An ignored workspace-owned tool directory now supplies pnpm 11.19.0; Node remains the required
+24.19.0. Package scripts were disabled during its one-package installation.
+
+Lock-order inspection found that the new immutable audit lookup could precede the verification
+guard's schema-maintenance relation lock. The correction reads the guard relation first without
+a row lock, then performs marker/history reads; linked terminal writes still acquire the guard
+row before Scan/Resource/Finding. Ordinary writers remain mutually parallel. Older schemas skip
+both new guard and marker lookup, retaining accepted paths. Executor preparation and new READ
+routes enter this same relation-order fence before scan/history reads. This is a short SQL-only
+schema fence, never an AWS/transaction crossover or a new worker reservation.
+Two disposable-PostgreSQL concurrent downgrade/terminalization tests are added for ordinary and
+linked scans. Fresh focused/full/quality/browser/image/review/delivery gates remain required for
+this correction. The prior frozen hash receipt covers the pre-correction candidate, not these
+new source bytes. Current acceptance is still pending; no 8C2/later-sprint/live operation starts.
+
+The schema-fence follow-up passed 203 focused cases in 69.15s, including legacy ordinary scan,
+metadata-only READ/evidence/governance fixtures, scanner contracts, new verification and migration,
+signed API and repository documentation contracts. No warning/skip footer. A metadata-only test
+schema need not seed the new singleton to use ordinary scans; linked requests/reads still require
+the singleton, and migration 0010 seeds/protects it. This preserves the accepted constructor/test
+contracts without weakening verification coordination. Ruff/442-file format and whitespace remain
+required on the refreshed candidate; fresh PostgreSQL concurrency/full/browser/image gates follow.
+
+### 8C1 browser environment and unavailable-scanner replay — 2026-10-13
+
+The corrected native validator passed all 78 focused cases in 169.96s, including 31 PostgreSQL
+cases and both ordinary/linked concurrent downgrade fences. Pinned Node 24.19.0/pnpm 11.19.0
+passed frontend typecheck/lint, all 139 units/eight files and build. Chromium passed 38 journeys;
+all 38 native Firefox cases failed before navigation with `browserType.launch: spawn UNKNOWN`.
+Validator exit was 1; exact disposable PostgreSQL cleanup succeeded. Full backend/quality/image
+steps after the browser boundary did not run. The large native primary chunk was truncated;
+aggregate counts/footer are retained, not a complete independent per-case primary audit.
+
+A source-matched Linux test image uses the existing pinned tooling substrate `aad7a3f3`, Node
+24.19.0/pnpm 11.19.0/Python 3.12.3 and a 519-file tracked/task-owned archive; no host credentials
+or untracked parent skills. Artifact `e261a289` completed despite loss of the build tool handle;
+image inspection and exact runtime/test source probes confirm the completed artifact, not a
+retained CLI exit. Its isolated non-root full browser run passed 72 and failed four Firefox
+journeys with intercepted-channel `NS_BINDING_ABORTED` errors during login/navigation. Exact
+owned internal network/database cleanup succeeded. This is not acceptance or evidence of a
+specific application cause; assertions, headers, pins, retry count and browser configuration
+remain unchanged. Browser environment diagnosis and full backend gates remain required.
+
+A new signed API assertion confirmed another replay defect: unconditional executor dependency
+returned 503 when a current EXECUTE caller replayed an accepted request while the scanner was
+unavailable (one failure in 2.32s). The route now supplies its managed executor without admitting
+work; the service checks availability only after authorized replay lookup. New unavailable
+requests reject before persistence with fixed `remediation_verification_executor_unavailable`;
+replay returns original history without submission. The unchanged new assertions then passed
+one signed API case in 2.51s. This repair needs fresh PostgreSQL/full/review/delivery validation;
+previous full-source freezes predate it. No later-sprint or live operation is authorized or started.
+
+### 8C1 headed browser gate and legacy synchronization follow-up — 2026-10-13
+
+The same pinned Linux image's first failed Firefox journey passed under Xvfb headed mode
+(one case, 12.0s); the full headed gate then passed 139 units/eight files and all 76 journeys
+(38 Chromium/38 Firefox, one worker/zero retries, 1.9m). Typecheck/lint/build and exact owned
+database/network cleanup passed. Every application header, browser preference, assertion and
+dependency pin stayed unchanged. This is an environment-specific local pass, not proof of the
+cause of either earlier failure. Its second primary output chunk was truncated: 57 per-case rows
+and the complete 76-pass footer are retained, not a complete per-case local primary audit. Both
+candidate CI and exact-main must independently retain complete primary evidence.
+
+The independent backend lane passed fresh 78 focused cases in 166.84s, Ruff/442-file formatting,
+then started the complete 3,646-case/156-file regression (628 PostgreSQL/27 files). It reported an
+execution-admission PostgreSQL failure. The lane was interrupted at 9%, exit 1; no complete
+result or acceptance is claimed. Inspection found the final legacy downgrade synchronization
+still waited for the old first admission-guard table lock. 0010 now fences with verification guard
+first, so the writer paused waiting for an observer that could not yet be reached. Matching old
+authority/graph test observers had the same obsolete prefix. All three now observe the actual
+first verification-guard lock; wait bounds and no-DDL/no-partial-effect assertions are unchanged.
+Fresh targeted execution is required to confirm the diagnosis, then complete regression.
+
+Interrupting bypassed validator's normal finally cleanup. The exact owned database
+`cloudsec-validation-1ef1c970608c4320b9b6c31cb06dd4f9` was verified against its equal ownership
+label, creation nine seconds before the first primary chunk and tmpfs-only data, then removed.
+Its synthetic test data is disposable/re-creatable. Both unrelated stopped containers and the
+unrelated running budget-test container were preserved; no user database or volume was touched.
+The new full gate will retain direct native output durably as well as tool chunks. No assertion,
+test, timeout, auth, SDK pin or security boundary is waived; C1 acceptance/review/delivery remains
+pending and 8C2/8D/8E remain required. No live or later-sprint operation occurred.
+
+### 8C1 complete failed regression and additive schema expectation repair
+
+The next native validator passed 81 focused cases in 184.02s, including all three corrected
+legacy downgrade synchronization observers and all 31 verification PostgreSQL cases. Ruff lint
+and 442-file formatting passed. Its complete regression executed all 3,646 cases/156 files,
+including all 628 PostgreSQL cases/27 files, and finished with **3,644 passed, two failed**,
+19 existing SQLite adapter warnings, in 3,507.19s. Exit was 1. Compose/image gates after pytest
+did not run. The direct durable primary log retains both full traces despite truncation of the
+terminal tool-output chunk; this is a complete failed execution, never an acceptance receipt.
+
+Both failures were the shared unresolved-region migration upgrade-retry expectation, on SQLite
+and PostgreSQL. Injected-transition rollback, original-row equality and schema drift checks had
+passed; the exact added-table assertion omitted the new verification guard, requests and receipts.
+The test now enumerates those three additive tables, requires request/receipt tables to be empty,
+and checks the exact singleton seed row for both coordination guards. Historical migrations,
+transition injection, history equality, empty-table assertions and rollback checks are unchanged.
+The correction requires focused validation and a fresh complete run before review or delivery.
+
+All 519 source hashes matched the frozen input before the repair. Normal cleanup removed both
+owned disposable validation/process databases; independent name checks confirmed their absence
+and preservation of the unrelated stopped database and welcome container. All 76 branches,
+three worktrees and three unrelated skill hashes remained intact. No files were staged; the raw
+index hash differed from the preflight snapshot, but staged-content comparison remained empty.
+No implementation acceptance, image/startup claim, independent review, commit, publication,
+merge, 8C2/8D/8E implementation, live operation or later-sprint work is inferred from this run.
+
+### 8C1 local validation receipt
+
+The corrected candidate passed the complete local backend gate, exit 0, with direct primary
+output retained. This supersedes the preceding pending-local-validation checkpoint, not its
+failed receipts or original predictions. 8C1/Sprint 8 remain IN PROGRESS and unaccepted.
+
+| Gate | Exact result |
+| --- | --- |
+| Expanded focused selection | 101 passed in 212.75s; no warnings or skips |
+| Ruff lint and format | Passed; 442 files already formatted |
+| Complete pytest | 3,646 passed in 3,412.83s; no skips; 19 existing SQLite adapter warnings |
+| Executed scope audit | All 156 files match the exact collection; all 628 PostgreSQL cases/27 files; no non-pass markers, one complete footer |
+| Whitespace and Compose configuration | Passed; no Compose service started |
+| Runtime image build | Passed; immutable image `sha256:9f2d8f7a25dce141d0ed1877ae8c2311025509e06951498012892b188a87bbed` |
+| Built-image source and startup | All 207 application/Alembic hashes match; fresh SQLite upgrade to 0010, actual server startup, health/readiness, three new bearer-protected OpenAPI routes, both admission and verification default-off |
+| Cleanup and preservation | Owned validation/process databases absent; unrelated stopped containers, 76 branches, three worktrees and three parent skill hashes preserved; no staged changes at audit |
+
+The exact focused selection extends the preceding 81-case set with the complete SQLite and
+PostgreSQL unresolved-region migration files. Thus both repaired upgrade-retry cases and all
+five PostgreSQL writer-exclusion repetitions run before full regression. Historical transition
+checks, fault injection and history/guard-seed equality remain strict. All 519 source hashes
+matched the frozen full-run input before this receipt; subsequent changes here are documentation
+only and require fresh contract/quality/whitespace checks before a scoped commit.
+
+Local backend gates used Python 3.14.5 and an explicitly disposable loopback/tmpfs PostgreSQL
+16 database. The actual runtime image used Python 3.12.15, non-root `app`, read-only rootfs,
+dropped capabilities, no-new-privileges, no network or host mounts, and its own disposable tmpfs
+SQLite database. No AWS credential/provider or user/operator database was used by the image smoke.
+Image export reused matching build cache; its emitted manifest digest and inspected image ID
+agree. Native exit 0 proves the silent whitespace/Compose gates preceded successful build and
+normal cleanup. No old CLI failure or partial primary output is relabeled as success.
+
+The unchanged frontend retains its separately qualified local result: 139 units/eight files
+and all 76 journeys under Xvfb headed mode, with no assertion/header/pin/retry changes. Only
+57 per-case rows plus the complete footer were retained, so this is not a complete local primary
+case audit. Native Firefox launch and four Linux headless failures remain historical with
+unproven causes. Both candidate CI and exact-main must independently retain/audit the complete
+139/76 scope in the unchanged configured CI mode; local headed-mode success cannot substitute.
+
+Next gates are frozen exact-commit independent review, any required bounded repairs, ordinary
+publication and both candidate primary CI audits, expected-head guarded merge, then complete
+exact-main primary audit. The reviewed/merged source tree must match. 8C2 deep acceptance and
+8D/8E remain required afterward. No live AWS/IdP/IAM/secrets, operator migration, deployment,
+production or Sprint 9+ operation is authorized or performed.
+
+### 8C1 independent review correction
+
+Independent review of commit `213422201444d3a00f5734f0004bf3e77d30297e`, tree
+`4f7442178a427bc2564e64b1d84f098200e5088b`, returned REVIEW_FAIL with one LOW documentary
+finding. README's current status still described pending design decisions and unimplemented linked
+verification, contradicting the approved R1--R3 design and implemented-but-unaccepted 8C1 candidate.
+The current paragraph now distinguishes the historical preflight, approved design, unaccepted
+candidate and unimplemented UI. Original predictions and all failed validation receipts remain.
+No additional correctness, security or data-integrity finding was identified across the 44 paths.
+
+The reviewer independently passed 64 verification/service/migration/signed-API/status cases in
+53.04s, 101 repository contract/link cases in 0.37s, and 31 fresh disposable PostgreSQL cases in
+109.26s, with no pytest warnings or skips. Ruff, 442-file formatting and committed whitespace
+passed. Independent audit, not a rerun, confirmed the complete local 3,646-case/156-file primary,
+all 628 PostgreSQL cases/27 files, 119 installed-process and 117 guard cases, matching per-file
+counts, one 3,412.83s footer and 19 existing SQLite warnings. All 207 image-source hashes matched;
+only ROADMAP/active-plan prose differed from the full-run freeze at review entry.
+
+The first restricted review selection had no terminal result; the first internal-network database
+setup ran no tests. Neither is counted as passing. Owned database/network and ephemeral review
+directory cleanup passed; ignored primary logs remain. All 519 tracked hashes/index entries,
+147 existing refs (76 branches), three worktrees and three parent skills were preserved during
+review. The correction changes only README and this receipt; fresh contract/quality/whitespace
+checks and exact corrected-commit review remain required before publication. The qualified local
+browser evidence is unchanged; both complete candidate CI audits, ordinary guarded merge and
+exact-main CI remain required. 8C1/Sprint 8 remain IN PROGRESS and unaccepted; 8C2/8D/8E, operator
+migration, deployment, live providers and Sprint 9+ were not started.
+
+### 8C1 exact-head review and exact-main acceptance
+
+The corrected documentation-only commit `bbb0f6aceea6f4454e5b8a93f2ccb8e38c0928e6`, tree
+`6d263beaa6b0d8533c002e8a11050110cb89d624`, received independent REVIEW_PASS: the LOW README
+finding was closed with no new findings. The original REVIEW_FAIL remains above. Independent
+follow-up passed 101 contracts/link cases in 0.37s, Ruff, 442-file format and committed whitespace,
+with no pytest warnings/skips. All runtime/test/migration/config/frontend bytes remained identical
+to the original reviewed/full-validated candidate; the earlier 64-case/31-case independent runs
+and complete backend primary audit carry forward, not a rerun. Root's corrected-head 101 contracts
+passed in 2.90s, with quality/whitespace and all 519 source hashes qualified for the two prose edits.
+
+Both first-attempt candidate primary audits passed. Ordinary expected-head guarded PR #68 merge
+produced `76e0f7866dddb41d3ccd61913fbbeb36d594808e`; parents are exact baseline `771d630c` and
+reviewed head `bbb0f6a`. The merged tree equals the reviewed tree. Complete first-attempt exact-main
+CI and its primary audit passed on 2026-10-14 UTC (job completed 00:18:50 UTC).
+
+| Primary audit | Actual checkout | Backend seconds |
+| --- | --- | --- |
+| [Candidate push 38477401446](https://github.com/jnc247s/cloud-security-automation/actions/runs/38477401446) | `bbb0f6a` | 3,089.18 |
+| [Candidate PR 38477503709](https://github.com/jnc247s/cloud-security-automation/actions/runs/38477503709) | Synthetic `83b72a6e`, verified parents `771d630c`/`bbb0f6a` and reviewed tree | 3,075.02 |
+| [Exact main 38483896952](https://github.com/jnc247s/cloud-security-automation/actions/runs/38483896952) | `76e0f786` | 3,099.75 |
+
+Each complete primary independently matches all 3,646 backend cases/156 files, all 628 PostgreSQL
+cases/27 files, 119 installed-process file cases and 117 guards, one complete footer and 19 existing
+SQLite warnings, with no non-pass/skip markers. All 139 frontend cases/eight files and 76 unique
+configured browser journeys (38 per project, one worker/zero retries), quality/image/cleanup and
+all 18 job steps passed. Exact checkout, per-file/per-case identities and source tree were audited,
+not inferred from green summaries. All decoded primaries and metadata/hashes remain in ignored
+local receipts. CLI initially refused terminal control sequences on the historical log-download
+probe; file-only decoded capture then matched that retained primary exactly after newline
+normalization. Raw control sequences were never rendered; no candidate failure or rerun occurred.
+
+These fresh configured-CI browser passes do not prove the causes of the earlier native Firefox
+launch or four Linux headless failures. The local headed run still has only 57 retained primary
+rows, and the user's picker/back-navigation report remains untriaged. No header, browser preference,
+assertion, pin, retry count or source was changed to obtain these passes.
+
+8C1 is COMPLETE as default-off offline code. 8C remains IN PROGRESS; 8C2, 8D and 8E remain required.
+Migration 0010 is the accepted head, but no operator database is automatically migrated or live
+scope enabled. Physical IAM/task/network isolation, live-provider/key/workload compatibility,
+deployment and production remain separately authorized and unvalidated. No Sprint 9+ work started.
+All original predictions and failed receipts remain intact.
+
+The clean existing worktree was fast-forwarded to exact accepted main and moved to scoped branch
+`codex/sprint-8c2-preflight` for owning-document reconciliation and the next bounded analysis.
+Prior branches, three worktrees and unrelated parent skills are preserved. No 8C2 implementation
+has started; its preflight must inspect integration contracts, callers, tests, risks and validation
+before accepted-design workflow can proceed or new architectural/design choices are presented.
+
+The first owning-document contract run passed 100 and failed one case in 9.42s: the historical
+closure assertion still expected accepted head 0009. Quality/full steps after that failure did
+not run. The contract now expects accepted 0010, retains the execution-history 0009 compatibility
+requirement, and additionally checks exact accepted main/CI, 8C1 COMPLETE and 8C2 PLANNED across
+roadmap/plan/README. This aligns the acceptance assertion with earned gates, not a weakened test.
+No application, migration, API, frontend, configuration or worker bytes change in this follow-up.
+Fresh focused/quality validation is required; full validation belongs to the bounded delivery
+candidate before review/publication. Original failures and acceptance limitations remain intact.
+
+During the 8C2 analysis entry check, the limitation register still globally deferred linked scans
+and described every scan request as lacking idempotency. Those current claims are reconciled with
+accepted 8C1 while preserving ordinary-scan limits, unverified worker readback, physical deployment
+risks and the untriaged dashboard report. Planning paused at that documentary boundary; no runtime
+behavior was invented or changed. The scoped 8C2 analysis then resumes from consistent owners.
+
+### 8C2 analysis preflight
+
+The [scoped preflight](../../sprint-8c2-preflight.md) inspects current contracts, callers,
+authorization, migration/history/audit, normal findings, scan submission/recovery and test helpers
+against accepted main `76e0f786`. It recommends one complete test-only acceptance slice under the
+approved R1--R3 semantics, with the signed full-path PostgreSQL journey as the first work unit,
+then outcome/authority/replay, fault/race/restart and retained-policy/installed-process closure.
+No work unit alone is 8C2 acceptance. New architecture/product choices are not identified;
+standing accepted-design workflow applies only after this completed analysis checkpoint.
+
+Concrete helper gaps: current C1 HTTP records submission then calls private scan execution and
+starts from service-built worker acknowledgment; older installed-worker seeds are EC2-only and
+ineligible for attributed verification; old worker final guards forbid normal verification
+finding changes; the packaged API no-work probe retains worker environment, which cannot be
+reused as reader credential-isolation evidence. New sibling test guards/full-scope seed/managed
+executor/closed reader-only installed shim must preserve all existing accepted assertions and
+production hooks. No new API, schema, role, credential mode, queue or public worker launch.
+
+8C2 remains PLANNED at analysis. No new runtime, test-matrix implementation, reviewer launch,
+commit, push/PR/merge, live scope, operator migration or Sprint 9+ operation occurred. Original
+C1 owner reconciliation and the strengthened accepted-status contract remain task-owned.
+
+The analysis artifact and reconciled owners passed 102 contract/link checks in 3.65s, Ruff,
+443-file format and whitespace checks, native exit 0. The added Markdown file accounts for the
+additional link case; no new runtime or matrix test was added. Full new-candidate validation,
+review and delivery remain required after implementation. Existing task changes and all historical
+failed/qualified receipts are preserved.
+
+### Approved 8C2 predictions and implementation checkpoint
+
+The user approved continuation after the completed [8C2 preflight](../../sprint-8c2-preflight.md).
+Standing routine workflow authorizes this accepted-design test-only slice; no new architectural
+or design choice is identified. 8C2 is now IN PROGRESS, not accepted or published.
+
+Implement the complete preflight matrix in four internal work units: signed full-path PostgreSQL
+journey; outcome/authority/replay; fault/race/restart and caller ownership; retained-policy and
+installed-process closure. The first joins genuine signed three-human API authority and the
+installed offline worker to real managed scan submission, normal collection/rules/persistence and
+READ receipt history. Independent connections must observe committed intent/audits and released
+guard/scan/target locks before submission/provider construction. Preserve original history and
+worker journal; normal findings may change only through unchanged scan reconciliation.
+
+Use sibling test helpers and existing application/executor factories. Preserve every old accepted
+worker guard and all production interfaces, schema, roles, credential modes and defaults. No
+individual work unit completes 8C2. Targeted/full/PostgreSQL/security/container/browser validation,
+exact-commit independent review and ordinary guarded delivery/exact-main gates remain required.
+No live AWS/IdP/IAM/secrets/operator migration/deployment/production or Sprint 9+ is authorized.
+
+First internal work-unit receipts: focused v1 stopped on the new test's incorrect phase name
+(`ACKNOWLEDGED_UNVERIFIED` is worker output, not an API enum); no runtime failure or change.
+The test now asserts the accepted `ACKNOWLEDGED` API phase. Focused v2 passed 21 cases in 66.62s:
+four signed authority -> installed worker -> genuinely managed read-only scan -> sealed receipt
+journeys (PASS/FAIL crossed with present/expected-absent KMS) and 17 status contracts. Independent
+connections observed committed request/start audits and acquired guard/scan/target locks at both
+submission and provider construction. Exactly one synthetic worker write, unchanged old immutable
+history/journal, normal finding reconciliation and identical current-authorized replay were checked.
+Owned temporary database cleanup succeeded; unrelated containers/data remained untouched. These
+targeted receipts do not complete 8C2 or replace the remaining full matrix/delivery gates.
+
+Subsequent local fault receipts remain retained. Focused v3 passed seven cases then failed the
+new partial-scan finding expectation; accepted persistence requires complete-scan PASS to resolve,
+so partial findings remain OPEN even when EC2-004 technically passes. V4 again passed seven then
+stopped at the new assessment query's missing explicit composite identity; the test now uses exact
+scan/control/resource IDs. V5 stopped before cases on a sanitized Docker build setup error. A
+separate build of the unchanged Dockerfile passed; the original build cause is unconfirmed. Only
+the uniquely labelled diagnostic image was removed, after ownership verification; it is rebuildable.
+
+V6 passed 18 cases then stopped at the new immediate NOWAIT observer racing a legitimate replay
+guard owner (200/503 instead of required 200/202). The observer now waits at most three seconds in
+PostgreSQL; an admission caller retaining locks across submission still deadlocks its own probe
+and must fail the SQL timeout. V7 passed both signed managed concurrency cases and caller ownership
+in 31.68s (three cases). READ/list/request preserved pending inserts, updates and deletes with
+zero service SQL and unchanged caller transactions; clean READ retained the caller transaction.
+V8 passed 20 cases then stopped at the added negative probe's incorrect history-baseline placement.
+The negative probe did raise PostgreSQL 55P03 while the guard was retained and succeed after release;
+its final history comparison now uses pre-admission history, not the legitimately mutable RUNNING
+scan. The neighboring concurrency receipt/history checks remain present. None of these repairs
+changes runtime, auth, schema, credentials, verdicts, finding policy or any old accepted assertion.
+
+The current 22-case PostgreSQL work-unit scope covers full signed/installed-worker/managed-reader
+journeys, basic complete/inconclusive outcomes, identity denial, replay/active/attempt bounds,
+admission commit loss with same-ID fresh application startup, one-shot/persistent receipt-audit
+atomic rollback, concurrent signed admission and caller/lock-probe guards. Fresh application startup
+is not fresh installed reader-process proof. Additional proof-substitution/time/mixed-findings,
+cross-execution authority and quarantine, submission/capacity/terminal-commit loss, all four retained
+scope generations/deployment-policy and installed reader-only API/scanner closure remain required.
+Whole-candidate validation/review/delivery and 8D/8E are still outstanding; no live scope or later
+sprint started. Current repository-wide lint, 446-file format and whitespace checks passed.
+
+Corrected current-work-unit focused v9 passed **165 cases in 248.30s**, native exit 0 and no skips:
+14 in `tests/integration/test_remediation_verification_acceptance_postgres.py`, eight in
+`tests/integration/test_remediation_verification_recovery_postgres.py`, one in
+`tests/api/test_remediation_verifications.py`, 40 in `tests/api/test_dashboard_api.py`, and all
+102 in `tests/unit/contracts/` (57 Markdown links, two NIST display, 26 S3 contract and 17
+readiness/status). The local runner uses `-x -vv --tb=short` and an explicitly self-owned disposable
+TEST_DATABASE_URL; installed-worker cases own an additional isolated image/network/tmpfs database.
+All 165 retained primary case rows are unique and passed. Ownership-checked database/process/network
+cleanup succeeded; the two unrelated stopped containers remained untouched. All three worktrees,
+77 branches and parent untracked skills remain preserved.
+
+This is targeted work-unit acceptance only, not full regression, full 8C2 acceptance or publication.
+Application, migrations, frontend, deployment configuration and worker runtime bytes remain
+unchanged. Task changes are uncommitted on `codex/sprint-8c2-preflight` at accepted main `76e0f786`.
+Continue the remaining matrix above, then freeze and run every whole-candidate gate before review
+and delivery. Sprint 8/8C/8C2 remain IN PROGRESS; 8D/8E remain PLANNED and Sprint 9+ unstarted.
+
+### Retained policy and scope work unit
+
+The next test-only work unit extends the sibling full-scope seed with optional retained profile
+and requested-service generation; default behavior and every earlier assertion remain intact.
+`tests/integration/test_remediation_verification_policy_postgres.py` independently specifies all
+four service/collector/resource-type contracts. The initial eight PASS/FAIL cases passed in 76.80s.
+The completed 16-case module also checks same-ID fresh-application restart after lost admission
+commit response for every generation, and disabled/mismatched scope or unsupported retained
+catalog support before provider construction. Unsupported support is an explicit executor-resolver
+fault, not corruption of persisted history or a new production catalog registration.
+
+A real local deployment-policy file selects profile 8.2.0, catalog 0.13.0, GOV-001 instead of the
+original EC2 controls, and changed S3 exposure/sensitive-bucket artifact content/versions. Manual
+and restarted verification retain original profile 6.3.0/catalog 0.5.0, artifacts 1.0.0, exact
+collectors and resource types. No latest-policy fallback or new artifact/profile insertion occurs.
+Requests, receipts, signed READ/replay, actual normal assessment/finding outcomes, old immutable
+history and the unchanged write journal are checked. Disabled/account/Region/catalog-support
+recovery failures retain the original request/scan IDs and seal trusted FAILED/INCONCLUSIVE without
+any reader-provider/fact call or writer resend. This is fresh application proof, not installed
+reader-process proof or physical credential isolation.
+
+Focused v10 passed **181 unique cases in 410.76s**, native exit 0 and no skips: 16 new policy cases,
+the previous 22 integrated workflow/fault/concurrency/caller cases, 41 existing API checks and all
+102 contract/link checks. Primary per-file/per-case rows match that scope. Ownership-checked
+temporary database/process/network cleanup succeeded and unrelated stopped containers remain.
+Application, worker, migration, frontend and deployment runtime sources remain unchanged.
+
+8C2 remains IN PROGRESS. Next required work is the separately installed reader-only API/scanner
+journey and fresh-process recovery, with exact source identity and a closed synthetic transport;
+do not reuse the old packaged no-work probe's writer environment. Remaining forged proof/history,
+cross-execution authority/quarantine and submission/capacity/terminal-commit fault coverage also
+remain required, followed by whole-candidate regression/integration/security/container/browser,
+exact-commit independent review and ordinary guarded delivery/exact-main gates. 8D/8E and the full
+Sprint 8 goal remain outstanding; no live enablement or Sprint 9+ work has begun.
+
+### Installed reader and bounded coherence repair
+
+New sibling test-only `verification_process_harness.py` and `verification_process_runtime.py`
+launch the unchanged installed API over local HTTP in the owned restricted image/network/schema.
+They mount only the reader shim and closed scenario as read-only files, retain the existing
+non-root/read-only/no-capability/no-new-privileges/no-published-port/ownership/cleanup guards,
+and leave the old worker harness/runtime untouched. Exact installed hashes cover every app Python
+and packaged JSON source, including authentication, routes, executor, collectors, rules, persistence
+and receipt proof. Production images still contain no tests/scripts.
+
+The real production OIDC verifier checks signed bearer tokens against controlled public JWKS.
+The real managed executor, AWS session/client factory, normal SDK credential chain, collectors,
+rules, persistence and READ/replay/list paths remain active. A fresh synthetic reader ECS metadata
+URI/role supplies ephemeral credentials distinct from the writer; no worker configuration, static
+keys, profiles, shared credential files or write factory is provided. SDK response stubbing replaces
+only cloud response I/O and still validates SDK parameters/response shapes. Closed HTTP/socket
+transport forbids external provider access; metadata, submission, provider and every SDK boundary
+use independent PostgreSQL intent/audit/guard/scan/target-lock probes with closed managed sessions.
+Synthetic isolation is not physical deployed ECS/IAM/network or live-provider proof.
+
+Initial installed-reader v1 passed five cases in 69.15s: complete PASS/FAIL, STS-account denial before
+facts, production-OIDC default-off admission without worker environment, and same-ID recovery in a
+fresh installed process after deliberate pre-provider interruption (owned child exit 90). Added
+independent guards cover 24 malformed report boundaries and ten unsafe container/mount variants.
+Their initial focused run passed 34 cases in 3.55s. Strengthened installed v2 passed two cases then
+stopped at a generic wrong-account harness guard; its exact original cause is unconfirmed. A
+sanitized one-case v3 rerun passed in 20.05s and does not establish the cause of v2.
+
+A separate controlled interleaving produced concrete evidence: valid atomic terminal scan/receipt
+history was read using cached RUNNING scan state and returned 409 `remediation_provenance_conflict`
+instead of 200. The first fixture attempt had a missing Scan import; after that test-only correction,
+the unfixed runtime regression failed deterministically in 14.20s. The bounded accepted-contract
+repair in `RemediationVerificationService._receipt` refreshes only the cached mutable scan when
+a committed receipt is visible. It adds no writes, row locks, retries, caller commit/rollback,
+schema, role, credentials, API fields or new verdict semantics. It keeps genuine inconsistent
+RUNNING/receipt history fail-closed. This material runtime difference from the original test-only
+prediction is a repair, not an architectural change or a claim that the v2 cause is proven.
+
+Repair-focused v1 passed **220 unique cases in 264.79s**, native exit 0/no skips: both signed
+COMPLETED/FAILED read-interleaving regressions, five installed reader journeys, 34 new report/
+container guards, 31 existing verification unit cases, 31 PostgreSQL verification/history cases
+and all 117 existing worker-runtime guards. Primary case rows/per-file counts match; owned
+temporary database/process/network cleanup succeeded and unrelated stopped containers remain.
+Full new-candidate regression, remaining matrix, exact-commit review and delivery are still required.
+
+### 8C2 authority and fault matrix continuation — 2026-10-14
+
+Signed authority v1 passed one case then failed a new fixture's UUID JSON serialization
+(25.30s). After that test-only correction, all five cases passed in 48.95s, with current-role,
+actor/operation/key, original expiry/revocation and quarantine/late-ACK boundaries intact.
+Owned temporary database/process/network cleanup succeeded; the write grant was never renewed.
+
+Fault-fixture failures remain historical: v1 intercepted a SQLAlchemy flush child rather than
+the root SQL commit (three passed/one failed, 41.57s); v2 then exposed weak identity-map references
+at the root boundary (two passed/one failed, 29.32s); v3 omitted the normal FINDING_RESOLVED audit
+from its complete-scan expectation (three passed/one failed, 38.47s). Corrected root before/after
+commit cases passed in v4, which stopped on a clock fixture using later worker readback instead
+of the ACK event (two passed/one failed, 31.41s; two deselected). No application repair was needed
+for these new fixture errors, and valid assertions/history guards were not removed or bypassed.
+
+Fault v5 passed equal/older collection and all six forged incoming assessment-proof cases before
+stopping on omitted required null receipt fields in the corrupt-intent fixture (eight passed/
+one failed, 80.31s; four deselected). Corrected v6 passed all four rehashed corrupt-request
+READ/replay/startup cases and mixed historical/current findings in 52.58s (12 deselected).
+Each run cleaned only its owned disposable database/process resources. No subset is represented
+as the full matrix or full regression; [coverage and test-boundary qualifications](../../sprint-8c2-preflight.md#implementation-coverage-after-approval)
+map the local candidate to the approved predictions.
+
+The remaining planned restart boundary adds a test-only installed reader interruption during
+fact collection, alongside the original pre-provider case, with six independent malformed-report
+negatives. The complete combined matrix is now running before source freeze and full acceptance.
+8C2/8C/Sprint 8 remain IN PROGRESS; 8D/8E and Sprint 9+ have not started. Accepted main, migration
+0010, defaults, credentials and all production/live-operation boundaries remain unchanged.
+
+### 8C2 complete targeted matrix and source freeze — 2026-10-14
+
+Combined matrix v1 passed **170 unique cases in 810.53s**, native exit 0, no warnings or skips:
+68 new PostgreSQL journeys across six files, 40 independent reader-report/container guards,
+31 existing verification unit cases and 31 existing PostgreSQL verification/history cases.
+The primary audit matches every collected identity and per-file count (99 PostgreSQL cases/
+seven files), with SHA-256 `674ded4285f32419d31367f93ca0e45997cab8c68d7cb51bc952fad490665e56`.
+Both installed restart boundaries passed, including real STS and a read-only fact call before
+interruption. Owned temporary database/process/network cleanup succeeded. This completes the
+targeted matrix, not full C2 acceptance or delivery.
+
+Unchanged pinned Node 24.19.0/pnpm 11.19.0 dashboard typecheck, lint, 139 unit cases/eight files
+and production build passed. Owner/link checks passed 74 cases in 3.77s; Ruff and 453-file
+formatting and whitespace checks passed. Compose config validated without an operator env file.
+Local image `sha256:6d8d10534eca7eccc8ee173056ef2e19f4ea28e90b07e61ef9a99b3a09be5f1a`
+passed network-disabled/read-only/non-root Python 3.12.15 startup with fresh temporary SQLite:
+migration 0010, health/readiness, all three verification bearer routes and both default-off
+admissions. No operator database, live provider, IAM or deployment is involved.
+
+Current collection is frozen at **3,755 backend cases/163 files**, including **696 PostgreSQL
+cases/33 files**. The next full run must execute that entire scope without skips and preserve
+the frozen source. Browser acceptance, full regression, exact-commit independent review and all
+candidate/exact-main delivery audits remain open. The current 25 task paths remain unstaged on
+`codex/sprint-8c2-preflight`; remote accepted main is still `76e0f786`, all three worktrees and
+existing branches/skills are preserved. 8C2/8C/Sprint 8 remain IN PROGRESS; no 8D/8E or Sprint 9+
+implementation, commit, publication, merge or live operation occurred in this checkpoint.
+
+### 8C2 complete local regression and browser acceptance — 2026-10-14
+
+Full regression v1 passed **3,755 unique cases/163 files in 3796.80s**, native exit 0, including
+all **696 PostgreSQL cases/33 files** without skips. The same 19 existing SQLite datetime-adapter
+warnings remain. The complete primary case/per-file audit passed with SHA-256
+`dec191dd9c68f49790cff45dd5f34e6014ca95cee168f8f7e9dfb6b8985887b8` and successful owned temporary
+database cleanup. All **530 frozen repository files** matched their pre-run hashes before any
+receipt prose changed. Runtime, tests, migrations, configuration and frontend stayed unchanged.
+
+The initial audit helper incorrectly normalized backslashes inside 52 parameter IDs as path
+separators. Correcting only filename normalization preserved those literal hostile/control-input
+labels. Recollection then exposed one existing `test_ec2` case's collection-time `str(uuid4())`
+parameter. A closed, source-proven semantic identity handles only that exact UUID4 case; exactly
+one occurrence is required and normalized duplicates remain failures. Eight positive/negative
+identity checks passed. Both failed audit receipts, original collection, corrected collection
+and original primary log remain retained. Per-file scope never changed; no application test,
+assertion, skip or execution result was modified to obtain a passing audit.
+
+Current-source Linux headless browser v3 passed **all 76 unique journeys in 1.7m**, native exit 0:
+38 Chromium and 38 Firefox cases, one worker, zero retries/skips, through genuine controlled
+OIDC login, bearer API, disposable PostgreSQL, rendering, navigation, logout and expiry. Every
+retained primary case identity matches the unchanged native collection. Primary SHA-256 is
+`19c529894fb554fa3107586c96d6b36de2635e1977eba745e91e2adb1bc61dd1`. All 529 included frozen
+source paths matched inside the non-root isolated image; only the `.env.example` template was
+excluded. Node 24.19.0, pnpm 11.19.0 and Playwright 1.63.0 remain pinned; this browser-test runtime
+used Python 3.12.3, distinct from the API image's 3.12.15 and host regression's 3.14.5.
+Owned browser database/process/internal network cleanup succeeded; operator resources were untouched.
+
+Browser setup failures remain retained: a raw local image SHA was initially interpreted as a
+registry name; a collision-checked alias preserved the existing base image. The first browser
+wrapper passed source/version probes but stopped before browser launch on pnpm's non-interactive
+reinstall after workspace relocation. A YAML-as-JavaScript metadata probe failed; plain metadata
+inspection succeeded. A second wrapper was started while its corrected image build was still
+live and failed closed before probe success; its exact original classification is unconfirmed.
+After terminal build success at the original tooling path, the full v3 acceptance above passed.
+The first native case collection was sandbox-denied before cases ran; the separately authorized
+read-only collection passed. No dependency, security header, browser configuration, retry,
+timeout or valid assertion was changed. Current complete retained proof does not diagnose the
+earlier native Firefox launch failure, four Linux navigation failures or generic reader-v2 guard.
+
+The scoped delivery auditor now requires this complete 3,755/163/696/33 scope, protected old/new
+process coverage, unchanged 139/76 frontend/browser identities, all 18 quality/image/cleanup
+steps and exact checkout identity. Fourteen synthetic auditor checks passed; they are verifier
+tests, not actual candidate CI. Receipt-only owner edits follow the frozen full run and need
+fresh owner/quality checks. Exact-commit independent review, both complete candidate primary
+audits, ordinary expected-head guarded merge and complete exact-main audit remain open.
+8C2/8C/Sprint 8 stay IN PROGRESS; no 8D/8E or Sprint 9+ implementation, live AWS/IdP/IAM/secret,
+operator-database, deployment or production operation is authorized or performed.
+
+Post-receipt owner checks passed **102 cases in 3.16s**; Ruff, 453-file formatting and whitespace
+checks passed. Hash comparison confirms only CHANGELOG, ROADMAP and this plan differ from the
+530-file full-run freeze; every runtime/test/migration/config/frontend byte is unchanged. The
+25-path candidate is ready for a logical scoped commit and exact-commit independent review,
+not publication or acceptance before that review and the remaining delivery gates succeed.
+
+### Accepted 8C2 integrated verification acceptance — 2026-10-14
+
+**8C2 and 8C are COMPLETE** as default-off offline code/test acceptance through
+[PR #69](https://github.com/jnc247s/cloud-security-automation/pull/69), ordinarily merged at
+`599e155090b654f09987f3d48e8c431b116ba7c4`. Original test-only predictions, material bounded
+READ-COMMITTED repair, failed fixtures/helpers/setup runs and qualified historical evidence
+remain intact. This receipt supersedes their pending gates, not their original scope or limits.
+Sprint 8 remains IN PROGRESS; 8D/8E remain PLANNED, and this plan remains active.
+
+Exact-commit independent REVIEW_PASS covers `d7d421eaf8afd06c474b210c4ff776339c471f01`, reviewed
+tree `6cc196972e4d236a93bcf58d9b081bbff01c8854`, with no actionable findings after all 25 paths
+and receipt-refresh callers were inspected. Fresh independent executions passed 142 reader
+guards/contracts in 3.30s and 29 PostgreSQL/installed cases in 308.29s, without warnings/skips,
+plus Ruff, 453-file formatting and committed whitespace. Saved 170-case matrix, complete
+3,755-case backend and 76-case browser primaries were independently audited, not rerun.
+Frontend/image/Compose/startup remained the carried local receipts, not independent reruns.
+
+| Delivery gate | Complete first-attempt primary result |
+| --- | --- |
+| [Push CI 38516828748](https://github.com/jnc247s/cloud-security-automation/actions/runs/38516828748), job 115697407639 | 3,755 backend cases in 3671.23s; reviewed feature checkout `d7d421e` |
+| [PR CI 38516850088](https://github.com/jnc247s/cloud-security-automation/actions/runs/38516850088), job 115697473180 | 3,755 backend cases in 3689.49s; synthetic checkout `3f928d1`, exact C1/feature parents |
+| [Exact-main CI 38523209002](https://github.com/jnc247s/cloud-security-automation/actions/runs/38523209002), job 115717457610 | 3,755 backend cases in 3632.57s; exact merged checkout `599e155` |
+
+Each full primary matched all 163 backend files, all 696 PostgreSQL cases/33 files without
+skips, protected old/new process coverage, 19 existing SQLite warnings, unchanged 139 frontend
+cases/eight files and all 76 unique browser identities (38 Chromium/38 Firefox, one worker,
+zero retries), Ruff/453-file formatting, image build and all 18 successful job/cleanup steps.
+Primary SHA-256 values, in table order, are
+`dfd36f8e3c262900abb141f364e82d35bb5f28f8ba18d2c15ba0056ec679374f`,
+`53fc6ac18113e5495547e2217bc756a9ff890cc6a549f3f426ce26770338931c` and
+`9d62c614dd6077d7c9eeb033820c6a517c863644daae496e8507ebaf5cec90c0`.
+
+The standing-authorized merge used the exact reviewed head without force/admin/protection
+bypass or branch deletion. Merged tree equals the reviewed tree; its parents are exactly
+`76e0f7866dddb41d3ccd61913fbbeb36d594808e` and the reviewed feature head. The feature branch,
+all existing worktrees and unrelated parent skills were retained. Clean local main was normally
+fast-forwarded to the accepted merge, then `codex/sprint-8d-preflight` began owner reconciliation
+and analysis preparation only; no 8D runtime/UI implementation or design approval is inferred.
+
+Migration 0010, schemas, API bodies, roles, credentials, worker runtime, technical results and
+finding/remediation lifecycle separation remain unchanged. Current-source browser proof does
+not diagnose earlier Firefox/navigation/reader failures or repair the user's scan-picker/back-
+navigation report. Physical ECS/IAM/network isolation, live-provider/key/workload compatibility,
+operator migrations, deployment and production remain separately authorized and unperformed.
+No live AWS/IdP/IAM/secret operation or Sprint 9+ work occurred. Next: separate 8D preflight,
+stop for newly required architecture/design choices, then accepted dashboard work and 8E.
+
+### 8D analysis preflight and pending design decision — 2026-10-14
+
+The [8D preflight](../../sprint-8d-preflight.md) inspects the current React/Vite/FastAPI
+session/BFF/API/service/history/audit boundaries, callers and accepted tests. It recommends
+sequential READ history/navigation, a narrowly opt-in prepared-operation/manual workflow, then
+complete integrated UI acceptance. D1--D3 are proposed browser authority/recovery/scope choices,
+not approved predictions. Standing routine workflow cannot decide them; stop before implementing
+the new contracts. 8D/8E remain PLANNED, Sprint 8 IN PROGRESS and the full goal ACTIVE.
+
+Source triage confirms persistent history/UUID selection and browser Back but no explicit
+clear/focus-return control or browser scan POST. Mobile sections stack and the previously
+demonstrated pointer/layout race remains. The original operator build/data/cause is not
+reproduced or attributed. No general scan launcher, worker launch, API/schema/default/credential
+change, live provider or later-sprint implementation is inferred from the preflight.
+
+Fresh existing checks passed 219 dashboard/investigation/remediation API, security and owner
+cases in 70.14s, without warnings/skips, and 139 frontend cases/eight files in 26.63s using the
+already-installed exact Node/pnpm pins. These are not tests of the proposed browser mutations.
+The global pnpm mismatch stopped before tests; an isolated async probe reproduced restricted
+startup stalling and completed outside that environment. Only revalidated owned test/probe
+children were stopped; unchanged authorized-local tests passed. Original receipts remain and
+no application defect/platform mechanism is claimed. Final post-preflight contracts/quality
+passed 103 cases in 0.43s, plus Ruff/454-file formatting/whitespace. Documentation-only current-scope/migration/API-index discrepancies were
+reconciled without rewriting old predictions or modifying runtime. Existing branches/worktrees/
+skills and the uncommitted acceptance-owner refresh remain preserved; no new agent, commit,
+publication, merge, live AWS/IdP/IAM/secret/operator-database/deployment or Sprint 9+ action.
+
+## Approved 8D predictions
+
+On 2026-10-14, after receiving the D1--D3 design summary and full preflight, the user requested
+“Continue and implement”. This approves that package and the following sequential plan; it
+does not authorize live AWS, worker operation, deployment, IAM/secrets or operator databases.
+The original analysis checkpoint remains historical. The full Sprint 8 goal is active again.
+
+- D1: reuse React/TypeScript/Vite and the authenticated FastAPI READ/bearer boundary. Add six
+  typed history GETs. Browser writes are independently default-off and require enabled OIDC,
+  exact Origin/fetch-site, CSRF/session context, fresh identity/capability, fixed typed operations,
+  bounded input and renewed API checks. Only verified non-secret issuer/feature hints are additive.
+- D2: prepare a server UUID and frozen operation in bounded session-scoped process-local memory
+  (16/session, 256 total, five-minute preparation/session deadline); explicitly confirm/submit.
+  Same-session reload recovers coordination without Web Storage. Explicit retry preserves actor,
+  key and input. No automatic retry, replacement intent or renewed grant. Forwarded uncertainty
+  is not cancellation; process/session loss requires manual immutable-history reconciliation.
+- D3: bounded scan selection/back/focus/stable-control repair and remediation workflow only.
+  Ordinary Start scan remains excluded. Separate historical approval/current blockers, execution
+  phase/reservation, verification verdict, technical results and finding disposition. Browser
+  admission never launches the isolated worker; quarantine/late ACK never becomes verified.
+
+### Sequential implementation and acceptance
+
+1. **8D1 IN PROGRESS:** six typed READ adapters; guarded proposal/decision, v1/v2 execution and
+   verification views; exact finding/occurrence bindings; separate states; explicit navigation
+   clearing/focus return and stable scan controls. No mutations, schema/default/credential changes.
+2. **8D2 PLANNED:** approved default-off preparation/confirmation/manual proposal, decision,
+   revocation, admission and linked-verification forms, bounded recovery and signed three-human
+   API/history path. No generic POST proxy, public worker launcher or ordinary scan POST.
+3. **8D3 PLANNED:** full authority/replay/expiry/logout/cross-tab/response-loss/reload/capacity/race
+   acceptance; offline installed worker, managed read-only verification, disposable PostgreSQL;
+   two-browser, keyboard/mobile and retained-history/default-off compatibility.
+
+Each slice requires targeted tests followed by Ruff/format/full backend regression, relevant
+disposable PostgreSQL, frontend type/lint/unit/build, browser and Compose/image validation;
+exact-commit independent review and required delivery/CI/merge/exact-main gates precede the next
+slice. Reuse the existing reviewer under standing authorization, without new parallel agents.
+8E whole-sprint acceptance/closeout remains required. Preserve every failed receipt, old
+prediction, unrelated skill, existing branch/worktree and accepted 0--7/8A--8C contract.
+
+### Local 8D1 implementation checkpoint
+
+Implemented the six fixed typed BFF GETs through `Dashboard.read`, on-demand proposal/decision,
+v1-human/v2-worker execution and verification history from exact assessment/finding context,
+closed display schemas and immutable selection/cross-history bindings. Approval/current blockers,
+phase/reservation, verification verdict, technical results and finding handling stay separate.
+Other retained occurrences are explicitly labeled instead of substituted. Added explicit Back
+and focus return, stable UUID/paging placement above changing history and informative empty states.
+No browser POST, bootstrap fields, new flags, schemas/defaults, service interfaces, credentials,
+worker operation or ordinary Start scan is included. Existing React/Vite/FastAPI remains intact.
+
+Added signed all-role READ, typed injection, expiry/forged-token/context, in-flight logout,
+unchanged SQLite history and default-off coverage; frontend guard/UI/navigation regressions;
+12 intended new browser cases across both projects, using real services and disposable PostgreSQL
+with AWS offline. The browser fixture adds authority/verification history before legacy scans
+can stale its baseline and scopes the old resolved-finding selector to its original scan. Old
+browser cases/assertions/retries/timeouts remain unchanged. New browser journeys are not run yet.
+
+Local checks passed, without skips/warnings:
+
+- `pytest tests/api/test_dashboard_remediation_api.py -q`: initial 37 cases in 28.67s.
+- `pytest tests/api/test_dashboard_remediation_api.py tests/api/test_dashboard_api.py
+  tests/api/test_dashboard_investigation_api.py tests/unit/security tests/unit/contracts -q`:
+  254 cases in 92.58s before 18 additional session-denial cases.
+- `pytest tests/api/test_dashboard_remediation_api.py tests/unit/test_dashboard_config.py -q`:
+  expanded 74 cases in 39.04s; added default-off route-installation case separately passed in 0.57s.
+- Pinned Node 24.19.0/pnpm 11.19.0 focused frontend: 73 cases in 3.74s; complete frontend:
+  208 cases/10 files in 8.26s, typecheck/lint/build passed (build 602ms). Final e2e edits passed
+  typecheck/lint. Ruff, 456-file format check and whitespace passed.
+
+Preserved setup failures: global Python collection lacked the existing pinned `httpx2` (no tests
+ran); corrected to the existing parent virtual environment without installing/changing packages.
+An explicit phase-helper type corrected two TypeScript inference diagnostics. Restricted temporary
+storage caused ENOENT in two frontend suites; the unchanged tests passed with an owned stable TEMP.
+Python formatting/import diagnostics were corrected, not suppressed. These are not full acceptance.
+
+Docker-dependent verification is stopped at engine readiness. Desktop start reports already
+running, but its local engine/status requests stalled; the Docker WSL VM was stopped and its
+socket absent. Ordinary restart requested a 45-second bound but did not return after more than
+two minutes; its operation outcome is unconfirmed. Only precisely revalidated owned diagnostic
+clients were stopped, not Desktop/backend/WSL/user containers. A fresh owner-bounded local engine
+probe timed out after 15 seconds. No disposable database/container has been created in this slice;
+no Docker reset/data deletion occurred. Docker must become ready before complete regression,
+PostgreSQL, two-browser, Compose/image/startup, exact-commit independent review and delivery gates.
+Do not run the full suite with PostgreSQL skipped or advance to 8D2 to bypass this dependency.
+
+Current branch is `codex/sprint-8d-preflight`, still at accepted `599e1550`; remote main was checked
+and matches. The original 14 task-owned dirty paths plus scoped implementation remain uncommitted,
+unstaged and unpublished. All 78 branches/three worktrees are preserved, and unrelated skills
+were untouched/excluded. No new reviewer, live AWS/IdP/IAM/secret/operator-database/deployment,
+production operation or Sprint 9+ work occurred. 8D1/8D/Sprint 8 are not accepted or complete.
+
+### Complete local 8D1 validation 2026-10-15
+
+After the user reported Docker running and requested continuation, the explicitly local engine
+responded with version 29.5.2 outside the restricted sandbox. The restricted probe was denied
+permission; it is not evidence that the restored engine was unhealthy. Earlier Docker startup
+failures, stop/restart attempts and recoverable socket-only folder preservation remain historical.
+The second socket-folder rename was denied and made no change. Its Administrator prompt was
+never authorized or launched; the existing recoverable backup remains preserved. No reset,
+permission change or deletion of operator data occurred in this workflow. The user's subsequent
+engine recovery is observed, not attributed to an unproven repair cause.
+
+Current-source focused dashboard/remediation/investigation/security/owner checks passed
+**273 cases in 119.92s**, without warnings/skips. Pinned Node 24.19.0/pnpm 11.19.0 frontend
+typecheck/lint, **208 cases/10 files in 34.26s**, and build (693ms) passed using an owned TEMP.
+Ruff, 456-file formatting and whitespace checks passed. No dependency or tool pin changed.
+
+Complete regression passed **3,812 unique cases/164 files in 4029.21s**, native exit 0, including
+all **696 PostgreSQL cases/33 files** without skips. The same 19 existing SQLite datetime-adapter
+warnings remain. Every primary case identity and per-file count matched the current collection;
+the closed semantic identity for the one existing collection-generated UUID4 parameter remains
+unchanged. Primary SHA-256 is
+`d4b603fd5fe4312b23d74758942ba353772e9f2c3fbfd618a830d2f2c4e0c1b7`.
+Owned temporary database/process/network cleanup succeeded. All **539 frozen source paths**
+matched their path sets and bytes before these receipt edits; runtime/tests/migrations/configuration
+and frontend were unchanged throughout the full run.
+
+The 12 new signed READ/history/verdict/keyboard Back and desktop/mobile pointer journeys passed
+in 32.6s. The first complete browser run failed: 18 passed, one existing NIST session-expiry test
+timed out at 30 seconds, 69 did not run, and one secondary error was reported. Diagnostics saw a
+current report 401 and session request without its response. The unchanged isolated expiry
+journey subsequently passed in both browsers (13.7s), observing session 200/authenticated false
+and cleared UI. One bounded complete recheck then passed **all 88 unique journeys in 2.1m**:
+44 Chromium/44 Firefox, one worker, zero retries/skips. Every native case identity matched,
+including all 76 accepted journeys and 12 additions. Assertions, timeouts, security headers and
+browser settings were unchanged. Primary SHA-256 is
+`b3638bd522140b149a4e28570b2acbaecf4297ffe9186c13e5182530ba2b45a3`.
+The first failure remains retained; later passes do not establish its cause or an application
+repair. No further browser rerun is inferred. Owned browser database/process/network cleanup
+succeeded. The non-root offline image verified all 538 included frozen paths and exact Node/pnpm/
+Playwright 1.63.0; only `.env.example` was excluded. Its Python was 3.12.3, distinct from host
+regression 3.14.5 and the API image's 3.12.15.
+
+Compose configuration passed without an operator env file. API image
+`sha256:2e84ec243bc1d2cfbaa5b70f4f31b65842933e95b90424bf8d4c407bf19f6cca` passed non-root,
+network-disabled, read-only-root startup with fresh temporary SQLite: migration 0010,
+health/readiness, bearer-protected verification routes and default-off admission/verification.
+These are offline/local gates, not physical ECS/IAM/network isolation or live-provider proof.
+
+The scoped delivery verifier requires complete 3,812/164/696/33 backend scope, 208 frontend cases,
+88 browser identities, protected process/verification coverage and all 18 quality/image/cleanup
+steps with exact checkout identity. Seventeen synthetic verifier checks passed; they are not
+actual candidate CI. The scoped observer/watch scripts passed syntax checks without launching CI.
+Receipt-only owner edits require fresh owner/quality checks. Then a logical scoped commit and
+exact-commit independent review precede both complete candidate primary audits, ordinary
+expected-head guarded merge and complete exact-main audit. Those gates remain open.
+
+The same 27 task paths remain on `codex/sprint-8d-preflight`, with accepted main still `599e1550`.
+All 78 branches/three worktrees and unrelated parent skill files are preserved. No new reviewer,
+commit, push, PR, merge, browser mutation, live AWS/IdP/IAM/secret, operator-database, deployment
+or Sprint 9+ operation occurred in this checkpoint. **8D1/8D/Sprint 8 remain IN PROGRESS**;
+8D2/8D3 and 8E have not started. No local receipt alone accepts the slice or completes the goal.
+
+Post-receipt owner checks passed 103 cases in 0.79s without warnings/skips; Ruff, 456-file
+formatting and whitespace passed. Hash/path comparison confirms that only CHANGELOG, ROADMAP
+and this plan differ from the full-run freeze. Every runtime/test/migration/configuration and
+frontend byte remains unchanged. This is ready for scoped commit and exact-commit review,
+not publication or slice acceptance before the remaining gates pass.
+
+### 8D1 independent review and owner correction 2026-10-15
+
+Exact-commit independent review returned **REVIEW_FAIL with one LOW documentation finding** at
+`62a54680a712b27712571ba25ea003f8f03973bf`, tree
+`036b47ff9fd9b020a5bdf12a1f8a1a8a6a6d1a2f`. The API overview incorrectly said the BFF allowlist
+was unchanged and proxied none of the remediation routes, contradicting the six new READs and
+its own 8D1 section. No additional correctness, security or compatibility finding was identified
+across the 27-path candidate. The original failed verdict remains historical, not replaced by
+the correction's self-checks.
+
+Fresh independent execution passed 273 API/security/owner cases in 130.05s and 208 frontend
+cases/10 files in 6.43s, without warnings/skips; typecheck/lint/build, Ruff, 456-file formatting
+and whitespace passed. The reviewer independently audited, rather than reran, all 3,812 backend
+primary identities/164 files including 696 PostgreSQL cases/33 files and all 88 browser identities.
+Both primary hashes matched; the one source-proven UUID4 collection label retained its closed
+normalization. The 19 existing SQLite warnings and first failed browser run remain qualified
+as above. Source/index/branch/worktree/parent-skill preservation and exact owned cleanup passed.
+
+The bounded owner correction limits the overview prohibition to the unproxied POST operations,
+names the six candidate history GETs and preserves cookie/bearer separation. Only API prose
+and this review receipt change; runtime/tests/frontend/schema/defaults/credentials do not.
+Owner/quality/fingerprint checks and an exact corrected-commit review remain required before
+publication. 8D1/8D/Sprint 8 remain IN PROGRESS; no 8D2/8D3/8E or later-sprint work starts here.
+
+The owner-only correction passed all 103 contract checks in 0.68s, Ruff lint, 456-file formatting
+and whitespace checks. Exact path/hash comparison against the retained 539-file full-run freeze
+allows only CHANGELOG, ROADMAP, this plan and the reviewed API prose correction to differ;
+all runtime, tests, frontend, migrations and configuration bytes remain unchanged. The original
+freeze and primary logs are retained. A separate logical repair commit preserves the reviewed
+implementation commit; exact corrected-head review and all delivery gates remain pending.
+
+### Accepted 8D1 history and navigation 2026-10-15
+
+**8D1 is COMPLETE** through [PR #70](https://github.com/jnc247s/cloud-security-automation/pull/70)
+at `d6a37658f2d34f94d26a475d91b95ef7a511d940`. This supersedes the historical pending checkpoints
+above, not their predictions or unsuccessful receipts. Sprint 8/8D stay IN PROGRESS; 8D2/8D3
+and 8E remain PLANNED. Ordinary Start scan remains excluded.
+
+The existing reviewer returned exact corrected-head REVIEW_PASS with no remaining findings at
+`f2a83bbaca888aa761f9578cdd72fa5ca0348a75`, tree `f7c399635740c0e39f7cf0bd4488c6ff1c8be806`.
+The LOW API overview finding is independently closed. The separate prose/receipt repair commit
+preserves implementation commit `62a5468`. Fresh follow-up execution passed 103 owner contracts
+in 0.67s without warnings/skips, Ruff, 456-file formatting and correction/full-slice whitespace.
+The previous 273 backend/208 frontend executions and independently audited full local primaries
+remain distinct from this bounded follow-up; the original REVIEW_FAIL is retained.
+
+Both complete first-attempt candidate primary audits passed, followed by ordinary expected-head
+guarded merge and complete exact-main audit. Actual checkouts, reviewed tree and exact parents
+were verified, not inferred from green statuses. Each run passed 3,812 backend cases/164 files,
+including all 696 PostgreSQL cases/33 files without skips, 208 frontend cases/10 files, all 88
+browser identities (44 Chromium/44 Firefox, one worker, zero retries/skips), quality/build/image
+and all 18 successful job/cleanup steps. The 19 SQLite datetime-adapter warnings match the
+accepted baseline's message, source and migration-test group. The inherited setup-node punycode
+deprecation warning also predates this slice; no warning was suppressed.
+
+- [Push 38784762889](https://github.com/jnc247s/cloud-security-automation/actions/runs/38784762889),
+  job `116593797858`: checkout `f2a83bb`, parent `62a5468`; backend 3663.56s;
+  primary SHA-256 `0c1cab47b5e690d731beef94fd99a22cfbc25abfe28cf50226aad25cd08bce6a`.
+- [PR 38784800990](https://github.com/jnc247s/cloud-security-automation/actions/runs/38784800990),
+  job `116593925808`: synthetic checkout `901a644`, parents `[599e155, f2a83bb]`; backend 2601.86s;
+  primary SHA-256 `00db460372df5f2f24bfeaa9f46b2cac070c34a593e5c7e6e7e7848d2d81b330`.
+- [Exact main 38794113567](https://github.com/jnc247s/cloud-security-automation/actions/runs/38794113567),
+  job `116625912908`: checkout `d6a3765`, parents `[599e155, f2a83bb]`; backend 3266.04s;
+  primary SHA-256 `c5dd633a9a92f4e3a6a38151da895b984dee9f80e317824b0aa0f12fe92606f6`.
+
+Every tree equals `f7c399635740c0e39f7cf0bd4488c6ff1c8be806`. The early completed-PR primary
+was retained separately and matches the paired audit hash. One read-only observer ended on a
+TLS handshake timeout; direct reads confirmed the original CI run, and only the observer was
+restored. No CI rerun, new attempt or test restart followed that observation failure.
+
+The first local browser run remains 18 passed/one session-recovery timeout/69 not run/one
+secondary error. Its cause is unconfirmed; isolated/full rechecks and three green CI runs do
+not diagnose it or prove a repair. No assertion, timeout, retry or security header was weakened.
+The original operator build/data/cause and physical/live-provider limitations remain.
+
+At delivery, the 539-file freeze matched except the four explicit owner receipt/API prose
+changes; runtime/tests/frontend/migrations/configuration were unchanged. All 78 existing
+branches, three worktrees and three parent skill hashes were preserved; the remote feature
+branch remains. There was no force/admin bypass, branch deletion, operator migration, live AWS,
+IAM/secret change, deployment, production operation or Sprint 9+ work. Scanner read-only access,
+separate worker authority and finding/technical/remediation lifecycles remain intact; head is 0010.
+
+Clean local main was normally fast-forwarded to the audited merge, then scoped branch
+`codex/sprint-8d2-preflight` began owner reconciliation and analysis within the approved D1--D3
+package. All existing branches/worktrees remain, plus that one new branch. 8D2 application code
+has not started. Its contract/caller/test analysis precedes implementation; unresolved new
+architecture/design decisions still require the user. This parent plan stays active until 8E.
+
+The first owner-reconciliation check passed 102 cases and failed the accepted-history contract:
+moving the current baseline removed ROADMAP's sole full 8C2 merge SHA. The C2 acceptance paragraph
+now retains that exact historical milestone; the assertion is preserved. No runtime, schema,
+API, dependency, credentials or D2 implementation changes accompany this owner correction.
+Fresh owner/quality/whitespace validation is required before the next implementation step.
+
+### 8D2 analysis and implementation entry 2026-10-15
+
+The [scoped 8D2 preflight](../../sprint-8d2-preflight.md) maps the existing session, signed
+identity, typed bearer mutations, immutable history, verification submission-failure, frontend
+and browser-test contracts. It recommends coordination/store/config tests first, then fixed
+adapters, all five manual forms and the signed three-human path. These remain work units of
+one complete 8D2 slice, followed by all review/delivery gates; they do not narrow the goal.
+No new architecture/design choice was identified within approved D1--D3. Standing approval and
+the user's continuation authorize beginning that bounded implementation.
+
+Fresh preflight selection passed 295 existing backend cases in 122.77s without warnings/skips;
+the durable primary records owned tmpfs database cleanup. After the native observation handle
+was unavailable, the complete saved primary was reconciled without restarting the run. All 539
+source paths/hashes were independently verified unchanged. This is not new 8D2 functionality,
+full regression or a fresh frontend/browser run. The earlier 102-pass/one-failure owner result
+remains historical; the preserved-history correction subsequently passed all 103 owner tests.
+
+The first implementation work unit adds non-authorizing frozen coordination, session-bound
+atomic transitions/capacity/expiry tests and the independent default-off setting. No API domain,
+schema, role, worker, scanner, credential, live operation or later-sprint change is authorized.
+8D2 must remain unaccepted until the whole slice passes its gates; 8D3 and 8E remain required.
+
+### Local 8D2 server work units 2026-10-15 not accepted
+
+Implemented frozen typed preparation, bounded session-owned coordination and the independent
+default-off flag, followed by fixed prepare/submit/GET-recovery adapters that re-enter existing
+bearer APIs. Bootstrap adds fresh verified issuer/roles and a non-authorizing remediation hint.
+The accepted two-value Dashboard session interface remains; write checks do not use cached role
+hints. No bearer/domain model, enum, service, role map, ORM, migration, worker or scanner change.
+
+Preparation is five-minute/session-bound, 16/session and 256 total. An atomic claim precedes
+dispatch; locks never span HTTP/authentication. Explicit retries reuse actor/key/body and do not
+renew domain authority. Closed 12 KiB JSON/header/origin/fetch-site/CSRF/context checks reject
+injection and sanitized errors never echo input/upstream content. Normal and submission-failed
+verification references require bound READ history; changing phase/blockers/receipts are not
+immutable comparisons. History 401 revokes the session; late results cannot recreate it.
+Forwarded loss/expiry/denial stays uncertain without a replacement intent or cancellation claim.
+
+Validation history is retained rather than rewritten:
+
+- Initial coordination/config tests: 124 passed in 0.48s. Initial lint found 13 long test lines
+  and two unformatted test files; ordinary formatting corrected them without assertion changes.
+- Broader owner/config run: 264 passed/one failure because the progress assertion still expected
+  PLANNED after implementation began. Its exact expected top-level status is now IN PROGRESS;
+  original approved-prediction assertions remain. Corrected run: 265 passed in 1.26s; Ruff lint,
+  459-file formatting and whitespace passed.
+- Initial signed adapter run: 39 passed/one failure in 29.24s. The new test attempted another
+  login while already authenticated. It now performs the required real logout before sign-in;
+  production authentication and existing assertions were not weakened.
+- Expanded signed five-operation coverage then passed 45 cases in 37.20s, including three
+  distinct identities, no ADMIN self-approval, exact history, same-key committed-response-loss
+  recovery and accepted verification submission-failure references. Source freeze: 545 paths.
+- After adding malformed/cross-bound reference and history-401 protection plus PostgreSQL
+  acceptance, the combined selection passed **458 cases in 219.31s**, including all **13 new
+  PostgreSQL journeys**, without warnings/skips. Retained dashboard/investigation/remediation
+  APIs, security/config/contracts also passed. Owned temporary tmpfs cleanup and all 546 frozen
+  source paths/hashes passed before subsequent owner/validation-environment edits.
+
+The legacy browser fixture and validation runner explicitly keep the new flag false, independent
+of the caller's opt-in. Owning API, architecture, security/threat, persistence, operations and
+status documents distinguish this local candidate from accepted 8D1. Documentation edits retain
+original predictions and failures; the documentation skill guided that surgical reconciliation.
+Environment guidance kept credentials server-side and validation configuration separate; no
+environment pull, operator env-file/credential edit or platform migration occurred.
+
+Frontend forms/recovery, opt-in isolated browser fixture, additional adversarial API tests and
+complete 8D2 regression/frontend/browser/image gates remain. Then exact-commit independent
+review with the existing reviewer, candidate primary audits, guarded merge and exact-main audit
+are required before 8D3. These server work units do not complete 8D2/8D/Sprint 8 or the goal.
+All changes are local/uncommitted on the scoped branch; no reviewer, publication, merge, operator
+migration, live AWS/IdP/IAM/secret/deployment/production or later-sprint operation occurred.
 
 Post-owner checks passed 266 coordination/config/validation-environment/owner cases in 1.35s,
 Ruff lint, 464-file formatting and whitespace. An earlier post-owner selection passed 265 in
@@ -6088,3 +7199,21 @@ assertions while removing the state-commit race; no timeout, retry, assertion, i
 application, API, authentication, fixture protocol, browser preference, dependency or security
 boundary changes. Fresh exact-head validation/review, both primary audits, guarded merge and
 exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+The first commit of that follow-up accidentally replaced the active plan's middle history with a
+tool-output truncation marker while retaining its beginning and latest receipts. Exact-head
+[push CI 47181147069](https://github.com/jnc247s/cloud-security-automation/actions/runs/47181147069)
+and [pull-request CI 47181158497](https://github.com/jnc247s/cloud-security-automation/actions/runs/47181158497)
+both detected the loss through the unchanged accepted-history contract. Each passed Ruff and
+formatting plus 4,614 other backend cases, including the full PostgreSQL collection, then failed
+the same assertion because `### Accepted 8C2 integrated verification acceptance` was absent.
+Both reported the same 19 known SQLite warnings; dashboard, browser and image steps were correctly
+skipped after the backend failure, while post-checkout and owned container cleanup passed. The
+complete failed logs and all 18 step records remain preserved.
+
+The bounded repair restores the exact active-plan history from the preceding reviewed head and
+retains every later failure/repair receipt through this paragraph. It changes no application,
+test, migration, schema, API, authentication, fixture, timeout, retry, browser, dependency or
+security behavior. Fresh focused validation, exact-head independent review, both complete
+candidate primary audits, guarded merge and exact-main audit remain required. Sprint 8 remains
+IN PROGRESS and 8E PLANNED; no 8E or live operation begins here.
