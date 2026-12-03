@@ -1,3 +1,4 @@
+import { openRetainedScan } from './history-page';
 import { test, expect, type Page, type Locator, type Request } from '@playwright/test';
 import type { NistReport, Counts, NistControl } from '../src/nist-api';
 import type { Assessment, AssessmentDetail, Citation, Relationship } from '../src/investigation-api';
@@ -19,11 +20,7 @@ async function login(page: Page, role = 'VIEWER', subject = 'test-reader') {
   await expect(page.getByRole('button', { name: 'Sign out' })).toBeVisible();
 }
 async function open(page: Page, scan: string): Promise<NistReport> {
-  const loaded = page.waitForResponse(r => r.url().endsWith(`/scans/${scan}/technical-posture`) && r.request().method() === 'GET');
-  await page.getByLabel('Open scan by UUID').fill(scan);
-  await page.getByRole('button', { name: 'Open scan', exact: true }).click();
-  const response = await loaded;
-  expect(response.status()).toBe(200);
+  const response = await openRetainedScan(page, scan, new URL(page.url()).origin);
   await expect(page.getByRole('table', { name: `Historical technical assessments for ${scan}` })).toBeVisible();
   return response.json();
 }

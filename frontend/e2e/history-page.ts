@@ -22,6 +22,35 @@ export async function runWithHistoryCleanup(body: () => Promise<void>, cleanup: 
   if (cleanupFailed) throw cleanupError;
 }
 
+// Both fixtures seed retained scans. A missing loading message alone can also mean
+// that the signed-in shell has not mounted yet.
+export async function openRetainedScan(page: Page, scan: string, origin: string) {
+  const history = page.getByRole('region', { name: 'Scan history', exact: true });
+  await expect(history.locator('.scans li').first()).toBeVisible();
+  const input = history.getByLabel('Open scan by UUID');
+  await input.fill(scan);
+  await expect(input).toHaveValue(scan);
+
+  const detailUrl = origin + '/dashboard/api/scans/' + scan;
+  function getResponse(url: string) {
+    return page.waitForResponse(response => response.url() === url && response.request().method() === 'GET');
+  }
+  // Observe both reads before the native click, and attach rejection handlers to
+  // both immediately so teardown cannot obscure a failed selection assertion.
+  async function submit() {
+    await history.getByRole('button', { name: 'Open scan', exact: true }).click();
+    await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBe(scan);
+  }
+  const [detail, posture] = await Promise.all([
+    getResponse(detailUrl),
+    getResponse(detailUrl + '/technical-posture'),
+    submit()
+  ]);
+  expect(detail.status()).toBe(200);
+  expect(posture.status()).toBe(200);
+  return posture;
+}
+
 // A pagination response is not a settled UI. Keep subsequent native interactions
 // after the exact current page is rendered, not across its asynchronous relayout.
 export async function turnHistoryPage(page: Page, direction: 'Next page' | 'Previous page', offset: number): Promise<ScanPage> {
