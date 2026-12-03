@@ -27,6 +27,20 @@ export async function runWithHistoryCleanup(body: () => Promise<void>, cleanup: 
 export async function openRetainedScan(page: Page, scan: string, origin: string) {
   const history = page.getByRole('region', { name: 'Scan history', exact: true });
   await expect(history.locator('.scans li').first()).toBeVisible();
+  // Selecting the already-selected UUID is intentionally a no-op in ScanShell
+  // and therefore emits no detail/posture reads. Return to the empty selection
+  // first so this helper always owns the two exact reads it proves below.
+  if (new URL(page.url()).searchParams.get('scan') === scan) {
+    const back = page.getByRole('button', { name: 'Back to scan selection', exact: true });
+    await expect(back).toBeVisible();
+    await back.click();
+    // pushState is synchronous, but the React selection commit is not. Prove
+    // the empty-selection render before reselecting so the two state updates
+    // cannot collapse into the same UUID and suppress its read effect.
+    await expect(page.getByText('Select a scan to view its exact scope and report availability.', { exact: true })).toBeVisible();
+    await expect(back).toHaveCount(0);
+    await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBeNull();
+  }
   const input = history.getByLabel('Open scan by UUID');
   await input.fill(scan);
   await expect(input).toHaveValue(scan);
@@ -37,17 +51,17 @@ export async function openRetainedScan(page: Page, scan: string, origin: string)
   }
   // Observe both reads before the native click, and attach rejection handlers to
   // both immediately so teardown cannot obscure a failed selection assertion.
-  async function submit() {
-    await history.getByRole('button', { name: 'Open scan', exact: true }).click();
-    await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBe(scan);
-  }
+  // The completed current reads are the selection's settling boundary; checking
+  // the synchronously updated URL first added an unrelated five-second race on
+  // loaded CI runners.
   const [detail, posture] = await Promise.all([
     getResponse(detailUrl),
     getResponse(detailUrl + '/technical-posture'),
-    submit()
+    history.getByRole('button', { name: 'Open scan', exact: true }).click()
   ]);
   expect(detail.status()).toBe(200);
   expect(posture.status()).toBe(200);
+  expect(new URL(page.url()).searchParams.get('scan')).toBe(scan);
   return posture;
 }
 

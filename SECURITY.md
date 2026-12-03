@@ -1,11 +1,12 @@
 # Security policy and engineering boundaries
 
 This document defines permanent repository security rules for accepted Sprints 0--7,
-Sprint 8A/8B, default-off 8C, 8D1 READ history and separately default-off 8D2 manual workflow.
+Sprint 8A/8B, default-off 8C, 8D1 READ history, the separately default-off 8D2 manual workflow
+and offline 8D3 dashboard acceptance.
 The accepted implementation `main` baseline is
-`f97cf7bb44a3695e514ef9aaf64dedb70a463cdc` (PR #71;
-exact-commit REVIEW_PASS, both first-attempt candidate primary audits and complete exact-main CI
-38833846226 passed). Installed-process worker tests remain based on `d3380402` (PR #66).
+`1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` (PR #72;
+exact-commit REVIEW_PASS, both final-head candidate CI audits and complete exact-main CI
+47029518591 passed). Installed-process worker tests remain based on `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 PR #59).
 Accepted 8B1 database admission and disabled/undeployed 8B2 worker code grant no deployment or
 live AWS execution authority.
@@ -613,7 +614,7 @@ private data and late results cannot restore it. A public reconciliation warning
 The local 90-journey signed browser suite passed, including three distinct verified humans and
 same-session recovery without automatic mutation. Full 8D2 review/delivery gates passed through
 PR #71 and complete exact-main CI 38833846226. This accepts default-off code, not live execution
-or deployed physical isolation. Integrated installed-worker/managed-reader UI proof remains 8D3.
+or deployed physical isolation. 8D3 accepted the integrated installed-worker/managed-reader UI path offline.
 
 Writing code or configuration never authorizes execution against production. Explicit human
 authorization is required for production deployment, Terraform apply, destructive AWS action,

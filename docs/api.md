@@ -787,7 +787,7 @@ path remains unavailable in accepted 8D1; the separately accepted 8D2 boundary f
 Accepted 8D2 passed independent review, both complete candidate primary audits, ordinary guarded
 merge through PR #71 and complete exact-main CI 38833846226. Every CI run passed 4,007 backend
 cases (714 PostgreSQL), 289 frontend cases, all 90 browser journeys and all 18 job steps without
-skips/retries. Installed-worker/managed-reader UI acceptance remains 8D3.
+skips/retries. 8D3 accepted the installed-worker/managed-reader UI path offline.
 `DASHBOARD_REMEDIATION_ENABLED` defaults false and requires the enabled OIDC dashboard when true.
 False installs none of these routes. Backend admission/verification flags and scopes remain
 independent; no worker launch or ordinary browser scan POST is added. `/api/v1` stays unchanged.

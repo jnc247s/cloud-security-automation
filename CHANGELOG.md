@@ -6,6 +6,11 @@ record the development history. Sprint state itself is authoritative only in
 
 ## Unreleased
 
+### Sprint 8D3 integrated dashboard acceptance
+
+- Selecting the same scan preserves the report, read error or pending request. Refresh explicitly reloads it.
+- Across Chromium and Firefox, 80 integrated journeys cover the installed offline worker and managed read-only verification alongside 90 retained journeys. [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) and its merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) complete 8D. Sprint 8E remains planned.
+
 <a name="sprint-8d2-local-candidate"></a>
 ### Sprint 8D2 manual remediation workflow
 
@@ -31,7 +36,7 @@ record the development history. Sprint state itself is authoritative only in
   Each CI run passed 4,007 backend cases (714 PostgreSQL), 289 frontend cases, all 90 browser
   journeys and all 18 quality/image/cleanup steps without skips/retries, with 19 existing SQLite
   warnings. The LOW API overview finding is closed; original failures remain historical.
-  Installed-worker/managed-reader UI acceptance remains 8D3; whole-sprint closeout remains 8E.
+  The 8D3 entry above records subsequent integrated dashboard acceptance.
 
 <a name="sprint-8d1-remediation-history-candidate"></a>
 ### Sprint 8D1 remediation history

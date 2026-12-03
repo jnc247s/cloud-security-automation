@@ -1,7 +1,7 @@
 import type { Locator, Page } from '@playwright/test';
 import { isProposal, isExecution, isVerification } from '../src/remediation-api';
 import { test, expect, operationOrigin } from './operation-fixture';
-import { runWithHistoryCleanup } from './history-page';
+import { openRetainedScan, runWithHistoryCleanup } from './history-page';
 
 async function login(page: Page, identity: string) {
   await page.goto(operationOrigin + '/dashboard/');
@@ -19,8 +19,7 @@ async function read(page: Page, path: string): Promise<unknown> {
   expect(response.status()).toBe(200); return response.json();
 }
 async function openFinding(page: Page, scan: string, assessment: string) {
-  await page.getByLabel('Open scan by UUID').fill(scan);
-  await page.getByRole('button', { name: 'Open scan', exact: true }).click();
+  await openRetainedScan(page, scan, operationOrigin);
   await page.getByRole('button', { name: `Open assessment ${assessment}`, exact: true }).click();
   await page.getByRole('button', { name: 'Remediation history for this finding', exact: true }).click();
 }

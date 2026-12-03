@@ -1,10 +1,11 @@
 # Architecture
 
 This document describes accepted Sprints 0--7, Sprint 8A/8B, default-off 8C verification,
-8D1 READ history and separately default-off 8D2 manual workflow.
+8D1 READ history, the separately default-off 8D2 manual workflow
+and offline 8D3 dashboard acceptance.
 The accepted implementation baseline is `main` commit
-`f97cf7bb44a3695e514ef9aaf64dedb70a463cdc` (PR #71; exact-commit independent REVIEW_PASS,
-both first-attempt candidate primary audits and complete exact-main CI 38833846226 passed).
+`1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` (PR #72; exact-commit independent REVIEW_PASS,
+both final-head candidate CI audits and complete exact-main CI 47029518591 passed).
 Installed-process write-worker test baseline remains `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 worker PR #59).
 Worker code is separate, disabled and undeployed; acceptance grants no live-operation authority.
@@ -795,7 +796,7 @@ Prepared IDs, immutable body/deadline/actor, risk and digests are reviewed befor
 confirmation. Unknown outcomes retain their original key; missing/regressed recovery cannot
 enable replacement work. Independent technical/finding/approval/execution/verification views
 remain. All 90 signed browser journeys passed, including isolated three-human BFF/bearer/API/
-PostgreSQL workflows; installed-worker/managed-reader UI acceptance remains 8D3. Full 8D2
+PostgreSQL workflows; 8D3 accepted the installed-worker/managed-reader UI path offline. Full 8D2
 review/delivery gates passed through PR #71 and complete exact-main CI 38833846226; see
 [8D2 preflight](docs/sprint-8d2-preflight.md).
 

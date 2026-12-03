@@ -1436,6 +1436,9 @@ async function nativeJourney(browser: Browser, fixture: IntegratedFixture) {
 
 for (const scenario of Object.keys(scenarioExpected) as ScenarioName[]) {
   test.describe(`scenario-${scenario}`, () => {
+    // Every integrated case owns the full isolated-fixture lifecycle and exact
+    // retained-read settling boundary. Keep one finite family-owned budget.
+    test.describe.configure({ timeout: 45_000 });
     test.use({ integratedScenario: scenario });
     const title = scenario === 'feature-hints'
       ? 'native disabled and missing UI hints → read-only history and original operation recovery → VERIFIED'
@@ -1462,7 +1465,8 @@ for (const scenario of Object.keys(scenarioExpected) as ScenarioName[]) {
       : scenario === 'quarantine' || scenario === 'late-ack'
       ? 'native three-human authority → installed offline worker → retained quarantine → no verification'
       : `native three-human authority → installed offline worker → managed read-only scan → sealed ${scenarioExpected[scenario].outcome} receipt`;
-    test(title,
-      async ({ browser, integratedFixture }) => { await nativeJourney(browser, integratedFixture); });
+    test(title, async ({ browser, integratedFixture }) => {
+      await nativeJourney(browser, integratedFixture);
+    });
   });
 }

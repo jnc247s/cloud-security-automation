@@ -24,10 +24,10 @@ workflow, but never implicitly approves architecture/design decisions or live op
 | 8C | Linked exact-policy read-only verification scan | COMPLETE |
 | 8C1 | Complete linked-verification vertical path | COMPLETE |
 | 8C2 | Integrated fault/restart, policy and historical-scope acceptance | COMPLETE |
-| 8D | Authenticated dashboard workflow | IN PROGRESS |
+| 8D | Authenticated dashboard workflow | COMPLETE |
 | 8D1 | READ remediation history and bounded scan navigation | COMPLETE |
 | 8D2 | Default-off manual preparation, confirmation and session recovery | COMPLETE |
-| 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | IN PROGRESS |
+| 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | COMPLETE |
 | 8E | Whole-sprint security/compatibility acceptance and closeout | PLANNED |
 
 Only one slice advances at a time after required review/publication/merge and green exact
@@ -7037,3 +7037,183 @@ commit, publication, merge, live AWS/IdP/IAM/secrets/operator-database/deploymen
 later-sprint work occurred during these gates. Preserve all branches/worktrees, parent skills,
 backups, dependency bytes and failed receipts. Verification guidance keeps execution, source,
 identity and cleanup proof tied together; documentation guidance preserves failures and scope.
+
+### Accepted 8D3 and dashboard workflow
+
+[PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) merged at `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60`. Its parents are `f97cf7bb` and
+`d227caaa`. The merge preserves the reviewed tree `f73edc9c67027260ed57acec8155904c5ba10cec`.
+The existing review at `b6dee14f` covered the previous candidate. Independent review of the three
+Firefox test files at `d227caaa` returned REVIEW_PASS with zero unresolved findings. The reviewer
+verified wrong-scan and failed-response rejection, ran 12 selection tests, six Firefox probes
+and the native two-tab journey. The reviewer's local governance fixture needed Docker. That
+journey passed in Firefox in both hosted candidate runs.
+
+| Run | Checkout | Full job log SHA-256 |
+| --- | --- | --- |
+| [Push 46990816205](https://github.com/jnc247s/cloud-security-automation/actions/runs/46990816205) | `d227caaa` | `e98093e22ed1159957e1f8d6022605afdf6ace7a3d1af76dcf9ff291c8f1678a` |
+| [PR 46990822734](https://github.com/jnc247s/cloud-security-automation/actions/runs/46990822734) | `2f70f452` | `7370cea24d34bf746d373930e09370f4b0378a0923007d261b0dbe42851012e1` |
+| Merged main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) | `1ed97e14` | `27434d02384a735d70e2cfa6cad2bfb9153bad9093e87098850e3d5851bee037` |
+
+All three runs passed all 18 steps. The complete logs matched the 185-file backend collection
+(4,615 tests, including 784 PostgreSQL tests in 35 files) and all 170 unique Playwright case
+identities. Chromium and Firefox each passed 85 journeys, with one worker and zero retries.
+Each run passed 295 frontend cases in 13 files, typechecking, linting, formatting, frontend
+and API builds, and service cleanup. Pytest reported the 19 known SQLite migration warnings.
+
+8D3 and 8D are COMPLETE for the offline dashboard workflow. Sprint 8 remains IN PROGRESS and
+8E remains PLANNED. The prior failed receipts and production limitations remain recorded.
+
+### 8D closeout publication CI and bounded test synchronization
+
+The documentation/status closeout was published as
+[PR #73](https://github.com/jnc247s/cloud-security-automation/pull/73) at
+`604537dc57a9d702c18bdd6fc405b84fcd9a77c9`. Its
+[push CI 47043319128](https://github.com/jnc247s/cloud-security-automation/actions/runs/47043319128)
+passed all 18 steps: 4,615 backend cases/185 files, including 784 PostgreSQL cases/35 files,
+the 19 known SQLite warnings, 295 frontend cases/13 files, 170 browser journeys split 85/85,
+the API image build and owned cleanup. The concurrent
+[pull-request CI 47043356138](https://github.com/jnc247s/cloud-security-automation/actions/runs/47043356138)
+failed browser acceptance with 164 passed and six failed; image build was dependency-skipped and
+owned cleanup passed. That failed receipt is preserved and is not waived by the passing companion.
+
+Four Firefox integrated journeys failed at the selection helper's five-second URL poll even
+though the helper separately owned exact current detail and posture response waits. The manual
+Firefox workflow used an older unsynchronized open-finding helper and timed out awaiting its
+assessment after selection. The Chromium NIST expiry journey observed a current report 401 and
+current anonymous-session request but no response before the unchanged 30-second test deadline;
+the same journey passed in Firefox in that run and both projects in the companion push run. This
+matches the previously retained response-to-session-recovery failure mode; it is not classified
+as an application or authentication defect, and no retry, timeout, assertion, browser setting or
+security boundary is changed.
+
+The bounded test-only repair makes the exact current detail/posture responses the retained-scan
+selection settling boundary, then verifies the URL. The manual workflow reuses that same helper
+before opening an assessment. Application/runtime/API/authentication behavior, fixtures,
+dependencies and accepted 8D3 evidence remain unchanged. Fresh targeted validation, exact-head
+independent review, both new candidate primary audits, ordinary expected-head guarded merge and
+complete exact-main audit remain required. Sprint 8 stays IN PROGRESS; 8E stays PLANNED. No 8E,
+live operation, production change or later-sprint work is in scope.
+
+The repaired exact head `19aec09072200907ae2d56a62949adf82ed82461`, tree
+`2b506c27d242cb212bfe6f1a695180ff54144504`, received independent REVIEW_PASS with zero
+actionable findings. Pinned TypeScript/ESLint, 776 contract/security tests, Ruff, 507-file
+formatting and whitespace passed. The reviewer independently verified the original full logs and
+that exact response settling and URL assertions remain. The fresh
+[push CI 47064993944](https://github.com/jnc247s/cloud-security-automation/actions/runs/47064993944)
+passed all 18 steps with the same complete collections, image build and cleanup.
+
+The concurrent
+[pull-request CI 47065001841](https://github.com/jnc247s/cloud-security-automation/actions/runs/47065001841)
+passed 169 browser journeys and failed only Firefox `scenario-attempt-limit`. Its three genuine
+managed-reader releases completed at 15.4, 21.2 and 27.8 seconds; the unchanged 30-second test
+deadline then closed the owned fixture while the final authenticated receipt read was starting,
+which surfaced as `ECONNREFUSED 127.0.0.1:9031`. The same exact source completed that scenario in
+20.1 seconds in the passing push run. Backend, frontend and quality passed; image build was
+dependency-skipped and owned cleanup passed. This second failed receipt is retained and is not
+waived by its passing companion.
+
+The bounded follow-up assigns only the deliberately triple-cycle attempt-limit journey a
+45-second test budget. It retains one worker, zero retries, all three installed reader cycles,
+the exhausted-attempt denial, distinct scan/verification identities, sealed receipts, database
+proof, logout/private clearing and owned cleanup assertions. Every other journey keeps the
+30-second default. No application, API, authentication, fixture protocol, browser preference,
+dependency or security boundary changes. Fresh exact-head validation/review, both new candidate
+primary audits, guarded merge and exact-main audit remain required; Sprint 8/8E scope is unchanged.
+
+At the next exact head, concurrent [push CI 47085211442](https://github.com/jnc247s/cloud-security-automation/actions/runs/47085211442)
+and [pull-request CI 47085220306](https://github.com/jnc247s/cloud-security-automation/actions/runs/47085220306)
+again exercised the same 170-case, one-worker, zero-retry collection. The pull-request run passed
+all 18 steps. The push run passed backend, frontend and quality, then browser acceptance completed
+167 cases and failed three at the unchanged 30-second case deadline: Chromium's real session-expiry
+recovery was awaiting the current anonymous-session response; Firefox `scenario-history-versions`
+was awaiting the exact retained detail/posture settling reads; and Firefox
+`scenario-governance-change` was still advancing its owned governance workflow. Image build was
+dependency-skipped and owned cleanup passed. The companion run passed those same cases in 1.1,
+16.2 and 6.6 seconds respectively. The failed push receipt remains preserved and is not waived by
+the passing companion.
+
+The bounded follow-up gives only those complete session-expiry, retained-history and governance
+workflows the same finite 45-second case budget already reviewed for the triple-cycle workflow.
+All 170 case identities, response and URL assertions, governance denials, clearing/storage proofs,
+one worker, zero retries and owned cleanup remain unchanged. Every other case retains the 30-second
+default. No application, API, authentication, fixture protocol, browser preference, dependency or
+security boundary changes. Fresh exact-head validation/review, both candidate primary audits,
+guarded merge and exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+The next exact-head [push CI 47104763855](https://github.com/jnc247s/cloud-security-automation/actions/runs/47104763855)
+and [pull-request CI 47104771038](https://github.com/jnc247s/cloud-security-automation/actions/runs/47104771038)
+both passed backend, frontend and quality, then preserved different Firefox integrated-workflow
+deadline failures. The push passed 169 browser journeys and failed only `scenario-cross-issuer`
+while its exact retained read was pending after proposal; the pull-request run passed 168 and
+failed `scenario-verified` while advancing after proposal plus `scenario-capability-loss` at the
+exact retained detail/posture response boundary. All three reached the unchanged 30-second case
+deadline. Image build was dependency-skipped and owned cleanup passed in both runs. Other complete
+integrated cases in these same logs finished as high as 30.1 seconds, including the deliberately
+triple-cycle case; both failed receipts remain preserved.
+
+The bounded follow-up assigns the 45-second case budget to the 80-case integrated workflow family,
+whose members each own a disposable fixture, signed-in browser, proposal/admission or denial,
+installed-worker boundary where applicable, exact retained reads, immutable history checks and
+owned cleanup. The 90 retained non-integrated browser cases keep their existing budgets. All 170
+identities, one worker, zero retries and every assertion remain unchanged. No application, API,
+authentication, fixture protocol, browser preference, dependency or security boundary changes.
+Fresh exact-head validation/review, both primary audits, guarded merge and exact-main audit remain
+required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+At the integrated-family head, [push CI 47125457267](https://github.com/jnc247s/cloud-security-automation/actions/runs/47125457267)
+passed all 18 steps and the complete 170-case browser collection. Concurrent
+[pull-request CI 47125467110](https://github.com/jnc247s/cloud-security-automation/actions/runs/47125467110)
+passed backend, frontend and quality, then completed 168 browser cases. Firefox
+`scenario-capability-loss` reached the finite 45-second family deadline while the retained-scan
+helper waited for responses that the application correctly does not reissue when the requested
+UUID is already selected. Chromium's shell expiry case observed the expected current 401 but
+asserted the anonymous sign-in UI before the current session-recovery response settled. Image
+build was dependency-skipped and owned cleanup passed. This failed receipt remains preserved and
+is not waived by its passing exact-head companion.
+
+The bounded test-only synchronization makes the retained-scan helper leave an already-selected
+UUID before reopening it, so every helper call owns the exact detail and posture responses it
+asserts. The shell expiry case now observes the current anonymous-session response before checking
+the cleared UI, matching the stronger accepted expiry case. The 45-second integrated family budget,
+all 170 identities, one worker, zero retries, response/status assertions, clearing proofs and owned
+cleanup remain. No application, API, authentication, fixture protocol, browser preference,
+dependency or security boundary changes. Fresh exact-head validation/review, both primary audits,
+guarded merge and exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+At the same-selection synchronization head, [push CI 47154749533](https://github.com/jnc247s/cloud-security-automation/actions/runs/47154749533)
+checked out the exact candidate and passed lint, format, all 4,615 backend tests with the 19 known
+warnings, all 295 frontend tests and 169 of 170 browser journeys. Its sole failure was Firefox
+`scenario-governance-change`: after the retained helper synchronously removed the selected UUID
+from the URL, it reselected before React had committed the empty-selection render, so the two state
+updates could collapse back to the same UUID and correctly suppress the detail/posture read effect.
+The helper then reached its finite 45-second deadline waiting for that absent response. The full
+log preserved the original timeout, its `history-page.ts:45` response boundary and the secondary
+owned-cleanup warning; image build was dependency-skipped and owned container cleanup passed.
+Concurrent [pull-request CI 47154761145](https://github.com/jnc247s/cloud-security-automation/actions/runs/47154761145)
+passed the exact candidate and all 170 browser journeys, so the push failure is preserved rather
+than waived by its companion.
+
+The bounded test-only follow-up proves the empty-selection UI commit (selection guidance visible
+and Back control absent) before refilling and reopening the UUID. This preserves both exact response
+assertions while removing the state-commit race; no timeout, retry, assertion, identity, worker,
+application, API, authentication, fixture protocol, browser preference, dependency or security
+boundary changes. Fresh exact-head validation/review, both primary audits, guarded merge and
+exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+The first commit of that follow-up accidentally replaced the active plan's middle history with a
+tool-output truncation marker while retaining its beginning and latest receipts. Exact-head
+[push CI 47181147069](https://github.com/jnc247s/cloud-security-automation/actions/runs/47181147069)
+and [pull-request CI 47181158497](https://github.com/jnc247s/cloud-security-automation/actions/runs/47181158497)
+both detected the loss through the unchanged accepted-history contract. Each passed Ruff and
+formatting plus 4,614 other backend cases, including the full PostgreSQL collection, then failed
+the same assertion because `### Accepted 8C2 integrated verification acceptance` was absent.
+Both reported the same 19 known SQLite warnings; dashboard, browser and image steps were correctly
+skipped after the backend failure, while post-checkout and owned container cleanup passed. The
+complete failed logs and all 18 step records remain preserved.
+
+The bounded repair restores the exact active-plan history from the preceding reviewed head and
+retains every later failure/repair receipt through this paragraph. It changes no application,
+test, migration, schema, API, authentication, fixture, timeout, retry, browser, dependency or
+security behavior. Fresh focused validation, exact-head independent review, both complete
+candidate primary audits, guarded merge and exact-main audit remain required. Sprint 8 remains
+IN PROGRESS and 8E PLANNED; no 8E or live operation begins here.

@@ -410,7 +410,7 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert executable_ids.isdisjoint({"GOV-001", "LOG-002", "LOG-003", "LOG-004"})
     assert "| Sprint 5 | AWS Evidence Expansion | **COMPLETE** |" in roadmap
     assert "| Sprint 6 | Production Security Controls | **COMPLETE** |" in roadmap
-    # Accepted 7A--7E/8A/8B/8C remain closed; dashboard/whole-sprint are pending.
+    # Accepted slices through 8D stay complete while Sprint 8 awaits its whole-sprint review.
     assert "| Sprint 7 | Dashboard / NIST Technical Posture | **COMPLETE** |" in roadmap
     assert "| Sprint 8 | Human-Approved Remediation | **IN PROGRESS** |" in roadmap
     sprint7 = _read(ROOT / "docs/exec-plans/completed/sprint-7.md")
@@ -453,7 +453,7 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert "8B is COMPLETE and 8B3 is COMPLETE" in readme_status
     assert "8B3.1 is COMPLETE" in readme_status
     assert "8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE" in readme_status
-    assert "8D is IN PROGRESS; 8E remains PLANNED" in readme_status
+    assert "8D is COMPLETE. 8E remains PLANNED" in readme_status
     assert "Browser writes/recovery belong to 8D2" in readme_status
     assert "8B3 is IN PROGRESS" not in readme_status
     assert "8B3.3 is IN PROGRESS" not in readme_status
@@ -479,7 +479,7 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert "8C2 is COMPLETE" in readme_status
     assert "### Approved 8C predictions" in sprint8
     assert "**8C is COMPLETE**" in roadmap
-    assert "| 8D | Authenticated dashboard workflow | IN PROGRESS |" in sprint8
+    assert "| 8D | Authenticated dashboard workflow | COMPLETE |" in sprint8
     assert "## Approved 8D predictions" in sprint8
     # Preserve the original predictions, but bind current state to the accepted top-level rows.
     assert "**8D1 IN PROGRESS:**" in sprint8
@@ -492,7 +492,7 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     )
     assert (
         "| 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | "
-        "IN PROGRESS |" in sprint8
+        "COMPLETE |" in sprint8
     )
     assert "### Accepted 8D1 history and navigation 2026-10-15" in sprint8
     assert "8D1 is COMPLETE" in readme_status
@@ -504,8 +504,10 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert "`f97cf7bb44a3695e514ef9aaf64dedb70a463cdc`" in roadmap
     assert "CI 38833846226" in roadmap
     assert "38827126839" in sprint8 and "38827142770" in sprint8
-    assert "**8D3 is IN PROGRESS**" in roadmap
-    assert "8D3 is IN PROGRESS" in readme_status
+    assert "**8D3 is COMPLETE**" in roadmap and "**8D is COMPLETE**" in roadmap
+    assert "8D3 is COMPLETE" in readme_status
+    assert "### Accepted 8D3 and dashboard workflow" in sprint8
+    assert "CI 47029518591" in roadmap and "CI 47029518591" in sprint8
     assert (ROOT / "docs/sprint-8d3-preflight.md").is_file()
     assert "Ordinary Start scan remains excluded" in sprint8
     assert (

@@ -29,7 +29,7 @@ mutations/recovery are separately default-off accepted 8D2 code through PR #71 a
 exact-main CI 38833846226. All review/delivery gates passed; each CI run covered 4,007 backend
 cases (714 PostgreSQL), 289 frontend cases, all 90 browser journeys and all 18 job steps. The
 verification UI test confirms an accepted request, not a completed rescan or VERIFIED receipt.
-Installed-worker/managed-reader UI acceptance remains 8D3. Ordinary Start scan remains excluded. The six GETs
+8D3 accepted the installed-worker/managed-reader UI path offline. Ordinary Start scan remains excluded. The six GETs
 retain the existing one-process, single-trust-domain/READ boundary, not tenant isolation. History
 display limits do not bound upstream payloads or independently verify hashes without source bytes.
 
@@ -142,7 +142,7 @@ proof of quiescence/effect, with no force-clear endpoint or compensating disable
 EC2 readback proves neither causation nor key/workload usability. Durable three-poll/thirty-second
 reads remain unverified within worker history. Accepted default-off 8C1 now provides a separate
 exact-policy rescan and sealed historical verdict, with integrated 8C2 deep acceptance complete;
-8D3 integrated UI and whole-Sprint-8 acceptance remain pending. Native Windows Firefox launch and local scan-picker/back-navigation reports remain
+8D3 integrated UI acceptance is complete. Whole-Sprint-8 acceptance remains pending. Native Windows Firefox launch and local scan-picker/back-navigation reports remain
 limitations, not fixes claimed by this slice. New enum/event versions require client coordination;
 new code's execution-history service requires 0009 schema and never auto-migrates. Backups, rollout,
 production PostgreSQL grants and offline/populated downgrade procedures remain separately gated.
@@ -156,8 +156,8 @@ enablement. The current migration, strict-client event compatibility and schema-
 requirements remain. Complete provider primary audits retain all 3,567 backend cases, including
 597 PostgreSQL cases without skips, and all 76 browser journeys; incomplete local primary-log
 retention and historical failed receipts retain their original limits, not inferred causes.
-The owning-document closeout passed through PR #67 and exact-main CI 38423060289. Whole Sprint 8
-is incomplete until dashboard workflow and whole-sprint acceptance succeed.
+The 8B documentation closeout passed through PR #67 and main CI 38423060289. The 8D dashboard
+workflow subsequently passed offline acceptance. Sprint 8 still requires the 8E review.
 
 ### Accepted linked verification 8C1 — MEDIUM
 
@@ -573,6 +573,6 @@ no deployment authority; the worker remains disabled and undeployed. Accepted de
 adds linked exact-policy verification; 8C2 deep acceptance
 is complete. Accepted 8D1 provides READ history and navigation, and separately default-off 8D2
 provides manual preparation, confirmation and same-session recovery. Integrated installed-worker/
-managed-reader UI acceptance remains 8D3, followed by required 8E whole-sprint acceptance;
+managed-reader UI acceptance passed in 8D3. Whole-sprint acceptance remains planned in 8E;
 deployed worker operation remains separately authorized. These limits do not
 make the accepted Sprint 4 implementation incomplete.

@@ -2,14 +2,15 @@
 
 ## Status and scope
 
-Sprint 8D3 remains unaccepted. [ROADMAP](../ROADMAP.md) owns progress and the
+Sprint 8D3 is complete through [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) and merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591). [ROADMAP](../ROADMAP.md) owns progress and the
 [active plan](exec-plans/active/sprint-8.md) owns approved work and exact historical validation
 receipts. This matrix accounts for every named requirement in the
 [8D3 preflight](sprint-8d3-preflight.md); it does not narrow those predictions or replace gates.
 
 “Local native” means a recorded Chromium and Firefox journey used real signed OIDC/BFF/bearer
 services and, where applicable, the owned installed worker, managed scanner and independent
-storage proof. It is provisional until whole-slice review and delivery. “Baseline” identifies
+storage proof. The rows below retain their original evidence and pre-merge review status.
+The [final audit](exec-plans/active/sprint-8.md#accepted-8d3-and-dashboard-workflow) records delivery. “Baseline” identifies
 inspected tests or accepted predecessor evidence, not a claim that those tests were newly run
 against the final D3 tree. Unit or API evidence alone does not establish a browser interaction.
 Collected case counts do not establish execution.

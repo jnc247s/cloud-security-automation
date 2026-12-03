@@ -196,6 +196,9 @@ test('combined NIST and expired-risk panels clear across two tabs before logout 
 });
 
 test('real server expiry returns 401 and clears all combined panels, not just report counts', async ({ page, context }) => {
+  // This case owns a complete expiry, denied-read and anonymous-session recovery
+  // boundary. Keep a finite case-owned budget without changing any proof or retry.
+  test.setTimeout(45_000);
   await login(page);
   const report = await oldHandling(page);
   await mapping(page, report, report.controls.find(c => c.enabled)!);
