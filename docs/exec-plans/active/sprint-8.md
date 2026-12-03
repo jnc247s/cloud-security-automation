@@ -7159,3 +7159,23 @@ identities, one worker, zero retries and every assertion remain unchanged. No ap
 authentication, fixture protocol, browser preference, dependency or security boundary changes.
 Fresh exact-head validation/review, both primary audits, guarded merge and exact-main audit remain
 required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+At the integrated-family head, [push CI 47125457267](https://github.com/jnc247s/cloud-security-automation/actions/runs/47125457267)
+passed all 18 steps and the complete 170-case browser collection. Concurrent
+[pull-request CI 47125467110](https://github.com/jnc247s/cloud-security-automation/actions/runs/47125467110)
+passed backend, frontend and quality, then completed 168 browser cases. Firefox
+`scenario-capability-loss` reached the finite 45-second family deadline while the retained-scan
+helper waited for responses that the application correctly does not reissue when the requested
+UUID is already selected. Chromium's shell expiry case observed the expected current 401 but
+asserted the anonymous sign-in UI before the current session-recovery response settled. Image
+build was dependency-skipped and owned cleanup passed. This failed receipt remains preserved and
+is not waived by its passing exact-head companion.
+
+The bounded test-only synchronization makes the retained-scan helper leave an already-selected
+UUID before reopening it, so every helper call owns the exact detail and posture responses it
+asserts. The shell expiry case now observes the current anonymous-session response before checking
+the cleared UI, matching the stronger accepted expiry case. The 45-second integrated family budget,
+all 170 identities, one worker, zero retries, response/status assertions, clearing proofs and owned
+cleanup remain. No application, API, authentication, fixture protocol, browser preference,
+dependency or security boundary changes. Fresh exact-head validation/review, both primary audits,
+guarded merge and exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.

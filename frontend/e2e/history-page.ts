@@ -27,6 +27,15 @@ export async function runWithHistoryCleanup(body: () => Promise<void>, cleanup: 
 export async function openRetainedScan(page: Page, scan: string, origin: string) {
   const history = page.getByRole('region', { name: 'Scan history', exact: true });
   await expect(history.locator('.scans li').first()).toBeVisible();
+  // Selecting the already-selected UUID is intentionally a no-op in ScanShell
+  // and therefore emits no detail/posture reads. Return to the empty selection
+  // first so this helper always owns the two exact reads it proves below.
+  if (new URL(page.url()).searchParams.get('scan') === scan) {
+    const back = page.getByRole('button', { name: 'Back to scan selection', exact: true });
+    await expect(back).toBeVisible();
+    await back.click();
+    await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBeNull();
+  }
   const input = history.getByLabel('Open scan by UUID');
   await input.fill(scan);
   await expect(input).toHaveValue(scan);

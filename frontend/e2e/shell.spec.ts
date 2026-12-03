@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test';
+import { test, expect, type Page, type Request } from '@playwright/test';
 import { runWithHistoryCleanup, turnHistoryPage } from './history-page';
 
 async function login(page: Page, role = 'VIEWER', subject = 'test-reader') {
@@ -167,15 +167,29 @@ test('expiry clears context, keyboard controls and mobile layout', async ({ page
   }, { times: 1 });
   const denied = page.waitForResponse(response => response.request().method() === 'GET'
     && response.url().includes('/dashboard/api/') && response.status() === 401);
-  await page.getByRole('button', { name: 'Refresh', exact: true }).click();
-  // Parallel reads may detect server expiry before the expiry POST response reaches this client.
-  await expiryCompleted;
-  expect((await denied).status()).toBe(401);
-  await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
-  await expect(page.getByText('test-network / 1.0.0')).toHaveCount(0);
-  expect((await context.request.get('/dashboard/api/scans',
-    { headers: { 'X-Dashboard-Context': beforeExpiry.session_context } })).status()).toBe(401);
-  expect((await context.request.get('/api/v1/scans')).status()).toBe(401);
+  const sessionRequests = new Set<Request>();
+  let refreshing = false;
+  const record = (request: Request) => {
+    if (refreshing && request.method() === 'GET'
+      && new URL(request.url()).pathname === '/dashboard/session') sessionRequests.add(request);
+  };
+  page.on('request', record);
+  const recovered = page.waitForResponse(response => sessionRequests.has(response.request()));
+  try {
+    refreshing = true;
+    await page.getByRole('button', { name: 'Refresh', exact: true }).click();
+    // Parallel reads may detect server expiry before the expiry POST response reaches this client.
+    await expiryCompleted;
+    expect((await denied).status()).toBe(401);
+    const recovery = await recovered;
+    expect(recovery.status()).toBe(200);
+    expect((await recovery.json()).authenticated).toBe(false);
+    await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
+    await expect(page.getByText('test-network / 1.0.0')).toHaveCount(0);
+    expect((await context.request.get('/dashboard/api/scans',
+      { headers: { 'X-Dashboard-Context': beforeExpiry.session_context } })).status()).toBe(401);
+    expect((await context.request.get('/api/v1/scans')).status()).toBe(401);
+  } finally { page.off('request', record); }
 });
 
 test('two tabs clear immediately on logout and cannot read under a replacement identity', async ({ page, context }) => {
