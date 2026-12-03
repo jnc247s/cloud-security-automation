@@ -7062,3 +7062,34 @@ and API builds, and service cleanup. Pytest reported the 19 known SQLite migrati
 
 8D3 and 8D are COMPLETE for the offline dashboard workflow. Sprint 8 remains IN PROGRESS and
 8E remains PLANNED. The prior failed receipts and production limitations remain recorded.
+
+### 8D closeout publication CI and bounded test synchronization
+
+The documentation/status closeout was published as
+[PR #73](https://github.com/jnc247s/cloud-security-automation/pull/73) at
+`604537dc57a9d702c18bdd6fc405b84fcd9a77c9`. Its
+[push CI 47043319128](https://github.com/jnc247s/cloud-security-automation/actions/runs/47043319128)
+passed all 18 steps: 4,615 backend cases/185 files, including 784 PostgreSQL cases/35 files,
+the 19 known SQLite warnings, 295 frontend cases/13 files, 170 browser journeys split 85/85,
+the API image build and owned cleanup. The concurrent
+[pull-request CI 47043356138](https://github.com/jnc247s/cloud-security-automation/actions/runs/47043356138)
+failed browser acceptance with 164 passed and six failed; image build was dependency-skipped and
+owned cleanup passed. That failed receipt is preserved and is not waived by the passing companion.
+
+Four Firefox integrated journeys failed at the selection helper's five-second URL poll even
+though the helper separately owned exact current detail and posture response waits. The manual
+Firefox workflow used an older unsynchronized open-finding helper and timed out awaiting its
+assessment after selection. The Chromium NIST expiry journey observed a current report 401 and
+current anonymous-session request but no response before the unchanged 30-second test deadline;
+the same journey passed in Firefox in that run and both projects in the companion push run. This
+matches the previously retained response-to-session-recovery failure mode; it is not classified
+as an application or authentication defect, and no retry, timeout, assertion, browser setting or
+security boundary is changed.
+
+The bounded test-only repair makes the exact current detail/posture responses the retained-scan
+selection settling boundary, then verifies the URL. The manual workflow reuses that same helper
+before opening an assessment. Application/runtime/API/authentication behavior, fixtures,
+dependencies and accepted 8D3 evidence remain unchanged. Fresh targeted validation, exact-head
+independent review, both new candidate primary audits, ordinary expected-head guarded merge and
+complete exact-main audit remain required. Sprint 8 stays IN PROGRESS; 8E stays PLANNED. No 8E,
+live operation, production change or later-sprint work is in scope.

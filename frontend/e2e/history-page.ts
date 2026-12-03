@@ -37,17 +37,17 @@ export async function openRetainedScan(page: Page, scan: string, origin: string)
   }
   // Observe both reads before the native click, and attach rejection handlers to
   // both immediately so teardown cannot obscure a failed selection assertion.
-  async function submit() {
-    await history.getByRole('button', { name: 'Open scan', exact: true }).click();
-    await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBe(scan);
-  }
+  // The completed current reads are the selection's settling boundary; checking
+  // the synchronously updated URL first added an unrelated five-second race on
+  // loaded CI runners.
   const [detail, posture] = await Promise.all([
     getResponse(detailUrl),
     getResponse(detailUrl + '/technical-posture'),
-    submit()
+    history.getByRole('button', { name: 'Open scan', exact: true }).click()
   ]);
   expect(detail.status()).toBe(200);
   expect(posture.status()).toBe(200);
+  expect(new URL(page.url()).searchParams.get('scan')).toBe(scan);
   return posture;
 }
 
