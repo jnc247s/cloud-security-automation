@@ -24,10 +24,10 @@ workflow, but never implicitly approves architecture/design decisions or live op
 | 8C | Linked exact-policy read-only verification scan | COMPLETE |
 | 8C1 | Complete linked-verification vertical path | COMPLETE |
 | 8C2 | Integrated fault/restart, policy and historical-scope acceptance | COMPLETE |
-| 8D | Authenticated dashboard workflow | IN PROGRESS |
+| 8D | Authenticated dashboard workflow | COMPLETE |
 | 8D1 | READ remediation history and bounded scan navigation | COMPLETE |
 | 8D2 | Default-off manual preparation, confirmation and session recovery | COMPLETE |
-| 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | IN PROGRESS |
+| 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | COMPLETE |
 | 8E | Whole-sprint security/compatibility acceptance and closeout | PLANNED |
 
 Only one slice advances at a time after required review/publication/merge and green exact
@@ -7037,3 +7037,28 @@ commit, publication, merge, live AWS/IdP/IAM/secrets/operator-database/deploymen
 later-sprint work occurred during these gates. Preserve all branches/worktrees, parent skills,
 backups, dependency bytes and failed receipts. Verification guidance keeps execution, source,
 identity and cleanup proof tied together; documentation guidance preserves failures and scope.
+
+### Accepted 8D3 and dashboard workflow
+
+[PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) merged at `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60`. Its parents are `f97cf7bb` and
+`d227caaa`. The merge preserves the reviewed tree `f73edc9c67027260ed57acec8155904c5ba10cec`.
+The existing review at `b6dee14f` covered the previous candidate. Independent review of the three
+Firefox test files at `d227caaa` returned REVIEW_PASS with zero unresolved findings. The reviewer
+verified wrong-scan and failed-response rejection, ran 12 selection tests, six Firefox probes
+and the native two-tab journey. The reviewer's local governance fixture needed Docker. That
+journey passed in Firefox in both hosted candidate runs.
+
+| Run | Checkout | Full job log SHA-256 |
+| --- | --- | --- |
+| [Push 46990816205](https://github.com/jnc247s/cloud-security-automation/actions/runs/46990816205) | `d227caaa` | `e98093e22ed1159957e1f8d6022605afdf6ace7a3d1af76dcf9ff291c8f1678a` |
+| [PR 46990822734](https://github.com/jnc247s/cloud-security-automation/actions/runs/46990822734) | `2f70f452` | `7370cea24d34bf746d373930e09370f4b0378a0923007d261b0dbe42851012e1` |
+| Merged main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) | `1ed97e14` | `27434d02384a735d70e2cfa6cad2bfb9153bad9093e87098850e3d5851bee037` |
+
+All three runs passed all 18 steps. The complete logs matched the 185-file backend collection
+(4,615 tests, including 784 PostgreSQL tests in 35 files) and all 170 unique Playwright case
+identities. Chromium and Firefox each passed 85 journeys, with one worker and zero retries.
+Each run passed 295 frontend cases in 13 files, typechecking, linting, formatting, frontend
+and API builds, and service cleanup. Pytest reported the 19 known SQLite migration warnings.
+
+8D3 and 8D are COMPLETE for the offline dashboard workflow. Sprint 8 remains IN PROGRESS and
+8E remains PLANNED. The prior failed receipts and production limitations remain recorded.

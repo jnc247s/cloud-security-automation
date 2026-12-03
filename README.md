@@ -45,7 +45,7 @@ both final-head CI runs and green
 [exact merged-main CI 38185057377](https://github.com/jnc247s/cloud-security-automation/actions/runs/38185057377).
 This accepts signed-human API -> disposable database -> offline worker/closed AWS adapter ->
 authorized READ/replay tests, not a runtime change, enabled installed-process proof or live operation.
-8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is IN PROGRESS; 8E remains PLANNED.
+8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is COMPLETE. 8E remains PLANNED.
 The user approved the [8D design](docs/sprint-8d-preflight.md). 8D1 is COMPLETE through
 [PR #70](https://github.com/jnc247s/cloud-security-automation/pull/70), adding read-only remediation
 history and explicit Back to scan selection/focus return with stable controls. Exact-commit
@@ -64,9 +64,9 @@ complete candidate audits, ordinary guarded merge and
 [exact-main CI 38833846226](https://github.com/jnc247s/cloud-security-automation/actions/runs/38833846226).
 Every CI run passed 4,007 backend cases (714 PostgreSQL), 289 frontend cases, 90 browser journeys
 and all 18 quality/image/cleanup steps without skips/retries, retaining 19 existing SQLite
-warnings. 8D3 is IN PROGRESS after its [preflight](docs/sprint-8d3-preflight.md), starting with
-test-parent coordination before the full native installed-worker/managed-reader UI matrix.
-8E whole-sprint closeout remains required; no partial work unit completes 8D3.
+warnings. 8D3 is COMPLETE through [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72). Chromium and Firefox exercised the signed
+workflow through the installed offline worker and managed read-only verification. The
+merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) passed all 170 browser journeys. Whole-sprint acceptance remains in 8E.
 The approved R1--R3 linked-verification path is accepted in 8C1; 8C2 deep acceptance is COMPLETE.
 Combined signed fault/race/recovery
 tests are accepted through [PR #63](https://github.com/jnc247s/cloud-security-automation/pull/63)
@@ -120,7 +120,7 @@ cases/10 files, all 88 browser journeys (44 per project, one worker, zero retrie
 18 quality/image/cleanup steps. The LOW API wording finding is closed; the first local browser
 timeout remains cause-unconfirmed. That 8D1 slice added no browser mutation, general scan-start
 action, live-provider operation or production deployment. 8D2 is accepted separately above;
-8D3 and whole-sprint acceptance remain required.
+8D3 is accepted above. Whole-sprint acceptance remains in 8E.
 Sprint 8 remains IN PROGRESS; architectural/design decisions still require approval.
 Latest opt-in catalog `0.13.0` contains all 25
 core controls plus supported legacy `S3-900`; the five-control default remains unchanged.

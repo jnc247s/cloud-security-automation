@@ -1,10 +1,10 @@
 # Threat model
 
-Status: living model for accepted Sprints 0--7, 8A/8B, default-off 8C, 8D1 READ history
-and separately default-off 8D2 manual workflow
-Accepted implementation baseline: `main` commit `f97cf7bb44a3695e514ef9aaf64dedb70a463cdc`
-(PR #71; exact-commit REVIEW_PASS and both first-attempt candidate primary audits passed)
-Last reconciled: 2026-10-16 UTC; complete exact-main CI 38833846226 passed
+Status: living model for accepted Sprints 0--7, 8A/8B, default-off 8C, 8D1 READ history,
+the separately default-off 8D2 manual workflow and offline 8D3 dashboard acceptance
+Accepted implementation baseline: `main` commit `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60`
+(PR #72; exact-commit REVIEW_PASS and both final-head candidate CI audits passed)
+Last reconciled: 2026-12-03 UTC; complete exact-main CI 47029518591 passed
 Installed-process write-worker test baseline remains `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 worker PR #59).
 Accepted 8B1 admission and separate default-off 8B2 worker code are not deployment/live authority.
@@ -394,7 +394,7 @@ closed. Logout/401/unmount removes private coordination and ignores late respons
 claiming cancellation. Accepted request, current server state and browser uncertainty are
 separate labels. All 90 local signed browser journeys passed, including isolated three-human
 manual workflows. Full 8D2 review/delivery gates passed through PR #71 and complete exact-main
-CI 38833846226. Installed-worker/managed-reader UI acceptance remains 8D3; code acceptance does
+CI 38833846226. 8D3 accepted the installed-worker/managed-reader UI path offline; code acceptance does
 not prove deployed isolation, live-provider behavior or distinct physical humans.
 
 Update this model when authentication, role/capability mappings, object scope, API exposure, AWS

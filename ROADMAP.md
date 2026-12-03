@@ -3,13 +3,12 @@
 `ROADMAP.md` is the canonical source of project progress. The status recorded here overrides old
 prompts, conversations, branch names, and historical planning text.
 
-Last verified: 2026-10-19 UTC
+Last verified: 2026-12-03 UTC
 Current accepted implementation baseline: `main` at
-`f97cf7bb44a3695e514ef9aaf64dedb70a463cdc` ([PR #71](https://github.com/jnc247s/cloud-security-automation/pull/71);
-complete exact-main [CI 38833846226](https://github.com/jnc247s/cloud-security-automation/actions/runs/38833846226)
-passed). This includes accepted 8C verification, 8D1 READ history/navigation and independently
-default-off 8D2 manual preparation/confirmation/session recovery. The standalone write-worker code
-remains unchanged since `7a36ddde` (PR #59); installed-process worker-test baseline remains
+`1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` ([PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72), merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591)).
+The accepted dashboard supports read-only history, manual proposal and confirmation workflows,
+and offline integrated verification through the installed worker and managed reader.
+The standalone write-worker code remains unchanged since `7a36ddde` (PR #59); installed-process worker-test baseline remains
 `d3380402` (PR #66). Physical deployment and live-provider validation remain unperformed.
 Sprints 0--7 and 8A are COMPLETE; **8B is COMPLETE** as offline-accepted code and tests,
 not deployed or authorized for live execution. Sprint 8 remains IN PROGRESS.
@@ -21,7 +20,7 @@ verification admission disabled. Existing execution-history readers retain their
 0009 requirement. No operator database is migrated automatically or by code acceptance.
 No role creation, deployment, live AWS/remediation or production operation is authorized.
 **8B3 is COMPLETE**; test-only integrated acceptance slice **8B3.1 is COMPLETE**;
-**8B3.2 is COMPLETE**; **8B3.3 is COMPLETE**; **8C is COMPLETE**; 8D is IN PROGRESS; 8E remains PLANNED;
+**8B3.2 is COMPLETE**; **8B3.3 is COMPLETE**; **8C is COMPLETE**; **8D is COMPLETE**; 8E remains PLANNED;
 Sprint 9+ is unstarted.
 The 8B documentary closeout passed exact corrected-head REVIEW_PASS at `098111b7`, both
 first-attempt candidate primary audits, ordinary guarded merge and complete exact-main audit,
@@ -58,15 +57,15 @@ authority change was introduced. Scanner credentials and finding/technical/remed
 remain separate. The user dashboard report, physical deployment and live-provider limits remain.
 
 The following 8C2 preparation checkpoints retain their original predictions and pending gates;
-the accepted status above supersedes those historical states. 8D needs a separate preflight and
-approval of any new architectural/design choices; Sprint 8 still requires 8D and 8E.
+the accepted status above supersedes those historical states. Sprint 8 still requires 8E.
 
 The user reviewed the [8D design](docs/sprint-8d-preflight.md) and requested “Continue and
-implement” on 2026-10-14, approving D1--D3 and the sequential execution plan. 8D is IN PROGRESS;
+implement” on 2026-10-14, approving D1--D3 and the sequential execution plan.
 **8D1 is COMPLETE** as accepted READ history/navigation. 8D2 adds the independently opt-in typed prepare/submit
-workflow and bounded same-session recovery; 8D3 requires integrated UI acceptance. Ordinary
+workflow and bounded same-session recovery. 8D3 covers integrated UI acceptance. Ordinary
 browser Start scan remains excluded. The [active plan](docs/exec-plans/active/sprint-8.md#approved-8d-predictions)
-owns approved detail. **8D2 is COMPLETE** through PR #71 at `f97cf7bb`, following corrected-head
+owns approved detail. **8D2 is COMPLETE** through PR #71 at
+`f97cf7bb44a3695e514ef9aaf64dedb70a463cdc`, following corrected-head
 independent REVIEW_PASS at `b61dfa8`, both complete first-attempt candidate primary audits,
 ordinary expected-head guarded merge and complete exact-main CI 38833846226. Reviewed tree
 `07822310fe13673ff7e3dc0f20c0851adcb06c55` and exact parents `[d6a3765, b61dfa8]` are preserved.
@@ -75,8 +74,16 @@ cases/13 files, 90 browser journeys (45 per project, one worker, zero retries/sk
 quality/image/cleanup steps and the same 19 existing SQLite warnings. The original LOW API
 overview finding is independently closed; original failures and qualified unknown causes remain.
 Migration 0010, scanner read-only credentials and separate finding/technical/remediation
-lifecycles are unchanged. **8D3 is IN PROGRESS** after its
-[scoped preflight](docs/sprint-8d3-preflight.md); 8E remains PLANNED and Sprint 8/8D IN PROGRESS.
+lifecycles are unchanged.
+
+**8D3 is COMPLETE** through [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72). Independent review passed for `d227caaa`.
+Both candidate CI logs and the merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) matched the expected test inventory.
+Each run passed 4,615 backend tests, including 784 PostgreSQL cases, 295 frontend tests,
+and 170 browser journeys across Chromium and Firefox. The dashboard workflow is accepted offline.
+Whole-sprint security and compatibility acceptance remains planned in 8E.
+
+The following two paragraphs record the 8D3 candidate before delivery. At the
+[scoped preflight](docs/sprint-8d3-preflight.md), 8D3 and 8D were in progress.
 The first test-only work unit now has locally validated closed owning-parent guards and the
 genuine native three-human UI/installed-worker/managed-reader/sealed-receipt path in Chromium
 and Firefox. The complete adverse matrix and whole-slice gates remain; no partial unit accepts 8D3.
@@ -92,8 +99,8 @@ native browser acceptance still requires the genuine bundle. The repaired source
 4,615 backend cases/185 files, including all 784 PostgreSQL cases/35 files, 295 frontend cases,
 all 170 browser journeys and exact-image/default-off checks. Strict identity/source/cleanup
 audits pass; the original 4,600 case identities are retained with 15 new fixture guards.
-Corrected-source independent review and new-head delivery remain required. PR #72 is unmerged;
-8D3/8D/Sprint 8 remain IN PROGRESS, 8E PLANNED and Sprint 9+ unstarted.
+At that checkpoint, PR #72 still awaited independent review and delivery. The final audit
+above records the subsequent review, merge and CI result.
 
 The following 8D2 local checkpoint retains its original predictions and pending gates;
 the accepted status above supersedes those states, not their failure history.
