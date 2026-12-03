@@ -7093,3 +7093,29 @@ dependencies and accepted 8D3 evidence remain unchanged. Fresh targeted validati
 independent review, both new candidate primary audits, ordinary expected-head guarded merge and
 complete exact-main audit remain required. Sprint 8 stays IN PROGRESS; 8E stays PLANNED. No 8E,
 live operation, production change or later-sprint work is in scope.
+
+The repaired exact head `19aec09072200907ae2d56a62949adf82ed82461`, tree
+`2b506c27d242cb212bfe6f1a695180ff54144504`, received independent REVIEW_PASS with zero
+actionable findings. Pinned TypeScript/ESLint, 776 contract/security tests, Ruff, 507-file
+formatting and whitespace passed. The reviewer independently verified the original full logs and
+that exact response settling and URL assertions remain. The fresh
+[push CI 47064993944](https://github.com/jnc247s/cloud-security-automation/actions/runs/47064993944)
+passed all 18 steps with the same complete collections, image build and cleanup.
+
+The concurrent
+[pull-request CI 47065001841](https://github.com/jnc247s/cloud-security-automation/actions/runs/47065001841)
+passed 169 browser journeys and failed only Firefox `scenario-attempt-limit`. Its three genuine
+managed-reader releases completed at 15.4, 21.2 and 27.8 seconds; the unchanged 30-second test
+deadline then closed the owned fixture while the final authenticated receipt read was starting,
+which surfaced as `ECONNREFUSED 127.0.0.1:9031`. The same exact source completed that scenario in
+20.1 seconds in the passing push run. Backend, frontend and quality passed; image build was
+dependency-skipped and owned cleanup passed. This second failed receipt is retained and is not
+waived by its passing companion.
+
+The bounded follow-up assigns only the deliberately triple-cycle attempt-limit journey a
+45-second test budget. It retains one worker, zero retries, all three installed reader cycles,
+the exhausted-attempt denial, distinct scan/verification identities, sealed receipts, database
+proof, logout/private clearing and owned cleanup assertions. Every other journey keeps the
+30-second default. No application, API, authentication, fixture protocol, browser preference,
+dependency or security boundary changes. Fresh exact-head validation/review, both new candidate
+primary audits, guarded merge and exact-main audit remain required; Sprint 8/8E scope is unchanged.

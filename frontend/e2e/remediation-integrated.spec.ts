@@ -1462,7 +1462,11 @@ for (const scenario of Object.keys(scenarioExpected) as ScenarioName[]) {
       : scenario === 'quarantine' || scenario === 'late-ack'
       ? 'native three-human authority → installed offline worker → retained quarantine → no verification'
       : `native three-human authority → installed offline worker → managed read-only scan → sealed ${scenarioExpected[scenario].outcome} receipt`;
-    test(title,
-      async ({ browser, integratedFixture }) => { await nativeJourney(browser, integratedFixture); });
+    test(title, async ({ browser, integratedFixture }) => {
+      // This one case intentionally performs three complete managed-reader cycles.
+      // Keep a finite scenario-owned budget without changing retries or any proof.
+      if (scenario === 'attempt-limit') test.setTimeout(45_000);
+      await nativeJourney(browser, integratedFixture);
+    });
   });
 }
