@@ -7139,3 +7139,23 @@ one worker, zero retries and owned cleanup remain unchanged. Every other case re
 default. No application, API, authentication, fixture protocol, browser preference, dependency or
 security boundary changes. Fresh exact-head validation/review, both candidate primary audits,
 guarded merge and exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+The next exact-head [push CI 47104763855](https://github.com/jnc247s/cloud-security-automation/actions/runs/47104763855)
+and [pull-request CI 47104771038](https://github.com/jnc247s/cloud-security-automation/actions/runs/47104771038)
+both passed backend, frontend and quality, then preserved different Firefox integrated-workflow
+deadline failures. The push passed 169 browser journeys and failed only `scenario-cross-issuer`
+while its exact retained read was pending after proposal; the pull-request run passed 168 and
+failed `scenario-verified` while advancing after proposal plus `scenario-capability-loss` at the
+exact retained detail/posture response boundary. All three reached the unchanged 30-second case
+deadline. Image build was dependency-skipped and owned cleanup passed in both runs. Other complete
+integrated cases in these same logs finished as high as 30.1 seconds, including the deliberately
+triple-cycle case; both failed receipts remain preserved.
+
+The bounded follow-up assigns the 45-second case budget to the 80-case integrated workflow family,
+whose members each own a disposable fixture, signed-in browser, proposal/admission or denial,
+installed-worker boundary where applicable, exact retained reads, immutable history checks and
+owned cleanup. The 90 retained non-integrated browser cases keep their existing budgets. All 170
+identities, one worker, zero retries and every assertion remain unchanged. No application, API,
+authentication, fixture protocol, browser preference, dependency or security boundary changes.
+Fresh exact-head validation/review, both primary audits, guarded merge and exact-main audit remain
+required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
