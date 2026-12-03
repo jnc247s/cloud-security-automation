@@ -7119,3 +7119,23 @@ proof, logout/private clearing and owned cleanup assertions. Every other journey
 30-second default. No application, API, authentication, fixture protocol, browser preference,
 dependency or security boundary changes. Fresh exact-head validation/review, both new candidate
 primary audits, guarded merge and exact-main audit remain required; Sprint 8/8E scope is unchanged.
+
+At the next exact head, concurrent [push CI 47085211442](https://github.com/jnc247s/cloud-security-automation/actions/runs/47085211442)
+and [pull-request CI 47085220306](https://github.com/jnc247s/cloud-security-automation/actions/runs/47085220306)
+again exercised the same 170-case, one-worker, zero-retry collection. The pull-request run passed
+all 18 steps. The push run passed backend, frontend and quality, then browser acceptance completed
+167 cases and failed three at the unchanged 30-second case deadline: Chromium's real session-expiry
+recovery was awaiting the current anonymous-session response; Firefox `scenario-history-versions`
+was awaiting the exact retained detail/posture settling reads; and Firefox
+`scenario-governance-change` was still advancing its owned governance workflow. Image build was
+dependency-skipped and owned cleanup passed. The companion run passed those same cases in 1.1,
+16.2 and 6.6 seconds respectively. The failed push receipt remains preserved and is not waived by
+the passing companion.
+
+The bounded follow-up gives only those complete session-expiry, retained-history and governance
+workflows the same finite 45-second case budget already reviewed for the triple-cycle workflow.
+All 170 case identities, response and URL assertions, governance denials, clearing/storage proofs,
+one worker, zero retries and owned cleanup remain unchanged. Every other case retains the 30-second
+default. No application, API, authentication, fixture protocol, browser preference, dependency or
+security boundary changes. Fresh exact-head validation/review, both candidate primary audits,
+guarded merge and exact-main audit remain required; Sprint 8 remains IN PROGRESS and 8E PLANNED.
