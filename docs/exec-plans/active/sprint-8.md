@@ -7241,3 +7241,26 @@ This closes the state/URL divergence without changing any timeout, retry, identi
 application, API, authentication, fixture protocol, browser preference, dependency or security
 boundary. Fresh focused validation/review, both candidate primary audits, ordinary guarded merge
 and a complete exact-main audit remain required. Sprint 8 remains IN PROGRESS and 8E PLANNED.
+
+The rendered-selection repair's
+[push CI 47233330284](https://github.com/jnc247s/cloud-security-automation/actions/runs/47233330284)
+passed all 18 steps and the complete collections. Concurrent
+[pull-request CI 47233376494](https://github.com/jnc247s/cloud-security-automation/actions/runs/47233376494)
+checked out exact merge `198f5c330472b7ef91ccabfba09b094cb9a18e11`, passed Ruff, formatting,
+all 4,615 backend cases with the 19 known SQLite warnings and all 295 frontend cases, then
+completed 168 of 170 browser journeys. Firefox `scenario-feature-hints` and
+`scenario-capacity-global` each reached the finite 45-second integrated-family deadline after
+sign-in and proposal while the retained helper waited for detail/posture responses. In both cases
+the instantaneous Back-control visibility probe had treated a temporarily absent control as a
+settled empty selection, allowing a same-selection submission that correctly emitted no reads.
+The two original failures and secondary cleanup warnings remain preserved; image build was
+dependency-skipped, while post-checkout and owned container/network cleanup passed.
+
+The bounded test-helper follow-up first waits for the selected section to commit one of its two
+mutually exclusive rendered states: the Back control or empty-selection guidance. Only then does
+it decide whether to leave the existing selection before reopening the target under the unchanged
+exact detail/posture response, HTTP 200 and UUID assertions. It changes no timeout, retry,
+identity, worker, application, API, authentication, fixture protocol, browser preference,
+dependency or security boundary. Fresh focused validation/review, both complete candidate primary
+audits, ordinary guarded merge and exact-main audit remain required. Sprint 8 remains IN PROGRESS
+and 8E PLANNED; no 8E or live operation begins here.

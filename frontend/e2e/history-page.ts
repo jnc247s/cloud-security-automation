@@ -34,12 +34,20 @@ export async function openRetainedScan(page: Page, scan: string, origin: string)
   // The rendered selection is authoritative. A stale or not-yet-synchronized URL
   // must not let a same-selection click collapse into the existing UUID and emit
   // no reads. Always leave a rendered selection before reopening the target.
+  const guidance = page.getByText(
+    'Select a scan to view its exact scope and report availability.',
+    { exact: true }
+  );
+  // isVisible() is an instantaneous probe. First wait for the selected section
+  // to commit one of its two mutually exclusive states so a temporarily absent
+  // Back control cannot be mistaken for a settled empty selection.
+  await expect(back.or(guidance)).toBeVisible();
   if (await back.isVisible()) {
     await back.click();
     // pushState is synchronous, but the React selection commit is not. Prove
     // the empty-selection render before reselecting so the two state updates
     // cannot collapse into the same UUID and suppress its read effect.
-    await expect(page.getByText('Select a scan to view its exact scope and report availability.', { exact: true })).toBeVisible();
+    await expect(guidance).toBeVisible();
     await expect(back).toHaveCount(0);
     await expect.poll(() => new URL(page.url()).searchParams.get('scan')).toBeNull();
   }
