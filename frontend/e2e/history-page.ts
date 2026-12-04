@@ -30,9 +30,11 @@ export async function openRetainedScan(page: Page, scan: string, origin: string)
   // Selecting the already-selected UUID is intentionally a no-op in ScanShell
   // and therefore emits no detail/posture reads. Return to the empty selection
   // first so this helper always owns the two exact reads it proves below.
-  if (new URL(page.url()).searchParams.get('scan') === scan) {
-    const back = page.getByRole('button', { name: 'Back to scan selection', exact: true });
-    await expect(back).toBeVisible();
+  const back = page.getByRole('button', { name: 'Back to scan selection', exact: true });
+  // The rendered selection is authoritative. A stale or not-yet-synchronized URL
+  // must not let a same-selection click collapse into the existing UUID and emit
+  // no reads. Always leave a rendered selection before reopening the target.
+  if (await back.isVisible()) {
     await back.click();
     // pushState is synchronous, but the React selection commit is not. Prove
     // the empty-selection render before reselecting so the two state updates
