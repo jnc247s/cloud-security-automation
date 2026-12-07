@@ -7281,3 +7281,11 @@ No production interface, permission, migration, worker or deployment change is r
 Keep this plan active through independent review, complete candidate audits, guarded merge and
 exact-main acceptance. After those gates, record the results, archive the plan and promote Sprint 9
 to NEXT. Sprint 9 implementation requires its own preflight.
+
+The first 8E candidate `9d34c55f9c3deb6ccbba3d125088a8ebdb1ef7d1` failed independent
+review. Three local owner-contract cases caught a missing canonical baseline label in ROADMAP.
+The implementation baseline and its existing owner assertions are restored, with the later PR #74
+test-only entry recorded separately. Review also found that response equality alone could hide a
+consistently incorrect evidence projection. The viewer now checks both assessment IDs, scan and
+snapshot IDs, control versions, bound evidence IDs and digests, and recomputes the digest of each
+returned payload. The full original viewer response must still survive verification unchanged.

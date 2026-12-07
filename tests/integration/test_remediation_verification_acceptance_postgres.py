@@ -8,6 +8,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
+from app.database.integrity import canonical_json_sha256
 from app.models import ControlAssessment, Finding, Scan
 from app.models.enums import FindingStatus, ScanStatus
 from app.remediation.execution_contracts import ExecutionPhase
@@ -32,6 +33,25 @@ from tests.worker_process_http import script_for
 pytestmark = pytest.mark.integration
 
 
+def read_bound_assessment(journey, binding, scan_id):
+    response = journey.client.get(
+        f"/api/v1/assessments/{binding.assessment_id}", headers=journey.reader
+    )
+    assert response.status_code == 200
+    assessment = response.json()
+    assert assessment["assessment_id"] == str(binding.assessment_id)
+    assert assessment["scan_id"] == str(scan_id)
+    assert assessment["resource_snapshot_id"] == str(binding.snapshot_id)
+    assert assessment["control_version_id"] == str(binding.control_version_id)
+    artifacts = assessment["evidence"]
+    assert sorted((item["evidence_id"], item["payload_sha256"]) for item in artifacts) == sorted(
+        (str(item.evidence_id), item.payload_sha256) for item in binding.assessment_evidence
+    )
+    for item in artifacts:
+        assert item["payload_sha256"] == canonical_json_sha256(item["payload"])
+    return assessment
+
+
 @pytest.mark.parametrize("enabled", [True, False], ids=["pass", "fail"])
 @pytest.mark.parametrize(
     "key",
@@ -47,12 +67,9 @@ def test_signed_installed_write_then_managed_verification(
         offline_process_runtime, engine, child_url, monkeypatch, tmp_path, key=key, reader=reader
     ) as journey:
         baseline = journey.initial.content.proposal.baseline
-        baseline_url = f"/api/v1/assessments/{baseline.assessment_id}"
-        original = journey.client.get(baseline_url, headers=journey.reader)
-        assert original.status_code == 200
-        historical = original.json()
+        historical = read_bound_assessment(journey, baseline, baseline.scan_id)
         assert historical["assessment_result"] == "FAIL"
-        assert historical["scan_id"] == str(baseline.scan_id)
+        assert historical["resource_id"] == str(journey.initial.content.proposal.resource_id)
         assert historical["finding_occurrence_id"] == str(journey.source.occurrence_id)
 
         report = journey.run(script_for("acknowledged", key))
@@ -115,18 +132,12 @@ def test_signed_installed_write_then_managed_verification(
         assert complete.receipt.evidence.observed_at > pending.content.acknowledged_at
         assert_receipt_storage(engine, complete)
 
-        retained = journey.client.get(baseline_url, headers=journey.reader)
-        assert retained.status_code == 200 and retained.json() == historical
+        assert read_bound_assessment(journey, baseline, baseline.scan_id) == historical
         evidence = complete.receipt.evidence
         assert evidence.assessment_id != baseline.assessment_id
-        observed = journey.client.get(
-            f"/api/v1/assessments/{evidence.assessment_id}", headers=journey.reader
-        )
-        assert observed.status_code == 200
-        assessment = observed.json()
+        assert pending.content.scan_id != baseline.scan_id
+        assessment = read_bound_assessment(journey, evidence, pending.content.scan_id)
         assert assessment["assessment_result"] == ("PASS" if enabled else "FAIL")
-        assert assessment["scan_id"] == str(pending.content.scan_id)
-        assert assessment["resource_snapshot_id"] == str(evidence.snapshot_id)
         assert assessment["resource_id"] == historical["resource_id"]
         assert assessment["control_version_id"] == historical["control_version_id"]
 

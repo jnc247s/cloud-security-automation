@@ -4,10 +4,10 @@
 prompts, conversations, branch names, and historical planning text.
 
 Last verified: 2026-12-07 UTC
-Current accepted 8D3 implementation is recorded below. The 8E entry baseline is
-`6c4b630f8e50d5afd330a899beaca1145d998250` ([PR #74 and exact-main audit](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)).
-The original 8D3 implementation merged at
+Current accepted implementation baseline: `main` at
 `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` ([PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72), merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591)).
+The 8E entry includes the subsequent test-only repair at `6c4b630f8e50d5afd330a899beaca1145d998250`
+([PR #74 and exact-main audit](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)).
 The accepted dashboard supports read-only history, manual proposal and confirmation workflows,
 and offline integrated verification through the installed worker and managed reader.
 The standalone write-worker code remains unchanged since `7a36ddde` (PR #59); installed-process worker-test baseline remains
