@@ -46,6 +46,15 @@ def test_signed_installed_write_then_managed_verification(
     with full_verification_journey(
         offline_process_runtime, engine, child_url, monkeypatch, tmp_path, key=key, reader=reader
     ) as journey:
+        baseline = journey.initial.content.proposal.baseline
+        baseline_url = f"/api/v1/assessments/{baseline.assessment_id}"
+        original = journey.client.get(baseline_url, headers=journey.reader)
+        assert original.status_code == 200
+        historical = original.json()
+        assert historical["assessment_result"] == "FAIL"
+        assert historical["scan_id"] == str(baseline.scan_id)
+        assert historical["finding_occurrence_id"] == str(journey.source.occurrence_id)
+
         report = journey.run(script_for("acknowledged", key))
         assert report["exit_code"] == 0 and report["stdout"] == "ACKNOWLEDGED_UNVERIFIED\n"
         assert report["enable_invocations"] == report["intent_checks"] == 1
@@ -105,6 +114,22 @@ def test_signed_installed_write_then_managed_verification(
         assert complete.receipt.scan_status is ScanStatus.COMPLETED
         assert complete.receipt.evidence.observed_at > pending.content.acknowledged_at
         assert_receipt_storage(engine, complete)
+
+        retained = journey.client.get(baseline_url, headers=journey.reader)
+        assert retained.status_code == 200 and retained.json() == historical
+        evidence = complete.receipt.evidence
+        assert evidence.assessment_id != baseline.assessment_id
+        observed = journey.client.get(
+            f"/api/v1/assessments/{evidence.assessment_id}", headers=journey.reader
+        )
+        assert observed.status_code == 200
+        assessment = observed.json()
+        assert assessment["assessment_result"] == ("PASS" if enabled else "FAIL")
+        assert assessment["scan_id"] == str(pending.content.scan_id)
+        assert assessment["resource_snapshot_id"] == str(evidence.snapshot_id)
+        assert assessment["resource_id"] == historical["resource_id"]
+        assert assessment["control_version_id"] == historical["control_version_id"]
+
         assert journey.client.post(
             route, json=body, headers=operator
         ).json() == complete.model_dump(mode="json")

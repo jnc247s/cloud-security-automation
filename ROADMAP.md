@@ -3,8 +3,10 @@
 `ROADMAP.md` is the canonical source of project progress. The status recorded here overrides old
 prompts, conversations, branch names, and historical planning text.
 
-Last verified: 2026-12-03 UTC
-Current accepted implementation baseline: `main` at
+Last verified: 2026-12-07 UTC
+Current accepted 8D3 implementation is recorded below. The 8E entry baseline is
+`6c4b630f8e50d5afd330a899beaca1145d998250` ([PR #74 and exact-main audit](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)).
+The original 8D3 implementation merged at
 `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` ([PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72), merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591)).
 The accepted dashboard supports read-only history, manual proposal and confirmation workflows,
 and offline integrated verification through the installed worker and managed reader.
@@ -20,7 +22,7 @@ verification admission disabled. Existing execution-history readers retain their
 0009 requirement. No operator database is migrated automatically or by code acceptance.
 No role creation, deployment, live AWS/remediation or production operation is authorized.
 **8B3 is COMPLETE**; test-only integrated acceptance slice **8B3.1 is COMPLETE**;
-**8B3.2 is COMPLETE**; **8B3.3 is COMPLETE**; **8C is COMPLETE**; **8D is COMPLETE**; 8E remains PLANNED;
+**8B3.2 is COMPLETE**; **8B3.3 is COMPLETE**; **8C is COMPLETE**; **8D is COMPLETE**; **8E is IN PROGRESS**;
 Sprint 9+ is unstarted.
 The 8B documentary closeout passed exact corrected-head REVIEW_PASS at `098111b7`, both
 first-attempt candidate primary audits, ordinary guarded merge and complete exact-main audit,
@@ -80,7 +82,7 @@ lifecycles are unchanged.
 Both candidate CI logs and the merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) matched the expected test inventory.
 Each run passed 4,615 backend tests, including 784 PostgreSQL cases, 295 frontend tests,
 and 170 browser journeys across Chromium and Firefox. The dashboard workflow is accepted offline.
-Whole-sprint security and compatibility acceptance remains planned in 8E.
+Whole-sprint security and compatibility acceptance is underway in the [8E acceptance matrix](docs/sprint-8e-acceptance.md).
 
 The following two paragraphs record the 8D3 candidate before delivery. At the
 [scoped preflight](docs/sprint-8d3-preflight.md), 8D3 and 8D were in progress.

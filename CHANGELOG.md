@@ -9,7 +9,7 @@ record the development history. Sprint state itself is authoritative only in
 ### Sprint 8D3 integrated dashboard acceptance
 
 - Selecting the same scan preserves the report, read error or pending request. Refresh explicitly reloads it.
-- Across Chromium and Firefox, 80 integrated journeys cover the installed offline worker and managed read-only verification alongside 90 retained journeys. [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) and its merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) complete 8D. Sprint 8E remains planned.
+- Across Chromium and Firefox, 80 integrated journeys cover the installed offline worker and managed read-only verification alongside 90 retained journeys. [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72) and its merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) complete 8D. The later PR #74 repair passed merged-main CI 47264943514.
 
 <a name="sprint-8d2-local-candidate"></a>
 ### Sprint 8D2 manual remediation workflow

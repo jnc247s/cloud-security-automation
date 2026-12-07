@@ -28,7 +28,7 @@ workflow, but never implicitly approves architecture/design decisions or live op
 | 8D1 | READ remediation history and bounded scan navigation | COMPLETE |
 | 8D2 | Default-off manual preparation, confirmation and session recovery | COMPLETE |
 | 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | COMPLETE |
-| 8E | Whole-sprint security/compatibility acceptance and closeout | PLANNED |
+| 8E | Whole-sprint security/compatibility acceptance and closeout | IN PROGRESS |
 
 Only one slice advances at a time after required review/publication/merge and green exact
 merged-main CI. Later slices need their own analysis preflight. Standing routine approval below
@@ -7264,3 +7264,20 @@ identity, worker, application, API, authentication, fixture protocol, browser pr
 dependency or security boundary. Fresh focused validation/review, both complete candidate primary
 audits, ordinary guarded merge and exact-main audit remain required. Sprint 8 remains IN PROGRESS
 and 8E PLANNED; no 8E or live operation begins here.
+
+## Sprint 8E whole-sprint preflight and acceptance candidate
+
+On 2026-12-07 the user requested completion of 8E and Sprint 8. The entry baseline is the
+[reviewed PR #74 merge](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)
+at `6c4b630f8e50d5afd330a899beaca1145d998250`. Its exact-main run passed the complete
+collections after the 8D test-helper repair. The [8E acceptance matrix](../../sprint-8e-acceptance.md)
+links authority, worker isolation, verification, dashboard, migration and compatibility checks.
+The existing signed PostgreSQL journey covers present/absent KMS and both verification outcomes.
+8E extends those same four cases to retrieve the baseline and verification assessments through
+the existing viewer API. It compares the complete original response before worker execution and
+after the receipt, then binds the new response to the receipt and the original resource/control.
+No production interface, permission, migration, worker or deployment change is required.
+
+Keep this plan active through independent review, complete candidate audits, guarded merge and
+exact-main acceptance. After those gates, record the results, archive the plan and promote Sprint 9
+to NEXT. Sprint 9 implementation requires its own preflight.

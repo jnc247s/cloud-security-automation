@@ -45,7 +45,7 @@ both final-head CI runs and green
 [exact merged-main CI 38185057377](https://github.com/jnc247s/cloud-security-automation/actions/runs/38185057377).
 This accepts signed-human API -> disposable database -> offline worker/closed AWS adapter ->
 authorized READ/replay tests, not a runtime change, enabled installed-process proof or live operation.
-8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is COMPLETE. 8E remains PLANNED.
+8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is COMPLETE. 8E is IN PROGRESS. See the [whole-sprint acceptance matrix](docs/sprint-8e-acceptance.md).
 The user approved the [8D design](docs/sprint-8d-preflight.md). 8D1 is COMPLETE through
 [PR #70](https://github.com/jnc247s/cloud-security-automation/pull/70), adding read-only remediation
 history and explicit Back to scan selection/focus return with stable controls. Exact-commit

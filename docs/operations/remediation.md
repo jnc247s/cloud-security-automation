@@ -336,7 +336,7 @@ deployed ECS/IAM/network isolation. Accepted 8D1 exposes READ history and bounde
 through PR #70 and complete exact-main CI 38794113567; see [dashboard operation](dashboard.md).
 It introduces no browser mutations, worker launcher, schema/default/credential change or live
 scope. Accepted 8D2 adds the separate manual workflow below; 8D3 accepted the integrated UI workflow offline.
-8E whole-sprint acceptance remains planned.
+The [8E acceptance matrix](../sprint-8e-acceptance.md) tracks the whole-sprint compatibility checks.
 
 Accepted 8D2 prepares and explicitly submits only the five existing bearer
 operations, behind its own default-off dashboard flag. It does not enable backend scopes or

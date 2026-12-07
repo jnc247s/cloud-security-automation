@@ -453,7 +453,7 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert "8B is COMPLETE and 8B3 is COMPLETE" in readme_status
     assert "8B3.1 is COMPLETE" in readme_status
     assert "8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE" in readme_status
-    assert "8D is COMPLETE. 8E remains PLANNED" in readme_status
+    assert "8D is COMPLETE. 8E is IN PROGRESS" in readme_status
     assert "Browser writes/recovery belong to 8D2" in readme_status
     assert "8B3 is IN PROGRESS" not in readme_status
     assert "8B3.3 is IN PROGRESS" not in readme_status
@@ -511,8 +511,11 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert (ROOT / "docs/sprint-8d3-preflight.md").is_file()
     assert "Ordinary Start scan remains excluded" in sprint8
     assert (
-        "| 8E | Whole-sprint security/compatibility acceptance and closeout | PLANNED |" in sprint8
+        "| 8E | Whole-sprint security/compatibility acceptance and closeout | IN PROGRESS |"
+        in sprint8
     )
+    assert "**8E is IN PROGRESS**" in roadmap
+    assert (ROOT / "docs/sprint-8e-acceptance.md").is_file()
     assert "| Sprint 9 | Hardening / Scanner Validation | **PLANNED** |" in roadmap
     assert "| Sprint 10 | AWS Deployment / v1.0 | **PLANNED** |" in roadmap
     assert "local 8A implementation only" in sprint8
