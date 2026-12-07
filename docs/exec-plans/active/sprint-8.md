@@ -7289,3 +7289,22 @@ test-only entry recorded separately. Review also found that response equality al
 consistently incorrect evidence projection. The viewer now checks both assessment IDs, scan and
 snapshot IDs, control versions, bound evidence IDs and digests, and recomputes the digest of each
 returned payload. The full original viewer response must still survive verification unchanged.
+
+### 8E candidate browser repair
+
+On December 7, [PR CI 47918070846](https://github.com/jnc247s/cloud-security-automation/actions/runs/47918070846)
+for candidate `d8c7492a` passed all 4,616 backend cases and 295 frontend cases. Of 170 browser
+journeys, 169 passed. The Chromium NIST session-expiry case recorded a current posture 401 and a
+session request. It reached the 30-second deadline without observing a session response. Firefox
+passed the same case. The image step was skipped after the failure and service cleanup passed.
+The [original push run](https://github.com/jnc247s/cloud-security-automation/actions/runs/47918048874)
+is a separate result. The log does not establish why Chromium's recovery response was missing.
+
+The NIST browser test now waits for rendered scan history, assessment data and the expanded NIST
+section, checks the original signed session, and expires the fixture session while the view is
+idle. It clicks Refresh with both response listeners in place. All three browser reads and the
+session recovery use ordinary browser networking throughout. The test still requires a current
+same-origin GET returning 401, a real anonymous session response, visible sign-in, cleared
+private content and rejection of the old context. The 30-second deadline, zero retries, browser
+inventory and production code are unchanged. New full candidate checks and independent review
+are required before merge. Sprint 8 and 8E remain in progress.
