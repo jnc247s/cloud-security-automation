@@ -25,6 +25,9 @@ export async function runWithHistoryCleanup(body: () => Promise<void>, cleanup: 
 // Both fixtures seed retained scans. A missing loading message alone can also mean
 // that the signed-in shell has not mounted yet.
 export async function openRetainedScan(page: Page, scan: string, origin: string) {
+  // The three human actors own separate pages. Activate this actor's page
+  // before taking the native selection action for that actor.
+  await page.bringToFront();
   const history = page.getByRole('region', { name: 'Scan history', exact: true });
   await expect(history.locator('.scans li').first()).toBeVisible();
   // Selecting the already-selected UUID is intentionally a no-op in ScanShell
@@ -56,23 +59,41 @@ export async function openRetainedScan(page: Page, scan: string, origin: string)
   await expect(input).toHaveValue(scan);
 
   const detailUrl = origin + '/dashboard/api/scans/' + scan;
-  function getResponse(url: string) {
-    return page.waitForResponse(response => response.url() === url && response.request().method() === 'GET');
+  const postureUrl = detailUrl + '/technical-posture';
+  const started = new Set<Request>();
+  let detailStarted = false, postureStarted = false, detailReceived = false, postureReceived = false;
+  function record(request: Request) {
+    if (request.method() !== 'GET') return;
+    const url = request.url();
+    if (url !== detailUrl && url !== postureUrl) return;
+    started.add(request);
+    if (url === detailUrl) detailStarted = true;
+    else postureStarted = true;
   }
-  // Observe both reads before the native click, and attach rejection handlers to
-  // both immediately so teardown cannot obscure a failed selection assertion.
-  // The completed current reads are the selection's settling boundary; checking
-  // the synchronously updated URL first added an unrelated five-second race on
-  // loaded CI runners.
-  const [detail, posture] = await Promise.all([
-    getResponse(detailUrl),
-    getResponse(detailUrl + '/technical-posture'),
-    history.getByRole('button', { name: 'Open scan', exact: true }).click()
-  ]);
-  expect(detail.status()).toBe(200);
-  expect(posture.status()).toBe(200);
-  expect(new URL(page.url()).searchParams.get('scan')).toBe(scan);
-  return posture;
+  function getResponse(url: string) {
+    return page.waitForResponse(response => {
+      if (response.url() !== url || !started.has(response.request())) return false;
+      if (url === detailUrl) detailReceived = true;
+      else postureReceived = true;
+      return true;
+    });
+  }
+  page.on('request', record);
+  let clicked = false;
+  try {
+    const [detail, posture] = await Promise.all([
+      getResponse(detailUrl), getResponse(postureUrl),
+      history.getByRole('button', { name: 'Open scan', exact: true }).click().then(() => { clicked = true; })
+    ]);
+    expect(detail.status()).toBe(200);
+    expect(posture.status()).toBe(200);
+    expect(new URL(page.url()).searchParams.get('scan')).toBe(scan);
+    return posture;
+  } catch (error) {
+    // Log only fixed boundary flags, even when the browser is already closing.
+    console.warn('Retained scan selection', { clicked, detailStarted, postureStarted, detailReceived, postureReceived });
+    throw error;
+  } finally { page.off('request', record); }
 }
 
 // A pagination response is not a settled UI. Keep subsequent native interactions

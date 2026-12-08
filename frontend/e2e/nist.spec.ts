@@ -169,9 +169,16 @@ test('keyboard/mobile hierarchy is readable, no horizontal page overflow, logout
 
 test('real session expiry clears expanded NIST context and rejects old-context reads', async ({ page, context }) => {
   await login(page); const report = await open(page, oldScan);
-  const session = await (await page.request.get('/dashboard/session')).json();
+  const beforeExpiry = await page.request.get('/dashboard/session');
+  expect(beforeExpiry.status()).toBe(200);
+  const session = await beforeExpiry.json();
+  expect(session.authenticated).toBe(true);
+  expect(session.session_context).toMatch(/^[A-Za-z0-9_-]{43}$/);
   await panel(page).getByLabel('Select exact framework release').selectOption(report.frameworks[0].framework_id);
-  await expand(panel(page), report.frameworks[0].references.find(r => r.level === 'function')!);
+  const expanded = await expand(panel(page), report.frameworks[0].references.find(r => r.level === 'function')!);
+  await expect(expanded).toHaveAttribute('open', '');
+  const history = page.getByRole('region', { name: 'Scan history', exact: true });
+  await expect(history.getByRole('listitem').first()).toBeVisible();
   // Diagnostics expose boundary outcomes only, never URLs, headers or session/evidence data.
   const events: { event: string; boundary: string; current?: boolean; status?: number; authenticated?: boolean }[] = [];
   const refreshRequests = new Set<Request>();
@@ -205,26 +212,22 @@ test('real session expiry clears expanded NIST context and rejects old-context r
       } catch { events.push({ event: 'session-body-unavailable', boundary: name }); }
     }
   });
-  let completed!: () => void, failed!: (reason: unknown) => void;
-  const expired = new Promise<void>((resolve, reject) => { completed = resolve; failed = reject; });
-  await page.route('**/dashboard/api/scans?limit=25&offset=0', async route => {
-    try {
-      const response = await context.request.post('http://127.0.0.1:9012/expire-dashboard-sessions');
-      expect(response.status()).toBe(200); completed();
-    } catch (error) { failed(error); throw error; }
-    await route.continue();
-  }, { times: 1 });
-  // A superseded read's 401 is not proof that the current refresh recovered its session.
-  const rejected = page.waitForResponse(r => refreshRequests.has(r.request())
-    && r.url().includes('/dashboard/api/') && r.status() === 401);
-  const recovered = page.waitForResponse(r => refreshRequests.has(r.request())
-    && new URL(r.url()).pathname === '/dashboard/session');
   try {
+    // The history, posture and assessment reads have rendered. Expire the real session
+    // while the view is idle so the browser can refresh and recover without route interception.
+    const expired = await context.request.post('http://127.0.0.1:9012/expire-dashboard-sessions');
+    expect(expired.status()).toBe(200);
+    await expect(expanded).toHaveAttribute('open', '');
+    const origin = new URL(page.url()).origin;
     refreshing = true;
-    await page.getByRole('button', { name: 'Refresh', exact: true }).click();
-    await expired;
-    expect((await rejected).status()).toBe(401);
-    const recovery = await recovered;
+    const [denial, recovery] = await Promise.all([
+      page.waitForResponse(r => refreshRequests.has(r.request()) && r.request().method() === 'GET'
+        && r.url().startsWith(origin + '/dashboard/api/') && r.status() === 401),
+      page.waitForResponse(r => refreshRequests.has(r.request()) && r.request().method() === 'GET'
+        && r.url() === origin + '/dashboard/session'),
+      history.getByRole('button', { name: 'Refresh', exact: true }).click()
+    ]);
+    expect(denial.status()).toBe(401);
     expect(recovery.status()).toBe(200);
     expect((await recovery.json()).authenticated).toBe(false);
     await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();

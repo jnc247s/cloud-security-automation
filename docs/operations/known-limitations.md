@@ -573,6 +573,6 @@ no deployment authority; the worker remains disabled and undeployed. Accepted de
 adds linked exact-policy verification; 8C2 deep acceptance
 is complete. Accepted 8D1 provides READ history and navigation, and separately default-off 8D2
 provides manual preparation, confirmation and same-session recovery. Integrated installed-worker/
-managed-reader UI acceptance passed in 8D3. Whole-sprint acceptance remains planned in 8E;
+managed-reader UI acceptance passed in 8D3. The [8E acceptance matrix](../sprint-8e-acceptance.md) records offline scope;
 deployed worker operation remains separately authorized. These limits do not
 make the accepted Sprint 4 implementation incomplete.

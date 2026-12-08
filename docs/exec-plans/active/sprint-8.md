@@ -28,7 +28,7 @@ workflow, but never implicitly approves architecture/design decisions or live op
 | 8D1 | READ remediation history and bounded scan navigation | COMPLETE |
 | 8D2 | Default-off manual preparation, confirmation and session recovery | COMPLETE |
 | 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | COMPLETE |
-| 8E | Whole-sprint security/compatibility acceptance and closeout | PLANNED |
+| 8E | Whole-sprint security/compatibility acceptance and closeout | IN PROGRESS |
 
 Only one slice advances at a time after required review/publication/merge and green exact
 merged-main CI. Later slices need their own analysis preflight. Standing routine approval below
@@ -7264,3 +7264,73 @@ identity, worker, application, API, authentication, fixture protocol, browser pr
 dependency or security boundary. Fresh focused validation/review, both complete candidate primary
 audits, ordinary guarded merge and exact-main audit remain required. Sprint 8 remains IN PROGRESS
 and 8E PLANNED; no 8E or live operation begins here.
+
+## Sprint 8E whole-sprint preflight and acceptance candidate
+
+On 2026-12-07 the user requested completion of 8E and Sprint 8. The entry baseline is the
+[reviewed PR #74 merge](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)
+at `6c4b630f8e50d5afd330a899beaca1145d998250`. Its exact-main run passed the complete
+collections after the 8D test-helper repair. The [8E acceptance matrix](../../sprint-8e-acceptance.md)
+links authority, worker isolation, verification, dashboard, migration and compatibility checks.
+The existing signed PostgreSQL journey covers present/absent KMS and both verification outcomes.
+8E extends those same four cases to retrieve the baseline and verification assessments through
+the existing viewer API. It compares the complete original response before worker execution and
+after the receipt, then binds the new response to the receipt and the original resource/control.
+No production interface, permission, migration, worker or deployment change is required.
+
+Keep this plan active through independent review, complete candidate audits, guarded merge and
+exact-main acceptance. After those gates, record the results, archive the plan and promote Sprint 9
+to NEXT. Sprint 9 implementation requires its own preflight.
+
+The first 8E candidate `9d34c55f9c3deb6ccbba3d125088a8ebdb1ef7d1` failed independent
+review. Three local owner-contract cases caught a missing canonical baseline label in ROADMAP.
+The implementation baseline and its existing owner assertions are restored, with the later PR #74
+test-only entry recorded separately. Review also found that response equality alone could hide a
+consistently incorrect evidence projection. The viewer now checks both assessment IDs, scan and
+snapshot IDs, control versions, bound evidence IDs and digests, and recomputes the digest of each
+returned payload. The full original viewer response must still survive verification unchanged.
+
+### 8E candidate browser repair
+
+On December 7, [PR CI 47918070846](https://github.com/jnc247s/cloud-security-automation/actions/runs/47918070846)
+for candidate `d8c7492a` passed all 4,616 backend cases and 295 frontend cases. Of 170 browser
+journeys, 169 passed. The Chromium NIST session-expiry case recorded a current posture 401 and a
+session request. It reached the 30-second deadline without observing a session response. Firefox
+passed the same case. The image step was skipped after the failure and service cleanup passed.
+The [original push run](https://github.com/jnc247s/cloud-security-automation/actions/runs/47918048874)
+is a separate result. The log does not establish why Chromium's recovery response was missing.
+
+The NIST browser test now waits for rendered scan history, assessment data and the expanded NIST
+section, checks the original signed session, and expires the fixture session while the view is
+idle. It clicks Refresh with both response listeners in place. All three browser reads and the
+session recovery use ordinary browser networking throughout. The test still requires a current
+same-origin GET returning 401, a real anonymous session response, visible sign-in, cleared
+private content and rejection of the old context. The 30-second deadline, zero retries, browser
+inventory and production code are unchanged. New full candidate checks and independent review
+are required before merge. Sprint 8 and 8E remain in progress.
+
+### 8E Firefox retained-scan handoff
+
+Independent review of `5a43c510` passed with zero actionable findings after one valid and 15
+adverse synthetic cases. Its first-attempt [push](https://github.com/jnc247s/cloud-security-automation/actions/runs/47936559308)
+checked out that exact head, passed 85 journeys per engine and built the image. The concurrent
+[PR run](https://github.com/jnc247s/cloud-security-automation/actions/runs/47936571659)
+checked out `cdd8514adfb932af12bc86131842c75f36bd1a56`. Both passed all 4,616 backend cases
+in 185 files (including 784 PostgreSQL cases in 35 files, zero skips), all 295 frontend cases
+in 13 files, and the repaired NIST expiry case on both engines. Relative to
+[accepted #74 CI](https://github.com/jnc247s/cloud-security-automation/actions/runs/47264943514),
+the backend delta was one Markdown-link case. The 19 SQLite warnings and Actions Node 20
+deprecation warning were present on the baseline.
+
+On the PR run, Chromium passed 85/85; Firefox passed 84/85. After sign-in and proposal,
+the approver in the NOT_VERIFIED journey reached the 45-second deadline waiting for a retained
+scan read. The log does not establish whether the click issued both GETs. The original failure
+and both secondary cleanup diagnostics remain on record. Image and runtime cache post-steps
+were skipped. Post-checkout, container/network cleanup and job finalization ran.
+
+The helper now foregrounds the acting page before selecting a retained scan and pairs each
+response with a matching GET first observed during this selection. Previously, an older GET
+to the same URL could satisfy the response listener. On failure it records only boolean click,
+request and response checkpoints. Exact UUID, both status checks, native interaction, timeouts,
+one worker and zero retries remain required. The offline integrated journey still requires
+a full CI run with Docker. Sprint 8 and 8E remain in progress.
