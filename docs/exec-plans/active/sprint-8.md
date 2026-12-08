@@ -7308,3 +7308,29 @@ same-origin GET returning 401, a real anonymous session response, visible sign-i
 private content and rejection of the old context. The 30-second deadline, zero retries, browser
 inventory and production code are unchanged. New full candidate checks and independent review
 are required before merge. Sprint 8 and 8E remain in progress.
+
+### 8E Firefox retained-scan handoff
+
+Independent review of `5a43c510` passed with zero actionable findings after one valid and 15
+adverse synthetic cases. Its first-attempt [push](https://github.com/jnc247s/cloud-security-automation/actions/runs/47936559308)
+checked out that exact head, passed 85 journeys per engine and built the image. The concurrent
+[PR run](https://github.com/jnc247s/cloud-security-automation/actions/runs/47936571659)
+checked out `cdd8514adfb932af12bc86131842c75f36bd1a56`. Both passed all 4,616 backend cases
+in 185 files (including 784 PostgreSQL cases in 35 files, zero skips), all 295 frontend cases
+in 13 files, and the repaired NIST expiry case on both engines. Relative to
+[accepted #74 CI](https://github.com/jnc247s/cloud-security-automation/actions/runs/47264943514),
+the backend delta was one Markdown-link case. The 19 SQLite warnings and Actions Node 20
+deprecation warning were present on the baseline.
+
+On the PR run, Chromium passed 85/85; Firefox passed 84/85. After sign-in and proposal,
+the approver in the NOT_VERIFIED journey reached the 45-second deadline waiting for a retained
+scan read. The log does not establish whether the click issued both GETs. The original failure
+and both secondary cleanup diagnostics remain on record. Image and runtime cache post-steps
+were skipped. Post-checkout, container/network cleanup and job finalization ran.
+
+The helper now foregrounds the acting page before selecting a retained scan and pairs each
+response with a matching GET first observed during this selection. Previously, an older GET
+to the same URL could satisfy the response listener. On failure it records only boolean click,
+request and response checkpoints. Exact UUID, both status checks, native interaction, timeouts,
+one worker and zero retries remain required. The offline integrated journey still requires
+a full CI run with Docker. Sprint 8 and 8E remain in progress.
