@@ -7,7 +7,7 @@ acceptance, followed by 8B closeout. Start with the signed end-to-end process jo
 strict transport/database guards, then complete every negative and recovery family below.
 No new product architectural or design decision is identified. Standing Sprint 8 workflow
 authority applies within the accepted design; it does not authorize a live operation.
-[ROADMAP](../ROADMAP.md) owns status and the [active plan](exec-plans/active/sprint-8.md)
+[ROADMAP](../ROADMAP.md) owns status and the [archived plan](exec-plans/completed/sprint-8.md)
 owns approved task detail.
 
 ## Accepted entry and scope

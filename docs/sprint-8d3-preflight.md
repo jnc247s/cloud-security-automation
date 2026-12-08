@@ -13,7 +13,7 @@ files, 289 frontend cases/13 files, 90 browser journeys (45 per project, one wor
 retries/skips), all 18 quality/image/cleanup steps and 19 existing SQLite warnings.
 
 The user approved D1--D3 and sequential implementation on 2026-10-14. The
-[8D preflight](sprint-8d-preflight.md), [approved predictions](exec-plans/active/sprint-8.md#approved-8d-predictions)
+[8D preflight](sprint-8d-preflight.md), [approved predictions](exec-plans/completed/sprint-8.md#approved-8d-predictions)
 and standing routine workflow govern this test-only slice. No new product/security design
 choice is identified. New authority, credentials, public interfaces or recovery semantics still
 require approval. 8E and the full Sprint 8 goal remain required; Sprint 9+ is excluded.

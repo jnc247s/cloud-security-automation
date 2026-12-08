@@ -24,7 +24,7 @@ parent skills are preserved. The uncommitted C1 acceptance-owner refresh and its
 contract remain task-owned and must not be discarded or represented as published.
 
 Read authority: [AGENTS](../AGENTS.md), [ROADMAP](../ROADMAP.md),
-[active Sprint 8 plan](exec-plans/active/sprint-8.md), [product](../PRODUCT_REQUIREMENTS.md),
+[archived Sprint 8 plan](exec-plans/completed/sprint-8.md), [product](../PRODUCT_REQUIREMENTS.md),
 [architecture](../ARCHITECTURE.md), [security](../SECURITY.md), [threat model](../THREAT_MODEL.md),
 [approved 8C design](sprint-8c-preflight.md), [API](api.md), [persistence](persistence.md),
 [assessment foundation](assessment-foundation.md), [remediation operations](operations/remediation.md),

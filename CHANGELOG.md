@@ -6,6 +6,13 @@ record the development history. Sprint state itself is authoritative only in
 
 ## Unreleased
 
+### Sprint 8 human-approved remediation
+
+- Offline acceptance covers three distinct human authorities, the isolated EC2-004 worker,
+  and a separate read-only verification. The original assessment, evidence and finding remain
+  readable after either verification outcome. Migration `20261013_0010` remains the schema head.
+- The [acceptance matrix](docs/sprint-8e-acceptance.md) links the cases, results and operating limits.
+
 ### Sprint 8D3 integrated dashboard acceptance
 
 - Selecting the same scan preserves the report, read error or pending request. Refresh explicitly reloads it.

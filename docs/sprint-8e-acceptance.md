@@ -21,3 +21,6 @@ and merged-main CI. Inspect the actual revision, backend and PostgreSQL collecti
 cases, Chromium and Firefox journeys, image build and cleanup on each run. The accepted migration
 head is `20261013_0010`. Physical ECS/IAM/network isolation, live identity-provider and AWS
 behavior, and operator deployment remain outside this offline acceptance.
+
+The [Sprint 8 acceptance record](exec-plans/completed/sprint-8.md#sprint-8-offline-acceptance)
+records the reviewed change, CI results, and Windows validation limitation.

@@ -81,7 +81,7 @@ disposable PostgreSQL cases, without skips. Exact-commit review/delivery subsequ
 CI passed 2,900 backend tests, 130 frontend units, 74 Chromium/Firefox checks and the image build.
 The 8A documentary closeout subsequently passed through PR #54; 8B1 admission is accepted below.
 Standing workflow approval covers routine delivery, not architectural/design decisions or live
-AWS/production operations; the active plan records the boundaries and preserved failed review.
+AWS/production operations; the archived Sprint 8 plan records the boundaries and preserved failed review.
 The user's scan-picker/back-navigation report remains untriaged; passing controlled-browser CI
 does not reproduce or repair that report. Revisit it at 8D preflight without silently adding a
 general scan-start workflow. The local Firefox `spawn UNKNOWN` failure remains recorded separately
@@ -142,7 +142,7 @@ proof of quiescence/effect, with no force-clear endpoint or compensating disable
 EC2 readback proves neither causation nor key/workload usability. Durable three-poll/thirty-second
 reads remain unverified within worker history. Accepted default-off 8C1 now provides a separate
 exact-policy rescan and sealed historical verdict, with integrated 8C2 deep acceptance complete;
-8D3 integrated UI acceptance is complete. Whole-Sprint-8 acceptance remains pending. Native Windows Firefox launch and local scan-picker/back-navigation reports remain
+8D3 integrated UI acceptance is complete. Sprint 8E accepted the offline workflow. Native Windows Firefox launch and local scan-picker/back-navigation reports remain
 limitations, not fixes claimed by this slice. New enum/event versions require client coordination;
 new code's execution-history service requires 0009 schema and never auto-migrates. Backups, rollout,
 production PostgreSQL grants and offline/populated downgrade procedures remain separately gated.
@@ -157,7 +157,7 @@ requirements remain. Complete provider primary audits retain all 3,567 backend c
 597 PostgreSQL cases without skips, and all 76 browser journeys; incomplete local primary-log
 retention and historical failed receipts retain their original limits, not inferred causes.
 The 8B documentation closeout passed through PR #67 and main CI 38423060289. The 8D dashboard
-workflow subsequently passed offline acceptance. Sprint 8 still requires the 8E review.
+workflow subsequently passed offline acceptance. The 8E matrix records the whole-sprint review and offline evidence.
 
 ### Accepted linked verification 8C1 — MEDIUM
 

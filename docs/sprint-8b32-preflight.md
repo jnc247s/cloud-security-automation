@@ -6,7 +6,7 @@ The recommended next slice is test-only composition of signed human authority, m
 the accepted worker and closed AWS adapter, deterministic faults, and authorized history. No new
 architecture or design decision is identified. Standing Sprint 8 authority covers implementation
 within the accepted design; it does not authorize live operations. [ROADMAP](../ROADMAP.md) owns
-status and the [active plan](exec-plans/active/sprint-8.md) owns approved task detail.
+status and the [archived plan](exec-plans/completed/sprint-8.md) owns approved task detail.
 
 ## Accepted entry and preservation
 

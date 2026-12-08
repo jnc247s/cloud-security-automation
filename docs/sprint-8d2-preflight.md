@@ -12,7 +12,7 @@ Migration head remains `20261013_0010`.
 
 The user approved D1--D3 and their sequential implementation on 2026-10-14. The
 [8D preflight](sprint-8d-preflight.md) and
-[approved predictions](exec-plans/active/sprint-8.md#approved-8d-predictions) govern this slice.
+[approved predictions](exec-plans/completed/sprint-8.md#approved-8d-predictions) govern this slice.
 Standing workflow approval covers implementation and gated delivery within those choices; new
 architecture or design choices still require the user. No new such choice was identified in
 this analysis. Live AWS, worker operation, deployment, IAM/secrets, operator databases and

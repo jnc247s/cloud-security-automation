@@ -93,7 +93,7 @@ to the existing EXECUTE-only bearer scan API, without automatically creating or 
 8D3 preserves the report on repeated selection of that same scan: the UUID form and history
 row retain its current report, read error or pending read instead of clearing it without a new
 request. Use **Refresh** to deliberately reread the same scan. This adds no automatic request or
-submission and changes no URL, Back, identity or authorization contract. The [final audit](../exec-plans/active/sprint-8.md#accepted-8d3-and-dashboard-workflow)
+submission and changes no URL, Back, identity or authorization contract. The [final audit](../exec-plans/completed/sprint-8.md#accepted-8d3-and-dashboard-workflow)
 records offline acceptance.
 
 Defaults are unchanged: `DASHBOARD_ENABLED=false` adds no dashboard routes or session handling.
