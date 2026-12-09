@@ -1,7 +1,7 @@
 # Sprint 8C linked verification preflight
 
 Approval update, 2026-10-13: the user approved the recommended R1--R3 package and requested
-continuation. The [approved 8C predictions](exec-plans/active/sprint-8.md#approved-8c-predictions)
+continuation. The [approved 8C predictions](exec-plans/completed/sprint-8.md#approved-8c-predictions)
 now govern implementation. The analysis checkpoint and its proposed wording below are retained
 as original predictions, not the current approval state.
 
@@ -30,7 +30,7 @@ A frozen snapshot covers 506 tracked files, including 498 outside the eight allo
 documents. No 8C implementation or approved execution plan exists.
 
 Authority: [AGENTS](../AGENTS.md), [ROADMAP](../ROADMAP.md),
-[active Sprint 8 plan](exec-plans/active/sprint-8.md), [product](../PRODUCT_REQUIREMENTS.md),
+[archived Sprint 8 plan](exec-plans/completed/sprint-8.md), [product](../PRODUCT_REQUIREMENTS.md),
 [architecture](../ARCHITECTURE.md), [security](../SECURITY.md), [threats](../THREAT_MODEL.md),
 [API](api.md), [persistence](persistence.md), [assessment foundation](assessment-foundation.md),
 [remediation operations](operations/remediation.md), [inventory policy](operations/aws-inventory.md)

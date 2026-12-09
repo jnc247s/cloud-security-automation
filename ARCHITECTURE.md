@@ -2,10 +2,10 @@
 
 This document describes accepted Sprints 0--7, Sprint 8A/8B, default-off 8C verification,
 8D1 READ history, the separately default-off 8D2 manual workflow
-and offline 8D3 dashboard acceptance.
+and offline 8D3 dashboard and 8E whole-sprint acceptance.
 The accepted implementation baseline is `main` commit
-`1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` (PR #72; exact-commit independent REVIEW_PASS,
-both final-head candidate CI audits and complete exact-main CI 47029518591 passed).
+`62a5f4f91ce49f0f809d8525886d4269336bbb2d` (PR #75; exact-commit independent REVIEW_PASS,
+both final-head candidate CI audits and complete exact-main CI 47974275338 passed).
 Installed-process write-worker test baseline remains `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 worker PR #59).
 Worker code is separate, disabled and undeployed; acceptance grants no live-operation authority.
@@ -21,7 +21,7 @@ restores normal site isolation without weakening application headers or assertio
 The [acceptance matrix](docs/sprint-7e-acceptance.md) records offline evidence and explicit limits.
 The separate documentary closeout also passed exact-head review, both final-head CI runs,
 guarded ordinary merge and final merged-main CI. All 7A--7E states are COMPLETE. Current Sprint 8
-scope/status is owned by [ROADMAP](ROADMAP.md) and the [active plan](docs/exec-plans/active/sprint-8.md).
+scope/status is owned by [ROADMAP](ROADMAP.md) and the [archived plan](docs/exec-plans/completed/sprint-8.md).
 Production setup remains unimplemented.
 All Sprint 6
 controls remain opt-in; the five-control default catalog is unchanged.
@@ -539,7 +539,7 @@ scoped; see `THREAT_MODEL.md`.
 The proposal/approval foundation is accepted through PR #53 at
 `691d8814c785feafc0d9d3b3b43d7d1af89542a0`, with exact-commit independent review, both final-head
 CI runs and green exact main CI 37693245169. This is accepted code, not deployment or execution
-authority. The active Sprint 8 plan retains historical receipts and the remaining slice gates.
+authority. The archived Sprint 8 plan retains historical receipts and the gates for each slice.
 
 The generic bearer API calls `RemediationService`, which reads accepted immutable history and
 appends proposal, decision and idempotency records with paired audit events. It has no AWS,
@@ -634,7 +634,7 @@ usability, PASS, verification or finding resolution. 8C exact-policy rescan is n
 Updated execution-history readers require 0009 even while the worker is disabled; schema must
 precede updated code, with separately authorized maintenance and no automatic operator migration.
 Strict READ clients must support retained v1/new v2 events and expanded phases before enablement.
-Current acceptance and later-slice gates remain owned by ROADMAP and the active plan.
+Current acceptance and later-slice gates remain owned by ROADMAP and the archived Sprint 8 plan.
 
 ### Sprint 8B installed-process acceptance
 
@@ -856,7 +856,7 @@ RUNNING observation with the later atomic scan/receipt commit. The refresh is re
 no row lock, transaction ownership change or historical repair; genuine inconsistent retained
 state still fails closed. Integrated signed/managed/installed acceptance, exact-commit review,
 both candidate primary audits and exact-main CI passed through PR #69. Original test-only
-predictions and this bounded implemented difference remain recorded in the active plan.
+predictions and this bounded implemented difference remain recorded in the archived Sprint 8 plan.
 
 Operational detail and required follow-up are recorded in
 `docs/operations/known-limitations.md` and `ROADMAP.md`.

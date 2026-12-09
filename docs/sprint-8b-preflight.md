@@ -1,7 +1,7 @@
 # Sprint 8B remediation execution preflight
 
 Current approval: on 2026-10-07 the user approved decisions 1--5 and the API/persistence/sequence
-bundle and requested 8B1 only. Its implementation plan is in the [active Sprint 8 plan](exec-plans/active/sprint-8.md).
+bundle and requested 8B1 only. Its implementation plan is in the [archived Sprint 8 plan](exec-plans/completed/sprint-8.md).
 8B1 is accepted through PR #55 at `0c6005827ae765fe2b2669e4f503af6ca58cdc15`, with exact-commit
 REVIEW_PASS, both final-head CI and exact main CI 37726113041; head is `20261007_0008`.
 The original analysis baseline and pending-gate predictions below are preserved as historical text,
@@ -43,7 +43,7 @@ after expiry/staleness. Scanner credentials, collectors and assessment rules rem
 The authority sources are [AGENTS](../AGENTS.md), [roadmap](../ROADMAP.md),
 [product requirements](../PRODUCT_REQUIREMENTS.md), [architecture](../ARCHITECTURE.md),
 [security](../SECURITY.md), [threat model](../THREAT_MODEL.md),
-[active Sprint 8 plan](exec-plans/active/sprint-8.md), the original
+[archived Sprint 8 plan](exec-plans/completed/sprint-8.md), the original
 [Sprint 8 preflight](sprint-8-preflight.md), and the completed
 [Sprint 7 design and acceptance record](exec-plans/completed/sprint-7.md).
 Domain references are [API](api.md), [persistence](persistence.md),

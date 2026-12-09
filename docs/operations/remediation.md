@@ -2,8 +2,8 @@
 
 This describes accepted Sprint 8A proposal/decision authority through PR #53 and 8B1 database
 admission through PR #55, with exact-commit independent review, both final-head CI and green exact
-main CI 37726113041. It is not a deployment or live-operation authorization. ROADMAP and the active
-[Sprint 8 plan](../exec-plans/active/sprint-8.md) own status and approved scope. See the
+main CI 37726113041. Deployment and live operation require separate authorization. ROADMAP owns
+status. The [archived Sprint 8 plan](../exec-plans/completed/sprint-8.md) records approved scope. See the
 [API contract](../api.md), [persistence](../persistence.md), SECURITY and THREAT_MODEL.
 
 The 8B2 section below describes accepted code through PR #59 and exact main CI 37864100728,
@@ -116,10 +116,9 @@ documentary prerequisite with exact merged-main CI 37706030374 at
 [8B analysis preflight](../sprint-8b-preflight.md) records the design bundle approved on 2026-10-07.
 8B1 admission/journal and 8B2 isolated-worker code are accepted; neither is live-operation
 permission. Remaining slices need their own required
-review/delivery/acceptance. The active plan records
+review/delivery/acceptance. The archived Sprint 8 plan records
 standing approval for routine Sprint 8 workflow; architectural/design decisions and live operations are
-not pre-approved. Integrated 8B offline acceptance is recorded below; rescan, UI and whole-Sprint-8
-acceptance remain later bounded slices. No later sprint is started here.
+not pre-approved. Integrated 8B offline acceptance is recorded below; 8C, 8D and 8E subsequently accepted the rescan, dashboard and whole-sprint workflow. No later sprint is started here.
 
 <a name="approved-local-8b1-admission--pending-acceptance"></a>
 
@@ -207,7 +206,7 @@ manual finding resolution or rescan is provided. Separately authorized incident 
 the old worker cannot resume and reconcile effect before any forward repair/release is designed.
 Preserve history and obtain approval; do not create another proposal to bypass a held target.
 8B3 offline installed-worker acceptance is recorded below; 8C exact-policy read-only verification,
-8D UI and 8E remain later gates.
+8D UI and 8E whole-sprint acceptance followed.
 
 <a name="integrated-offline-acceptance-candidate-8b31"></a>
 
@@ -256,7 +255,7 @@ exact merged-main [CI 38294459508](https://github.com/jnc247s/cloud-security-aut
 passed. Each final run passed 3,330 backend tests (all 478 PostgreSQL cases without skips),
 139 frontend cases, all 76 browser journeys and quality/image/cleanup gates. The original failed
 main Firefox cause remains unconfirmed; application layout is unchanged and its demonstrated
-pointer-interaction race remains for 8D. The active plan retains failures, exact acceptance and
+pointer-interaction race remains for 8D. The archived Sprint 8 plan retains failures, exact acceptance and
 the preceding documentary closeout's separate gates before 8B3.3, now accepted below. ROADMAP owns status.
 No operator procedure, authorization boundary, scanner privilege or runtime behavior above changes.
 
@@ -291,7 +290,7 @@ humans. Key/workload compatibility, live providers, operator maintenance and pro
 separately gated. Acknowledgment/readback is not causation, attributed verification, technical PASS
 or finding resolution. 8B supplies no incident force-clear, TTL release, rollback or rescan;
 8C1 now supplies the separate read-only verification scan, not browser mutation.
-Historical failures and unfixed dashboard interaction limits remain in the active plan
+Historical failures and unfixed dashboard interaction limits remain in the archived Sprint 8 plan
 and [limitation register](known-limitations.md); passing Linux/installed-process tests do not fix them.
 
 <a name="linked-verification-8c1-candidate"></a>

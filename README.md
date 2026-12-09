@@ -11,7 +11,10 @@ provide certification or claim organization-wide NIST compliance.
 ## Status
 
 Sprints 0 through 7 are COMPLETE and merged; all Sprint 7 slices, 7A--7E, are accepted.
-Sprint 8 is IN PROGRESS; 8A's proposal/approval foundation is COMPLETE through
+Sprint 8 is COMPLETE. Sprint 9 is NEXT. Offline tests cover the EC2-004 remediation from proposal
+through a separate read-only verification. [PR #75](https://github.com/jnc247s/cloud-security-automation/pull/75) · [Merged-main CI](https://github.com/jnc247s/cloud-security-automation/actions/runs/47974275338)
+
+8A's proposal/approval foundation is COMPLETE through
 [PR #53](https://github.com/jnc247s/cloud-security-automation/pull/53). Accepted 8B2 now adds the
 isolated worker described below. Default-off linked verification is accepted in 8C1; 8D2 manual
 UI forms/recovery and its separately default-off server boundary are accepted through PR #71.
@@ -22,7 +25,7 @@ Exact-commit independent REVIEW_PASS and both final-head CI runs passed; the two
 governance-history/caller-state findings are independently closed. Main CI passed 2,900 backend
 tests (352 PostgreSQL, no skips), 130 frontend units, all 74 Chromium/Firefox checks and the image
 build. Original failed receipts and local smoke limitations remain recorded.
-The [active Sprint 8 plan](docs/exec-plans/active/sprint-8.md) records accepted scope and the
+The [archived Sprint 8 plan](docs/exec-plans/completed/sprint-8.md) records accepted scope and the
 accepted documentary closeout through PR #54 at `24dbda32a0babcffff9698ece4a46c406690ef8e`
 (exact merged-main CI 37706030374) and accepted 8B1 admission through
 [PR #55](https://github.com/jnc247s/cloud-security-automation/pull/55) at
@@ -35,9 +38,9 @@ passed. 8B1 adds default-off third-human execution admission/history only, not A
 and [exact merged-main CI 37864100728](https://github.com/jnc247s/cloud-security-automation/actions/runs/37864100728)
 passed: 3,254 backend tests (441 PostgreSQL, no skips), 133 frontend units, all 74 Chromium/Firefox
 journeys and quality/image/cleanup gates. The 8B2 migration head was `20261008_0009`; new
-execution-history code requires that schema even while the worker is disabled. The active plan
+execution-history code requires that schema even while the worker is disabled. The archived Sprint 8 plan
 records the bounded documentary closeout's entry gates before the next slice advances.
-Sprint 8 remains IN PROGRESS; 8B is COMPLETE and 8B3 is COMPLETE as offline code/test acceptance.
+8B is COMPLETE and 8B3 is COMPLETE as offline code/test acceptance.
 Integrated offline acceptance slice
 8B3.1 is COMPLETE through [PR #61](https://github.com/jnc247s/cloud-security-automation/pull/61)
 at `eea2f0c48a72cd14c0184a332f535ef315855b86`, with exact-head independent REVIEW_PASS,
@@ -45,7 +48,7 @@ both final-head CI runs and green
 [exact merged-main CI 38185057377](https://github.com/jnc247s/cloud-security-automation/actions/runs/38185057377).
 This accepts signed-human API -> disposable database -> offline worker/closed AWS adapter ->
 authorized READ/replay tests, not a runtime change, enabled installed-process proof or live operation.
-8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is COMPLETE. 8E is IN PROGRESS. See the [whole-sprint acceptance matrix](docs/sprint-8e-acceptance.md).
+8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE. 8D is COMPLETE. 8E is COMPLETE. See the [whole-sprint acceptance matrix](docs/sprint-8e-acceptance.md).
 The user approved the [8D design](docs/sprint-8d-preflight.md). 8D1 is COMPLETE through
 [PR #70](https://github.com/jnc247s/cloud-security-automation/pull/70), adding read-only remediation
 history and explicit Back to scan selection/focus return with stable controls. Exact-commit
@@ -66,7 +69,7 @@ Every CI run passed 4,007 backend cases (714 PostgreSQL), 289 frontend cases, 90
 and all 18 quality/image/cleanup steps without skips/retries, retaining 19 existing SQLite
 warnings. 8D3 is COMPLETE through [PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72). Chromium and Firefox exercised the signed
 workflow through the installed offline worker and managed read-only verification. The
-merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) passed all 170 browser journeys. Whole-sprint acceptance remains in 8E.
+merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591) passed all 170 browser journeys.
 The approved R1--R3 linked-verification path is accepted in 8C1; 8C2 deep acceptance is COMPLETE.
 Combined signed fault/race/recovery
 tests are accepted through [PR #63](https://github.com/jnc247s/cloud-security-automation/pull/63)
@@ -120,8 +123,7 @@ cases/10 files, all 88 browser journeys (44 per project, one worker, zero retrie
 18 quality/image/cleanup steps. The LOW API wording finding is closed; the first local browser
 timeout remains cause-unconfirmed. That 8D1 slice added no browser mutation, general scan-start
 action, live-provider operation or production deployment. 8D2 is accepted separately above;
-8D3 is accepted above. Whole-sprint acceptance remains in 8E.
-Sprint 8 remains IN PROGRESS; architectural/design decisions still require approval.
+8D3 is accepted above.
 Latest opt-in catalog `0.13.0` contains all 25
 core controls plus supported legacy `S3-900`; the five-control default remains unchanged.
 Whole-sprint 6H acceptance merged through
@@ -162,7 +164,7 @@ original multi-tab repetitions; application behavior/headers, dependencies, asse
 and timeouts stayed unchanged. Failed runs and diagnostic limits are preserved in the
 [acceptance evidence](docs/sprint-7e-acceptance.md). This is accepted offline code, not live-provider,
 production deployment or formal accessibility certification. At this historical checkpoint
-Sprint 8 was NEXT; its later accepted 8A scope is recorded in the active plan.
+Sprint 8 was NEXT; its later accepted 8A scope is recorded in the archived Sprint 8 plan.
 [ROADMAP.md](ROADMAP.md) alone owns progress; the
 [completed Sprint 6 plan](docs/exec-plans/completed/sprint-6.md) records exact approvals and gates.
 The [completed Sprint 7 plan](docs/exec-plans/completed/sprint-7.md) records exact scoped authority,

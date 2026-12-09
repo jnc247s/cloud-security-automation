@@ -25,7 +25,7 @@ unrelated parent skills were preserved; only the approved main fast-forward and 
 branch changed the branch inventory. No reset, clean, replacement or deletion occurred.
 
 [AGENTS](../AGENTS.md), [ROADMAP](../ROADMAP.md), the
-[active plan](exec-plans/active/sprint-8.md), [product requirements](../PRODUCT_REQUIREMENTS.md),
+[archived plan](exec-plans/completed/sprint-8.md), [product requirements](../PRODUCT_REQUIREMENTS.md),
 [architecture](../ARCHITECTURE.md), [security](../SECURITY.md), [threat model](../THREAT_MODEL.md),
 [completed Sprint 7 plan](exec-plans/completed/sprint-7.md), [API](api.md),
 [dashboard operations](operations/dashboard.md), [remediation operations](operations/remediation.md),
@@ -244,6 +244,6 @@ plan. Standing approval resumes routine gated work only after those new choices 
 
 After reviewing the D1--D3 summary and this preflight, the user requested “Continue and implement”
 on 2026-10-14. D1--D3 and the sequential 8D1--8D3 plan are approved. The original predictions
-above remain the analysis record; current approved detail belongs in the active Sprint 8 plan
+above remain the analysis record; approved detail is preserved in the archived Sprint 8 plan
 and current status in ROADMAP. Start with read-only 8D1. No live AWS, worker operation, operator
 database migration, deployment, credential/IAM change or later sprint is authorized.

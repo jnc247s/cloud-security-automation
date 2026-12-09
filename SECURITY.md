@@ -2,11 +2,11 @@
 
 This document defines permanent repository security rules for accepted Sprints 0--7,
 Sprint 8A/8B, default-off 8C, 8D1 READ history, the separately default-off 8D2 manual workflow
-and offline 8D3 dashboard acceptance.
+and offline 8D3 dashboard and 8E whole-sprint acceptance.
 The accepted implementation `main` baseline is
-`1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` (PR #72;
+`62a5f4f91ce49f0f809d8525886d4269336bbb2d` (PR #75;
 exact-commit REVIEW_PASS, both final-head candidate CI audits and complete exact-main CI
-47029518591 passed). Installed-process worker tests remain based on `d3380402` (PR #66).
+47974275338 passed). Installed-process worker tests remain based on `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 PR #59).
 Accepted 8B1 database admission and disabled/undeployed 8B2 worker code grant no deployment or
 live AWS execution authority.
@@ -418,7 +418,7 @@ COMPLETE. 7E adds tests/documentation and restores normal Firefox isolation only
 test launcher; application headers/authentication, dependencies, timeouts and all assertions are
 unchanged. No live IdP/AWS/IAM/secret/deployment/remediation operation is authorized by acceptance.
 At that historical closeout Sprint 8 was NEXT. Its subsequent bounded accepted 8A scope and
-current status are recorded in ROADMAP and the active Sprint 8 plan; live-operation authority
+current status are recorded in ROADMAP, with the detailed history in the archived Sprint 8 plan; live-operation authority
 remains separate and absent.
 
 Assessment profiles are immutable security policy. `ASSESSMENT_PROFILE_VERSION` is explicit,
@@ -469,7 +469,7 @@ is unchanged and its gaps remain. Database guards block mutation and basic cross
 decision corruption, not privileged schema changes or every privileged direct INSERT. Restrict
 database writes to trusted services and protect backups/operator access.
 
-See [API](docs/api.md), [operations](docs/operations/remediation.md) and the active plan for exact
+See [API](docs/api.md), [operations](docs/operations/remediation.md) and the archived Sprint 8 plan for exact
 contracts and remaining acceptance gates. Local validation is not live IdP, AWS or production
 validation and grants no operational authorization.
 
@@ -533,7 +533,7 @@ durable receipt can release normal dispatch ownership. Recovery is observation-o
 verification, finding resolution or rollback. Incident release needs separate authorization and
 proof that an old worker cannot resume; no force-clear endpoint is provided. Privileged database
 INSERT/schema control and physical-human governance remain trusted. 8B2's offline/runtime/review/
-delivery gates passed through PR #59 and exact merged-main CI 37864100728; the active plan retains
+delivery gates passed through PR #59 and exact merged-main CI 37864100728; the archived Sprint 8 plan retains
 exact evidence and documentary/later-slice gates. No live or production operation is
 authorized. Current execution-history readers require 0009 even with the worker disabled; schema/
 application maintenance, strict v1/v2-event and phase clients, and deployment isolation remain

@@ -28,7 +28,7 @@ workflow, but never implicitly approves architecture/design decisions or live op
 | 8D1 | READ remediation history and bounded scan navigation | COMPLETE |
 | 8D2 | Default-off manual preparation, confirmation and session recovery | COMPLETE |
 | 8D3 | Integrated adverse UI/installed-worker/read-only verification acceptance | COMPLETE |
-| 8E | Whole-sprint security/compatibility acceptance and closeout | IN PROGRESS |
+| 8E | Whole-sprint security/compatibility acceptance and closeout | COMPLETE |
 
 Only one slice advances at a time after required review/publication/merge and green exact
 merged-main CI. Later slices need their own analysis preflight. Standing routine approval below
@@ -7334,3 +7334,42 @@ to the same URL could satisfy the response listener. On failure it records only 
 request and response checkpoints. Exact UUID, both status checks, native interaction, timeouts,
 one worker and zero retries remain required. The offline integrated journey still requires
 a full CI run with Docker. Sprint 8 and 8E remain in progress.
+
+## Sprint 8 offline acceptance
+
+The independently reviewed change was `1dc21d8ac0256faf6d239992929d5c61df411117`.
+It merged through [PR #75](https://github.com/jnc247s/cloud-security-automation/pull/75) at `62a5f4f91ce49f0f809d8525886d4269336bbb2d` with the reviewed tree
+`b5a2d7dc6b439a730c7660a68a84fb3c29ccf28c`. Its parents were the 8E entry
+`6c4b630f8e50d5afd330a899beaca1145d998250` and the reviewed change.
+
+| Run | Revision checked out | Result |
+| --- | --- | --- |
+| [Push](https://github.com/jnc247s/cloud-security-automation/actions/runs/47955524641) | `1dc21d8a` | Passed |
+| [Pull request](https://github.com/jnc247s/cloud-security-automation/actions/runs/47955531609) | `b30dc047` | Passed |
+| [Merged main](https://github.com/jnc247s/cloud-security-automation/actions/runs/47974275338) | `62a5f4f9` | Passed |
+
+Each candidate run passed 4,616 backend tests in 185 files, including all 784 PostgreSQL
+cases in 35 files, 295 frontend tests in 13 files, and 85 journeys per browser in Chromium
+and Firefox. All 18 steps, including the image build and cleanup, succeeded.
+The [merged-main job log](https://github.com/jnc247s/cloud-security-automation/actions/runs/47974275338/job/147167702267)
+records checkout of the full merge SHA above. Ruff passed and 508 files passed format checking.
+All 4,616 backend cases in 185 files passed in 2,905.14 seconds, including 784 cases in
+35 PostgreSQL files. The 19 pytest warnings came from migration tests using the Python 3.12
+deprecated SQLite datetime adapter via SQLAlchemy. All 295 frontend cases in 13 files passed.
+Chromium and Firefox each passed 85 journeys (170 total in 23.8 minutes). All 18 steps passed.
+Docker built `cloud-security-automation:ci`. The runner removed the disposable PostgreSQL
+container and network and performed orphan-process cleanup. Tooling also reported Node
+DEP0040 and DEP0169, the Node 20 actions transition to Node 24, and an editable-install
+warning. Disposable PostgreSQL reported missing system locales and local trust initialization.
+
+For the documentary rehearsal on Windows, Ruff lint and format and all 107 repository contract
+tests passed. Pytest collected 4,616 tests. With a workspace-owned temporary directory, the
+90-second diagnostic located the stall in `socket.accept` within `socket._fallback_socketpair`
+during Starlette TestClient startup, before the first signed HTTP request. The run was stopped.
+
+The four signed PostgreSQL cases covered both verification outcomes with and without KMS
+context. The viewer retrieved the original assessment and its bound evidence after verification,
+and separately retrieved the new assessment named by the receipt. Earlier failed reviews and
+browser runs remain in the history above. The acceptance environment used disposable PostgreSQL and closed AWS adapters.
+Physical ECS/IAM isolation, live AWS/identity-provider behavior and deployment require separate
+validation. Sprint 9 is NEXT and requires its own preflight.

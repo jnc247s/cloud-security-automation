@@ -1,10 +1,10 @@
 # Threat model
 
 Status: living model for accepted Sprints 0--7, 8A/8B, default-off 8C, 8D1 READ history,
-the separately default-off 8D2 manual workflow and offline 8D3 dashboard acceptance
-Accepted implementation baseline: `main` commit `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60`
-(PR #72; exact-commit REVIEW_PASS and both final-head candidate CI audits passed)
-Last reconciled: 2026-12-03 UTC; complete exact-main CI 47029518591 passed
+the separately default-off 8D2 manual workflow and offline 8D3 dashboard and 8E whole-sprint acceptance
+Accepted implementation baseline: `main` commit `62a5f4f91ce49f0f809d8525886d4269336bbb2d`
+(PR #75; exact-commit REVIEW_PASS and both final-head candidate CI audits passed)
+Last reconciled: 2026-12-08 UTC; complete exact-main CI 47974275338 passed
 Installed-process write-worker test baseline remains `d3380402` (PR #66).
 Standalone write-worker code remains unchanged since `7a36ddde` (8B2 worker PR #59).
 Accepted 8B1 admission and separate default-off 8B2 worker code are not deployment/live authority.
@@ -13,8 +13,8 @@ Accepted 8B1 admission and separate default-off 8B2 worker code are not deployme
 test-launch isolation repair change no application runtime or security boundary. Original
 navigation/security assertions, COOP and other headers, dependencies, timeouts and zero retries
 remain unchanged. Exact-head independent review, both final-head CI runs, guarded ordinary merge
-and merged-main CI passed. Current Sprint 8 status and accepted 8A/8B scope are owned
-by ROADMAP and the active plan. The isolated worker is disabled and undeployed; linked exact-
+and merged-main CI passed. ROADMAP owns Sprint 8 status. The archived Sprint 8 plan records its
+approved scope and offline validation. The isolated worker is disabled and undeployed; linked exact-
 policy verification and 8C2 deep acceptance are offline-accepted in default-off 8C;
 separately default-off dashboard mutations are accepted in 8D2, and residual risks remain open.
 See the [7E evidence matrix](docs/sprint-7e-acceptance.md) for offline coverage and explicit limits.
@@ -314,7 +314,7 @@ of those AWS paths.
   logs. Durable global three-poll/thirty-second recovery observes only; it never creates PASS,
   finding resolution or attributed verification. Exact-policy rescan remains 8C. 8B2's offline/
   runtime/review/delivery gates passed, including exact main CI 37864100728; owning documents and
-  the active plan retain deployment/incident limits and documentary/later-slice gates.
+  the archived Sprint 8 plan retain deployment/incident limits and documentary/later-slice gates.
 
 ## Future-boundary threats
 

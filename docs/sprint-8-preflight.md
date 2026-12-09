@@ -2,7 +2,7 @@
 
 This retains the original 2026-10-06 baseline analysis and predictions, not current implementation
 status. Subsequent accepted 8A scope and the remaining entry gates are recorded in ROADMAP and
-the [active Sprint 8 plan](exec-plans/active/sprint-8.md).
+the [archived Sprint 8 plan](exec-plans/completed/sprint-8.md).
 
 ## Verified baseline — 2026-10-06
 
@@ -77,4 +77,4 @@ authorized by local implementation permission.
 Correct the persistence document's stale 0003 head and inventory document's outdated claim that
 GOV-001 network-tag use is unimplemented. Record PR #52 as the current accepted baseline.
 Preserve completed plans' original predictions and historical approval/acceptance receipts.
-The [active plan](exec-plans/active/sprint-8.md) records subsequent implementation authorization.
+The [archived plan](exec-plans/completed/sprint-8.md) records subsequent implementation authorization.

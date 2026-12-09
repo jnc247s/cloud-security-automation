@@ -410,12 +410,13 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert executable_ids.isdisjoint({"GOV-001", "LOG-002", "LOG-003", "LOG-004"})
     assert "| Sprint 5 | AWS Evidence Expansion | **COMPLETE** |" in roadmap
     assert "| Sprint 6 | Production Security Controls | **COMPLETE** |" in roadmap
-    # Accepted slices through 8D stay complete while Sprint 8 awaits its whole-sprint review.
+    # Accepted remediation and its archived plan must agree with the roadmap.
     assert "| Sprint 7 | Dashboard / NIST Technical Posture | **COMPLETE** |" in roadmap
-    assert "| Sprint 8 | Human-Approved Remediation | **IN PROGRESS** |" in roadmap
+    assert "| Sprint 8 | Human-Approved Remediation | **COMPLETE** |" in roadmap
     sprint7 = _read(ROOT / "docs/exec-plans/completed/sprint-7.md")
     assert not (ROOT / "docs/exec-plans/active/sprint-7.md").exists()
-    sprint8 = _read(ROOT / "docs/exec-plans/active/sprint-8.md")
+    sprint8 = _read(ROOT / "docs/exec-plans/completed/sprint-8.md")
+    assert not (ROOT / "docs/exec-plans/active/sprint-8.md").exists()
     assert (
         "| 8A | Durable proposals, approvals/rejections/revocation and authenticated API | "
         "COMPLETE |" in sprint8
@@ -453,11 +454,13 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert "8B is COMPLETE and 8B3 is COMPLETE" in readme_status
     assert "8B3.1 is COMPLETE" in readme_status
     assert "8B3.2 is COMPLETE; 8B3.3 is COMPLETE; 8C is COMPLETE" in readme_status
-    assert "8D is COMPLETE. 8E is IN PROGRESS" in readme_status
+    assert "8D is COMPLETE. 8E is COMPLETE" in readme_status
     assert "Browser writes/recovery belong to 8D2" in readme_status
     assert "8B3 is IN PROGRESS" not in readme_status
     assert "8B3.3 is IN PROGRESS" not in readme_status
-    assert "Sprint 8 remains IN PROGRESS" in readme_status
+    assert "Sprint 8 is COMPLETE" in readme_status
+    assert "Sprint 9 is NEXT" in readme_status
+    assert "Sprint 8 remains IN PROGRESS" not in readme_status
     assert "8B3.2 is IN PROGRESS" not in readme_status
     assert "8B3.2/8B3.3 and 8C--8E remain PLANNED" not in readme_status
     assert "8B3 and 8C--8E remain PLANNED" not in readme_status
@@ -511,12 +514,11 @@ def test_accepted_5f_and_5g_closure_preserve_sprint6_boundary() -> None:
     assert (ROOT / "docs/sprint-8d3-preflight.md").is_file()
     assert "Ordinary Start scan remains excluded" in sprint8
     assert (
-        "| 8E | Whole-sprint security/compatibility acceptance and closeout | IN PROGRESS |"
-        in sprint8
+        "| 8E | Whole-sprint security/compatibility acceptance and closeout | COMPLETE |" in sprint8
     )
-    assert "**8E is IN PROGRESS**" in roadmap
+    assert "**8E is COMPLETE**" in roadmap
     assert (ROOT / "docs/sprint-8e-acceptance.md").is_file()
-    assert "| Sprint 9 | Hardening / Scanner Validation | **PLANNED** |" in roadmap
+    assert "| Sprint 9 | Hardening / Scanner Validation | **NEXT** |" in roadmap
     assert "| Sprint 10 | AWS Deployment / v1.0 | **PLANNED** |" in roadmap
     assert "local 8A implementation only" in sprint8
     current_plan_state = next(

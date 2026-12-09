@@ -62,7 +62,7 @@ exact-commit independent review, both final-head CI and green exact main CI 3769
 Accepted 8B1 added predecessor `20261007_0008` below through PR #55 with exact-commit REVIEW_PASS,
 both final-head CI and exact main CI 37726113041. Accepted 8B2 added then-head `20261008_0009`
 through PR #59 with exact-commit REVIEW_PASS, both final-head first-attempt CI runs and exact main
-CI 37864100728. Current authorization/status belongs to ROADMAP and the active Sprint 8 plan;
+CI 37864100728. ROADMAP owns current status and the archived Sprint 8 plan records the approved scope;
 this is not authorization to migrate a deployed database.
 
 Accepted 6G adds category `governance` and narrow migration `20261001_0006` after accepted
