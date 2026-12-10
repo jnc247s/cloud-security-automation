@@ -56,7 +56,9 @@ Sprint progress and delivery sequence belong only in [ROADMAP.md](ROADMAP.md).
   evidence, findings, occurrences, exceptions, and audit events transactionally.
 - Deduplicate findings by stable identity while retaining every occurrence.
 - Allow resolution only from sufficient, explicit, later technical evidence.
-- Keep exceptions and future remediation lifecycles distinct from technical results and findings.
+- Keep exceptions and remediation lifecycles distinct from technical results and findings.
+- Separate proposal, approval and execution requests across three human identities. Require a
+  read-only rescan under the original policy to verify the outcome.
 
 ### Service and API
 
@@ -81,7 +83,7 @@ Sprint progress and delivery sequence belong only in [ROADMAP.md](ROADMAP.md).
 
 ## v1 outcomes
 
-The committed v1 sequence will expand evidence, add a polished production control catalog, expose
+The v1 goals are to expand evidence, provide a versioned production control catalog, expose
 a dashboard and technical NIST posture, implement narrowly scoped human-approved remediation with
 stale-state protection and rescan verification, validate scanner accuracy and application
 security, and provide a production-style AWS deployment and technical assessment report.

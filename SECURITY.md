@@ -163,8 +163,8 @@ document identity or digest proof cannot become PASS. Policy documents remain se
   into the default container.
 - Grant only the read actions documented in `docs/operations/aws-inventory.md` and update that
   policy whenever a collector changes.
-- Keep scanner and remediation identities separate. Scanner access remains read-only; future
-  remediation gets narrowly scoped write actions for explicit handlers only.
+- Keep scanner and remediation identities separate. Scanner access remains read-only.
+  Restrict the separate worker to the explicit EC2-004 action and approved scope.
 - Never create root credentials, remove root MFA, or disable important account-wide safeguards to
   test the scanner. Use fakes, botocore Stubber, or safe isolated resources.
 - Treat every AWS response as untrusted input. Validate required identities and decision-relevant
@@ -493,7 +493,7 @@ Expiry/revocation is derived on READ without changing history or erasing reserva
 Immutable requests/events with full human context and paired audit, restrictive references,
 protected coordination rows and a global 32-reservation cap constrain database effects. Cleanup
 may release only validated no-dispatch QUEUED history, atomically with a successful new admission.
-Future intent/unknown/quarantine phases must not inherit time-based release. Privileged INSERT
+Write intent, unknown effects and quarantine must not inherit time-based release. Privileged INSERT
 or schema changes remain outside these integrity guarantees; protect services, operators/backups.
 Scanner credentials stay read-only. 8B1 itself adds no worker, write credential acquisition,
 live AWS check, automatic rescan or browser mutation. The accepted worker boundary below is separate;

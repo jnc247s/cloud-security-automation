@@ -3,9 +3,17 @@
 `ROADMAP.md` is the canonical source of project progress. The status recorded here overrides old
 prompts, conversations, branch names, and historical planning text.
 
-Last verified: 2026-12-08 UTC
+[Current sprint table](#current-state) · [Sprint 8 archive](docs/exec-plans/completed/sprint-8.md)
+
+Last verified: 2026-12-10 UTC
+
 Current accepted implementation baseline: `main` at
 `62a5f4f91ce49f0f809d8525886d4269336bbb2d` ([PR #75](https://github.com/jnc247s/cloud-security-automation/pull/75) and [merged-main CI 47974275338](https://github.com/jnc247s/cloud-security-automation/actions/runs/47974275338)).
+
+The [Sprint 8 documentary closeout](https://github.com/jnc247s/cloud-security-automation/pull/76#issuecomment-7539163860) merged separately at
+`fe0d121c7406ee8b86e6b34ea751d71829727b44` in PR #76.
+[Final main CI](https://github.com/jnc247s/cloud-security-automation/actions/runs/48203168180/job/147960378250) passed all 18 steps.
+
 The 8D dashboard implementation was accepted at `1ed97e141a040e55d857ddde9bfd72fdc2a7ea60` ([PR #72](https://github.com/jnc247s/cloud-security-automation/pull/72), merged-main [CI 47029518591](https://github.com/jnc247s/cloud-security-automation/actions/runs/47029518591)).
 8E started from the subsequent test-only repair at `6c4b630f8e50d5afd330a899beaca1145d998250`
 ([PR #74 and exact-main audit](https://github.com/jnc247s/cloud-security-automation/pull/74#issuecomment-7403280719)).

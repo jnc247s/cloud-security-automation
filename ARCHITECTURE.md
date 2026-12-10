@@ -629,7 +629,7 @@ or ambiguous commits retain intent or sticky quarantine and the reservation/capa
 completed call with a durable acknowledgment releases only ordinary ownership; a late acknowledgment
 never clears prior quarantine. Read-only recovery may observe after authority expiry; its global
 three-poll, thirty-second window persists across restarts. Readback does not prove causation, key
-usability, PASS, verification or finding resolution. 8C exact-policy rescan is not implemented here.
+usability, PASS, verification or finding resolution. A separate service handles the 8C exact-policy rescan.
 0009 downgrades require online compatibility checks before any DDL; worker history refuses rollback.
 Updated execution-history readers require 0009 even while the worker is disabled; schema must
 precede updated code, with separately authorized maintenance and no automatic operator migration.
@@ -647,16 +647,18 @@ entrypoint invocation; restricted test containers and installed source/version p
 deployed ECS task/host/network/IAM isolation. Runtime, schema and interfaces are unchanged.
 The worker remains default off; acknowledgment/readback remains unverified and cannot change
 findings or technical results. Separate accepted 8C1 now supplies linked exact-policy verification;
-8C2 deep acceptance is complete; 8D browser mutation remains planned. See the
+8C2 covers fault and restart cases. The 8D2 dashboard supports separately enabled manual
+requests without launching a worker. See the
 [operations acceptance boundary](docs/operations/remediation.md#accepted-installed-process-and-security-tests-8b33).
 
 Health and readiness remain unversioned and unauthenticated. The authenticated interface lives at
 `/api/v1` and exposes scans, resources/history, assessments/evidence, source outcomes/artifacts,
-resource-relationship observations, findings/occurrences, controls, frameworks/mappings, and
-exceptions. Routes delegate to `ScanService`, `ResourceService`, `AssessmentService`,
+resource-relationship observations, findings/occurrences, controls, frameworks/mappings,
+exceptions, remediation proposals, execution requests and linked verification.
+Routes delegate to `ScanService`, `ResourceService`, `AssessmentService`,
 `EvidenceGraphService`, `TechnicalPostureService` (accepted 7A),
-`FindingService`, `ControlService`, `FrameworkService`, and
-`ExceptionService`. `AuditService` exists as a service abstraction but has no public route. There
+`FindingService`, `ControlService`, `FrameworkService`, `ExceptionService`,
+`RemediationService`, `RemediationExecutionService` and `RemediationVerificationService`. `AuditService` exists as a service abstraction but has no public route. There
 is no standalone source-contract or source-artifact list route; the source manifest is identified
 on scan detail, and an artifact is returned only with its source-outcome detail.
 
@@ -773,7 +775,7 @@ digests without source bytes. Approval/current blockers, execution/reservation, 
 technical results and current finding handling remain distinct. Scan selection gains explicit
 clearing/focus return and stable controls above the changing list. No schema/default, credentials,
 worker, platform, dependencies or browser writes change. All 8D1 acceptance gates passed;
-approved 8D2 preparation/confirmation/recovery is not implemented by this READ-only slice.
+8D2 adds preparation, confirmation and recovery separately.
 
 Accepted 8D2 adds an independent default-off `DASHBOARD_REMEDIATION_ENABLED` boundary
 within this same process. Enabled configuration requires the enabled OIDC dashboard. Closed

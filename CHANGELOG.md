@@ -8,6 +8,11 @@ record the development history. Sprint state itself is authoritative only in
 
 ### Sprint 8 human-approved remediation
 
+- [PR #76](https://github.com/jnc247s/cloud-security-automation/pull/76#issuecomment-7539163860) archived the plan after offline acceptance.
+  The [first PR run](https://github.com/jnc247s/cloud-security-automation/pull/76#issuecomment-7534266067) timed out in Chromium
+  on scan history and Firefox on the proposal reason. Both passed on the unchanged second
+  attempt and on merged main. The original cause remains undetermined.
+
 - Offline acceptance covers three distinct human authorities, the isolated EC2-004 worker,
   and a separate read-only verification. The original assessment, evidence and finding remain
   readable after either verification outcome. Migration `20261013_0010` remains the schema head.
