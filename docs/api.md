@@ -1,5 +1,9 @@
 # Service API
 
+For the current remediation workflow, see [linked verification](#linked-remediation-verification-8c1),
+[history](#sprint-8d1-remediation-history-read) and [manual dashboard requests](#sprint-8d2-preparation-boundary).
+The worker runs separately and has no public launch route.
+
 This is the authoritative human-readable contract for the accepted Sprint 4 API, the accepted
 Sprint 5 shared evidence-graph reads, and the accepted 5A EC2/EBS, 5B network, 5C IAM, and 5D IAM
 Access Analyzer, 5E S3/referenced-KMS, and 5F CloudTrail evidence producers. The accepted 5F
@@ -335,8 +339,8 @@ ownership; normal ACKNOWLEDGED means a completed call with durable receipt and r
 ownership, not verification. A late acknowledgment/true observation never clears quarantine or
 its reservation/capacity. READ remains non-mutating and may show expiry/revocation after intent.
 Neither acknowledgment nor desired readback sets technical PASS or resolves findings. Accepted
-8C1 below adds a separate read-only rescan contract; 8D dashboard mutation remains
-unimplemented. The scanner still uses read-only credentials.
+8C1 below adds a separate read-only rescan contract. The [8D2 dashboard workflow](#sprint-8d2-preparation-boundary)
+supports manual requests. The scanner still uses read-only credentials.
 
 <a name="linked-remediation-verification-8c1-candidate"></a>
 ## Linked remediation verification 8C1

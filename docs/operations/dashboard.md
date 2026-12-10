@@ -1,102 +1,22 @@
 # Dashboard operation
 
-The opt-in shell and investigation are accepted through PR #43 and PR #45/46,
-with independent review and green merged-main CI; neither is a production deployment or
-live-provider validation. They support login, exact scan selection, historical scope/lifecycle,
-report availability and the exact-scan investigation below. Client-only 7D NIST hierarchy/counts
-are accepted through PR #48 with exact-head independent review and green merged-main CI.
-7E whole-Sprint-7 acceptance is COMPLETE through PR #50 with exact-head independent review and
-green main CI; mutations and scan execution remain excluded. Acceptance is offline/scoped,
-not live Cognito/MFA/TLS/production validation or formal accessibility certification.
-The documentary closeout is accepted through
-[PR #51](https://github.com/jnc247s/cloud-security-automation/pull/51), with exact-head review,
-both green final-head CI runs and green
-[final main CI](https://github.com/jnc247s/cloud-security-automation/actions/runs/37268875724).
-All 7A--7E states are COMPLETE and the plan is archived. Sprint 8 was NEXT at that closeout;
-it is now IN PROGRESS with accepted 8A/8B/8C backend authority, isolated worker and linked
-verification through PR #69 and complete exact-main CI 38523209002. Those backend capabilities
-remain default off where configured and grant no live-operation or deployment authority.
-The accepted baseline investigation remains READ-only. Accepted 8D1 adds six typed remediation
-history GETs and the navigation changes below, through PR #70 and complete exact-main CI
-38794113567. The user approved D1--D3 after the separate 8D preflight. Browser mutations/recovery
-belong to separately default-off accepted 8D2 below. No public worker-launch route or general scan-start
-browser action exists.
-[ROADMAP.md](../../ROADMAP.md) owns status and the [completed plan](../exec-plans/completed/sprint-7.md)
-records authority and exact validation. Never reuse development/test identities in production.
+The dashboard requires OIDC and is disabled by default. When enabled, it provides scan
+selection, historical investigation, NIST technical context and remediation history.
+Manual remediation requires a separate opt-in and the corresponding human capabilities.
+The browser cannot launch a worker or start a general scan.
+
+Sprint 8D3 exercised the integrated workflow with an installed offline worker and a managed
+read-only verification scan. [Sprint 8E acceptance](../sprint-8e-acceptance.md) covers
+the offline boundaries. Live Cognito, MFA, ingress/TLS, physical worker isolation, native
+Windows operator behavior and formal accessibility certification remain unverified.
+Never reuse development or test identities in production.
+
+See the [roadmap](../../ROADMAP.md#current-state), [Sprint 7 archive](../exec-plans/completed/sprint-7.md)
+and [Sprint 8 archive](../exec-plans/completed/sprint-8.md) for status and review history.
 
 ## Configuration and startup
 
-Accepted 8D2 adds `DASHBOARD_REMEDIATION_ENABLED=false` in Settings, the example and
-Compose. True requires the enabled OIDC dashboard; it does not enable backend execution or
-verification, infer account/Region scope or launch a worker. No operator configuration is
-changed by this implementation. The accepted legacy browser fixture and validation runner
-explicitly keep this new boundary off. The manual UI is implemented and all 90 signed
-browser journeys passed. The two new flag-enabled three-human workflows use a separately owned
-test process/schema; they do not reorder accepted fixture history. Full 8D2 review/delivery gates
-passed through PR #71 and complete exact-main CI 38833846226. Verification requests use a
-recording executor in those native workflows, not the 8D3 installed-worker/
-managed-reader UI acceptance path.
-
-Authenticated bootstrap adds verified `issuer` and non-authorizing `features.remediation`.
-Closed preparation/confirmation and same-session GET recovery are specified in the
-[API contract](../api.md#sprint-8d2-preparation-boundary-local-candidate). Prepared operations
-expire without renewing authority. After forwarding, timeout, logout or expiry is not
-cancellation; a confirmed request is not worker execution or a verification verdict. Same-session
-reload can recover at most 16 operations; no Web Storage or raw response cache is used. Process
-or session loss requires signing in and manually checking immutable history before a replacement
-intent. An empty new-session list cannot prove the earlier request had no effect.
-
-With the independently enabled workflow, open an exact retained completed EC2-004 FAIL and
-choose **Remediation history for this finding**, then **Prepare proposal** with a reason.
-Preparation moves focus to **Manual remediation operations**; its header link also reaches
-that panel independently of the selected scan/finding. Review the frozen IDs, reason, actor,
-action/risk and available digest/approval references, check the review acknowledgment, then
-choose **Confirm and submit request**. Preparation alone writes no authoritative proposal or grant.
-
-A different APPROVE identity can prepare an approval or rejection from proposal detail. Current
-blockers disable approval but do not hide stale rejection. Any APPROVE identity may prepare
-revocation, including a proposer with that capability. A third distinct EXECUTE identity can
-prepare admission when there is no existing execution. This grants bounded authority to a
-separately operated worker; it does not launch that worker. From normal ACKNOWLEDGED history,
-explicit linked verification may queue a read-only scan. Expired/revoked write authority does
-not itself prevent observation; quarantine/late ACK and attempt/active bounds still apply.
-
-Reload recovers the same-session coordination list with GET only. **Refresh same-session
-operations** never submits. **Explicitly retry original request** retains its ID/body and needs
-another review acknowledgment. Unresolved same-target preparation cannot silently replace a key.
-A missing/regressed recovery response blocks new preparation rather than claiming no effect.
-Browser uncertainty is displayed alongside the last server coordination state, not as an
-invented worker phase or dispatch count. Confirmed requests refresh READ history only; verdicts,
-technical results and finding handling remain separate. Operation content stays below scan
-selection to preserve the existing stable selection controls. These instructions describe the
-accepted default-off code, not deployment or live operation authority.
-
-Accepted 8D1 changes no configuration/default or schema. Open an exact retained assessment,
-then select **Remediation history for this finding**. EC2-004 history lists proposals for the
-bound finding; a proposal from another occurrence is explicitly labeled, never substituted for
-the selected assessment. Details load on demand: proposal/decision, execution journal, then
-verification intent/receipt. Lists default to 25 and cap at 100 through the existing READ adapter.
-Unsupported versions/identities fail closed. This is not browser mutation or worker operation.
-
-Historical approval and current server-derived blockers are separate. Execution admission/ACK
-is not verification. VERIFICATION may remain INCONCLUSIVE despite technical PASS; finding handling
-remains a separate current view. Validity timestamps describe separate reads, not a frozen mixed
-report or a browser-computed grant. Displayed digests are provenance references, not independent
-verification of absent source bytes. Quarantine/late ACK never authorizes resend or verification.
-
-Use **Back to scan selection** to clear the report and return focus to the UUID input. Selection
-and page controls remain above the changing history list. Browser Back/deep links and the current
-history offset remain intact; the latest scan is never selected automatically. An empty page
-does not prove an empty database. No saved scans returned at offset zero directs the operator
-to the existing EXECUTE-only bearer scan API, without automatically creating or retrying a scan.
-
-8D3 preserves the report on repeated selection of that same scan: the UUID form and history
-row retain its current report, read error or pending read instead of clearing it without a new
-request. Use **Refresh** to deliberately reread the same scan. This adds no automatic request or
-submission and changes no URL, Back, identity or authorization contract. The [final audit](../exec-plans/completed/sprint-8.md#accepted-8d3-and-dashboard-workflow)
-records offline acceptance.
-
-Defaults are unchanged: `DASHBOARD_ENABLED=false` adds no dashboard routes or session handling.
+`DASHBOARD_ENABLED=false` adds no dashboard routes or session handling.
 When enabled, set these through trusted operator configuration, never browser input:
 
 | Setting | Requirement |
@@ -174,6 +94,73 @@ remain visible with explicit coverage limitations. Client guards require exact l
 and all four finite nonnegative integer counts for available reports (including legitimate zero),
 while unavailable counts remain null. The accepted 7B/7C shell did not add a counts/score view;
 the accepted 7D extension below adds technical counts, never a score. Offset pages are not frozen snapshots.
+
+## Scan selection and remediation history
+
+Open an exact retained assessment, then select **Remediation history for this finding**. EC2-004 history lists proposals for the
+bound finding; a proposal from another occurrence is explicitly labeled, never substituted for
+the selected assessment. Details load on demand: proposal/decision, execution journal, then
+verification intent/receipt. Lists default to 25 and cap at 100 through the existing READ adapter.
+Unsupported versions/identities fail closed. This is not browser mutation or worker operation.
+
+Historical approval and current server-derived blockers are separate. Execution admission/ACK
+is not verification. VERIFICATION may remain INCONCLUSIVE despite technical PASS; finding handling
+remains a separate current view. Validity timestamps describe separate reads, not a frozen mixed
+report or a browser-computed grant. Displayed digests are provenance references, not independent
+verification of absent source bytes. Quarantine/late ACK never authorizes resend or verification.
+
+Use **Back to scan selection** to clear the report and return focus to the UUID input. Selection
+and page controls remain above the changing history list. Browser Back/deep links and the current
+history offset remain intact; the latest scan is never selected automatically. An empty page
+does not prove an empty database. No saved scans returned at offset zero directs the operator
+to the existing EXECUTE-only bearer scan API, without automatically creating or retrying a scan.
+
+8D3 preserves the report on repeated selection of that same scan: the UUID form and history
+row retain its current report, read error or pending read instead of clearing it without a new
+request. Use **Refresh** to deliberately reread the same scan. This adds no automatic request or
+submission and changes no URL, Back, identity or authorization contract. The [final audit](../exec-plans/completed/sprint-8.md#accepted-8d3-and-dashboard-workflow)
+records offline acceptance.
+
+## Manual remediation and recovery
+
+`DASHBOARD_REMEDIATION_ENABLED` defaults to false in Settings, the example and Compose.
+Enabling it requires the OIDC dashboard. The flag grants no backend execution or verification
+authority, supplies no account or Region and cannot launch a worker. See
+[remediation operations](remediation.md) for independent admission and verification settings.
+
+Authenticated bootstrap adds verified `issuer` and non-authorizing `features.remediation`.
+Closed preparation/confirmation and same-session GET recovery are specified in the
+[API contract](../api.md#sprint-8d2-preparation-boundary). Prepared operations
+expire without renewing authority. After forwarding, timeout, logout or expiry is not
+cancellation; a confirmed request is not worker execution or a verification verdict. Same-session
+reload can recover at most 16 operations; no Web Storage or raw response cache is used. Process
+or session loss requires signing in and manually checking immutable history before a replacement
+intent. An empty new-session list cannot prove the earlier request had no effect.
+
+With the independently enabled workflow, open an exact retained completed EC2-004 FAIL and
+choose **Remediation history for this finding**, then **Prepare proposal** with a reason.
+Preparation moves focus to **Manual remediation operations**; its header link also reaches
+that panel independently of the selected scan/finding. Review the frozen IDs, reason, actor,
+action/risk and available digest/approval references, check the review acknowledgment, then
+choose **Confirm and submit request**. Preparation alone writes no authoritative proposal or grant.
+
+A different APPROVE identity can prepare an approval or rejection from proposal detail. Current
+blockers disable approval but do not hide stale rejection. Any APPROVE identity may prepare
+revocation, including a proposer with that capability. A third distinct EXECUTE identity can
+prepare admission when there is no existing execution. This grants bounded authority to a
+separately operated worker; it does not launch that worker. From normal ACKNOWLEDGED history,
+explicit linked verification may queue a read-only scan. Expired/revoked write authority does
+not itself prevent observation; quarantine/late ACK and attempt/active bounds still apply.
+
+Reload recovers the same-session coordination list with GET only. **Refresh same-session
+operations** never submits. **Explicitly retry original request** retains its ID/body and needs
+another review acknowledgment. Unresolved same-target preparation cannot silently replace a key.
+A missing/regressed recovery response blocks new preparation rather than claiming no effect.
+Browser uncertainty is displayed alongside the last server coordination state, not as an
+invented worker phase or dispatch count. Confirmed requests refresh READ history only; verdicts,
+technical results and finding handling remain separate. Operation content stays below scan
+selection to preserve the existing stable selection controls. These instructions describe the
+accepted default-off code, not deployment or live operation authority.
 
 ## Exact-scan investigation — accepted 7C
 

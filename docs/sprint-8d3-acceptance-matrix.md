@@ -127,6 +127,9 @@ also prove no directory creation. Fresh complete corrected-source validation rem
 
 ## Corrected candidate local validation
 
+This section preserves the state **before** the PR #72 merge. For the subsequent review,
+merge and validation results, see the [8D3 acceptance record](exec-plans/completed/sprint-8.md#accepted-8d3-and-dashboard-workflow).
+
 The repaired source passed all 4,615 backend cases/185 files in 4513.66s, including all 784
 PostgreSQL cases/35 files, with no failures, errors or skips. Every raw collection/JUnit identity
 matches; the original 4,600 cases remain with 15 new fixture guards. The 22 warnings are the

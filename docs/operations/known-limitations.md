@@ -1,24 +1,12 @@
 # Current known limitations
 
-This register records accepted Sprints 0--7 and accepted Sprint 8A/8B1/8B2 implementation reality,
-with 8B3 offline installed-process/security acceptance through PR #66 and exact-main CI 38346013358,
-including the shared evidence graph, evidence producers, opt-in production controls and disabled/
-undeployed isolated worker code. These items are
-not silently repaired by documentation work.
-Whole-sprint 6H acceptance did not remove these limitations or authorize production operations;
-Sprint 7 is COMPLETE: 7A READ reporting is accepted through PR #42, with zero unresolved
-independent-review findings and green merged-main CI. The opt-in 7B browser/session shell is
-accepted through PR #43; 7C is accepted through PR #45/46 and 7D through PR #48 with the same
-review/CI gates. 7E is accepted through PR #50 with exact-head review and green main CI; its
-tests/documentation and Firefox test-launch repair remove none of these application limits.
-The separate documentary closeout passed its review/CI/merge gates through PR #51 at
-`b90bf08eeb79ba56d5308f19a942c6c10bf41b28`; final main CI is green and the plan is archived.
-Its [evidence matrix](../sprint-7e-acceptance.md) records unverified accessibility
-and live-provider/production coverage explicitly.
-See [dashboard operation](dashboard.md),
-[6H acceptance](../controls/sprint-6h-acceptance.md) and the
-[completed Sprint 7 plan](../exec-plans/completed/sprint-7.md).
-`ROADMAP.md` owns project status; security consequences belong in `THREAT_MODEL.md`.
+This register covers accepted behavior through Sprint 8. The 8B2 isolated worker remains
+disabled by default and undeployed. The
+[offline acceptance matrix](../sprint-8e-acceptance.md) and [dashboard evidence](../sprint-7e-acceptance.md)
+do not establish live-provider behavior, physical AWS isolation, accessibility certification
+or production readiness. The [roadmap](../../ROADMAP.md#current-state) owns status.
+See the [threat model](../../THREAT_MODEL.md) for residual risks and
+[dashboard operations](dashboard.md) for configuration and testing.
 
 Accepted 8D1 adds READ-only remediation history, explicit selection clearing/focus
 return and stable selection controls above changing history. Its fresh browser/PostgreSQL/image,
@@ -82,9 +70,8 @@ CI passed 2,900 backend tests, 130 frontend units, 74 Chromium/Firefox checks an
 The 8A documentary closeout subsequently passed through PR #54; 8B1 admission is accepted below.
 Standing workflow approval covers routine delivery, not architectural/design decisions or live
 AWS/production operations; the archived Sprint 8 plan records the boundaries and preserved failed review.
-The user's scan-picker/back-navigation report remains untriaged; passing controlled-browser CI
-does not reproduce or repair that report. Revisit it at 8D preflight without silently adding a
-general scan-start workflow. The local Firefox `spawn UNKNOWN` failure remains recorded separately
+8D1 added **Back to scan selection** and stabilized the controls. The original operator
+report still lacks a confirmed cause. The local Firefox `spawn UNKNOWN` failure remains recorded separately
 from the subsequently passing Linux Chromium/Firefox CI; no live-provider coverage is claimed.
 
 New authority writes retain full actor context, but legacy scan/governance attribution gaps and
@@ -115,9 +102,7 @@ never release possible-effect reservations merely on expiry. Operator/schema/pri
 physical-human identity and shared READ-domain limitations remain. Scanner credentials are unchanged.
 
 0008 downgrade preflights writers/history before all DDL and refuses any execution/event/reservation
-coordinate/new execution audit. Do not delete or rewrite history to force rollback. 8B2/8B3 and
-8C--8E remain PLANNED at 8B1 acceptance; the user's scan-picker/navigation report remains untriaged
-for 8D preflight. Current accepted 8B2 scope is recorded below and in ROADMAP.
+coordinate/new execution audit. Do not delete or rewrite history to force rollback. The accepted worker scope follows below.
 
 <a name="isolated-worker-candidate-and-unknown-effect-recovery--high"></a>
 
@@ -177,8 +162,8 @@ from a receipt. Single-process recovery remains the existing executor boundary. 
 complete exact-main CI 38523209002 accept 8C2's signed/managed/installed fault/restart matrix,
 all four retained policy generations, terminal commits and coherent receipt reads. This adds
 offline evidence, not distributed recovery, physical deployed isolation or live-provider proof.
-Current full browser proof does not diagnose historical failures. The user's dashboard report
-remains untriaged for 8D.
+Current full browser proof does not diagnose historical failures. The original operator report
+remains unverified on the affected setup.
 
 ### Governance category transition — ACCEPTED 6G
 

@@ -1,10 +1,13 @@
 # Remediation authority operations
 
-This describes accepted Sprint 8A proposal/decision authority through PR #53 and 8B1 database
-admission through PR #55, with exact-commit independent review, both final-head CI and green exact
-main CI 37726113041. Deployment and live operation require separate authorization. ROADMAP owns
-status. The [archived Sprint 8 plan](../exec-plans/completed/sprint-8.md) records approved scope. See the
-[API contract](../api.md), [persistence](../persistence.md), SECURITY and THREAT_MODEL.
+This guide covers proposal and decision authority, execution admission, the isolated worker
+and linked read-only verification. See [dashboard operations](dashboard.md) for manual browser
+requests and the [API contract](../api.md) for permissions. [Sprint 8 acceptance](../sprint-8e-acceptance.md)
+was offline. Deployment and live operation require separate authorization.
+
+The [roadmap](../../ROADMAP.md#current-state) owns status. The [Sprint 8 archive](../exec-plans/completed/sprint-8.md)
+records approved scope and historical evidence. See also [persistence](../persistence.md),
+[security policy](../../SECURITY.md) and the [threat model](../../THREAT_MODEL.md).
 
 The 8B2 section below describes accepted code through PR #59 and exact main CI 37864100728,
 not deployment behavior or live authorization. The 8B2 migration was `20261008_0009`;
